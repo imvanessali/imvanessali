@@ -48,6 +48,7 @@
 > BV18qVr6KEdQ - 一只好龙虾的自我修养，Vanessa分享高性价比养虾方案
 > BV1WwQqBMEsq - 还在AI世界外徘徊？Vanessa喊你进来玩啦！| 又一次AI分享
 > BV1FkGbzhEUP - In the age of AI...From User to Builder | 一次原先为字节内部做的分享
+> BV1n5m2zKEPG - 串台 | musical.ly如何成为TikTok：与潘乱回顾收购前后那几年
 
 ## Fun Facts
 
