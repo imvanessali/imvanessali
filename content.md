@@ -43,6 +43,12 @@
 > [十字路口 播客 - AI 产品经理指南：我是谁，从哪来，到哪去 | 对谈字节 AI 产品负责人 Vanessa，面试了 100 位 AI 产品经理后的心得总结](https://www.xiaoyuzhoufm.com/episode/66778d74d3fc5dd62759ba5f)
 > [Onboard! 播客 - 对话 AI 陪伴产品深度用户：打破刻板印象，TA 不只是纸片人伴侣](https://www.xiaoyuzhoufm.com/episode/65e0dcdd4525864db9d10a74)
 
+## 我的视频
+
+> BV18qVr6KEdQ - 一只好龙虾的自我修养，Vanessa分享高性价比养虾方案
+> BV1WwQqBMEsq - 还在AI世界外徘徊？Vanessa喊你进来玩啦！| 又一次AI分享
+> BV1FkGbzhEUP - In the age of AI...From User to Builder | 一次原先为字节内部做的分享
+
 ## Fun Facts
 
 > 在 CMU 为 Volvo 设计过挖掘机

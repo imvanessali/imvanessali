@@ -43,6 +43,12 @@
 > [Crossing Podcast - A Guide for AI Product Managers: Who I Am, Where I Came From, Where I'm Going | A Conversation with Vanessa, ByteDance AI Product Lead, on Lessons from Interviewing 100 AI PMs](https://www.xiaoyuzhoufm.com/episode/66778d74d3fc5dd62759ba5f)
 > [Onboard! Podcast - Talking with Power Users of AI Companion Products: Breaking the Stereotype — They're More Than Anime Partners](https://www.xiaoyuzhoufm.com/episode/65e0dcdd4525864db9d10a74)
 
+## My Videos
+
+> BV18qVr6KEdQ - 一只好龙虾的自我修养，Vanessa分享高性价比养虾方案
+> BV1WwQqBMEsq - 还在AI世界外徘徊？Vanessa喊你进来玩啦！| 又一次AI分享
+> BV1FkGbzhEUP - In the age of AI...From User to Builder | 一次原先为字节内部做的分享
+
 ## Fun Facts
 
 > Designed an excavator for Volvo at CMU

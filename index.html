@@ -360,6 +360,79 @@
     .fact:hover { border-color: rgba(74, 222, 128, 0.4); }
     .fact::before { content: '✳ '; color: var(--accent); font-family: var(--mono); }
 
+    /* ---------- videos ---------- */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+    .video-card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .video-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .video-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+      transition: border-color 0.2s;
+    }
+    .video-card:hover .video-frame { border-color: rgba(74, 222, 128, 0.5); }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .video-cover {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-play {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fff;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s, background 0.25s, color 0.25s;
+    }
+    .video-card:hover .video-play { transform: scale(1.12); background: var(--accent); color: #0a0a0b; }
+    .video-dur {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+    }
+    .video-title {
+      font-size: 0.85rem;
+      color: #c9c9cf;
+      line-height: 1.45;
+      transition: color 0.2s;
+    }
+    .video-card:hover .video-title { color: var(--text); }
+
     /* ---------- AI CTA panel ---------- */
     .ai-cta { margin-top: 2.2rem; }
     .ai-cta-inner {
@@ -587,6 +660,40 @@
       return `<div>${rows}</div>`;
     }
 
+    const VIDEOS_META = {
+      'BV18qVr6KEdQ': { pic: 'assets/BV18qVr6KEdQ.jpg', duration: 4556 },
+      'BV1WwQqBMEsq': { pic: 'assets/BV1WwQqBMEsq.jpg', duration: 4640 },
+      'BV1FkGbzhEUP': { pic: 'assets/BV1FkGbzhEUP.jpg', duration: 2929 },
+    };
+
+    function fmtDuration(sec) {
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s).padStart(2, '0');
+    }
+
+    function renderVideos(items) {
+      const cards = items.map(item => {
+        const m = item.match(/^(BV[0-9A-Za-z]+)\s*-\s*(.+)$/);
+        if (!m) return '';
+        const [, bvid, title] = m;
+        const meta = VIDEOS_META[bvid];
+        if (!meta) return '';
+        const dur = meta.duration ? fmtDuration(meta.duration) : '';
+        return `<div class="video-card" data-bvid="${esc(bvid)}">
+          <div class="video-frame">
+            <div class="video-cover" style="background-image:url('${esc(meta.pic)}')">
+              <span class="video-play">▶</span>
+              ${dur ? `<span class="video-dur">${esc(dur)}</span>` : ''}
+            </div>
+          </div>
+          <div class="video-title">${esc(title)}</div>
+        </div>`;
+      }).join('');
+      return `<div class="video-grid">${cards}</div>`;
+    }
+
     function renderFacts(items) {
       return `<div class="facts">${items.map(i => `<div class="fact">${esc(i)}</div>`).join('')}</div>`;
     }
@@ -597,6 +704,7 @@
       else if (/擅长|good at/i.test(sec.name)) body = renderItemList(sec.items, true);
       else if (/产品|products/i.test(sec.name)) body = renderProducts(sec.items);
       else if (/痕迹|footprints/i.test(sec.name)) body = renderTraces(sec.items);
+      else if (/视频|video/i.test(sec.name)) body = renderVideos(sec.items);
       else if (/fun/i.test(sec.name)) body = renderFacts(sec.items);
       else body = renderItemList(sec.items, false);
 
@@ -685,6 +793,22 @@
 
     // click-to-copy contact cards and the copy-for-AI button (delegated: content is re-rendered on language switch)
     document.getElementById('sections').addEventListener('click', async e => {
+      const vid = e.target.closest('.video-card');
+      if (vid) {
+        const frame = vid.querySelector('.video-frame');
+        if (frame && !frame.querySelector('iframe')) {
+          const bvid = vid.dataset.bvid;
+          const iframe = document.createElement('iframe');
+          iframe.src = `https://player.bilibili.com/player.html?bvid=${bvid}&page=1&high_quality=1&danmaku=0&autoplay=1`;
+          iframe.setAttribute('scrolling', 'no');
+          iframe.setAttribute('frameborder', 'no');
+          iframe.setAttribute('allowfullscreen', 'true');
+          iframe.setAttribute('allow', 'fullscreen; encrypted-media');
+          frame.innerHTML = '';
+          frame.appendChild(iframe);
+        }
+        return;
+      }
       const card = e.target.closest('[data-copy]');
       if (card) {
         await copyToClipboard(card.dataset.copy);
