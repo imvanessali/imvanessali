@@ -28,13 +28,13 @@
 ## 我的产品
 
 > https://getfoca.ai/ - 一个随手拍生成产品图的网站
-> https://imvanessa.li/folderisapp/ - 文件即应用，内置60+办公skills
-> https://imvanessa.li/d33p-research/people - 基于自研AI research skill做的人物档案
-> https://imvanessa.li/todayornottoday/ - 一个只有今天和明天的todo工具
-> https://imvanessa.li/slides - 一个便于编辑HTML演示文稿的skill
-> https://imvanessa.li/updowncard - 一个上下滑的记忆卡片网站
-> https://imvanessa.li/speak - 一个生成AI口语对练开场白的网站
-> https://imvanessa.li/infogalaxy - 一个用星系展示知识点的网站
+> https://projects.imvanessa.li/folderisapp/ - 文件即应用，内置60+办公skills
+> https://projects.imvanessa.li/d33p-research/people/ - 基于自研AI research skill做的人物档案
+> https://projects.imvanessa.li/todayornottoday/ - 一个只有今天和明天的todo工具
+> https://projects.imvanessa.li/slides/ - 一个便于编辑HTML演示文稿的skill
+> https://projects.imvanessa.li/updowncard/ - 一个上下滑的记忆卡片网站
+> https://projects.imvanessa.li/speak/ - 一个生成AI口语对练开场白的网站
+> https://projects.imvanessa.li/infogalaxy/ - 一个用星系展示知识点的网站
 > https://bit.ly/imvanessaliAI - 我在飞书文档上的零散记录
 
 ## 我的痕迹

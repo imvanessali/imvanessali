@@ -28,13 +28,13 @@
 ## My Products
 
 > https://getfoca.ai/ - Turn quick snapshots into polished product photos
-> https://imvanessa.li/folderisapp/ - Files as apps, with 60+ built-in office skills
-> https://imvanessa.li/d33p-research/people - People dossiers built with my own AI research skill
-> https://imvanessa.li/todayornottoday/ - A to-do app with only today and tomorrow
-> https://imvanessa.li/slides - A skill that makes HTML slide decks easy to edit
-> https://imvanessa.li/updowncard - A swipe-up/swipe-down flashcard site for memorization
-> https://imvanessa.li/speak - Generates conversation openers for AI speaking practice
-> https://imvanessa.li/infogalaxy - Shows knowledge points as a galaxy
+> https://projects.imvanessa.li/folderisapp/ - Files as apps, with 60+ built-in office skills
+> https://projects.imvanessa.li/d33p-research/people/ - People dossiers built with my own AI research skill
+> https://projects.imvanessa.li/todayornottoday/ - A to-do app with only today and tomorrow
+> https://projects.imvanessa.li/slides/ - A skill that makes HTML slide decks easy to edit
+> https://projects.imvanessa.li/updowncard/ - A swipe-up/swipe-down flashcard site for memorization
+> https://projects.imvanessa.li/speak/ - Generates conversation openers for AI speaking practice
+> https://projects.imvanessa.li/infogalaxy/ - Shows knowledge points as a galaxy
 > https://bit.ly/imvanessaliAI - My scattered notes on Feishu (Lark) Docs
 
 ## My Footprints
