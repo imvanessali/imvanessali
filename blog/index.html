@@ -628,7 +628,7 @@
       text-wrap: balance;
     }
 
-    .entry-body { color: var(--text-soft); font-size: 0.95rem; line-height: 1.78; }
+    .entry-body { color: var(--text-soft); font-size: 0.95rem; line-height: 1.78; overflow-wrap: break-word; }
     .entry-body > * { max-width: 100%; }
     .entry-body p { margin: 0.78rem 0; white-space: pre-line; }
     .entry-body h3 {
@@ -703,6 +703,7 @@
       padding: 0.62rem 0.82rem;
       vertical-align: top;
       white-space: pre-line;
+      overflow-wrap: anywhere;
       color: var(--text-soft);
     }
     .entry-body tr:last-child td { border-bottom: none; }
@@ -978,7 +979,7 @@
         <a class="pill" href="https://projects.imvanessa.li/"><span data-i18n="projectsPill">Projects</span><span class="arr" aria-hidden="true">↗</span></a>
       </nav>
       <div class="topbar-right">
-        <button class="toc-toggle" id="tocToggle" type="button" aria-controls="toc" aria-expanded="false">
+        <button class="toc-toggle" id="tocToggle" type="button" aria-controls="toc" aria-expanded="false" aria-label="目录 / Contents">
           <span aria-hidden="true">☰</span><span data-i18n="tocTitle">目录</span>
         </button>
         <div class="search-wrap">
@@ -1323,6 +1324,11 @@
         if (el.getBoundingClientRect().top <= threshold) current = el.id;
         else break;
       }
+      // at the bottom of the page the last entry (e.g. the appendix) may sit below the
+      // threshold — still highlight it so the TOC matches what is on screen
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = articles[articles.length - 1].id;
+      }
       if (current === activeId) return;
       activeId = current;
       tocListEl.querySelectorAll('.toc-item').forEach(a => {
@@ -1385,10 +1391,6 @@
     document.querySelector('.lang-toggle').addEventListener('click', e => {
       const btn = e.target.closest('[data-lang]');
       if (btn) setLang(btn.dataset.lang);
-    });
-    document.querySelector('.nav-pills').addEventListener('click', e => {
-      const a = e.target.closest('a');
-      if (a) e.stopPropagation();
     });
 
     searchEl.addEventListener('input', () => {
