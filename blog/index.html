@@ -150,7 +150,7 @@
       pointer-events: none;
     }
     #search {
-      width: 230px;
+      width: 270px;
       max-width: 100%;
       background: var(--bg-soft);
       border: 1px solid var(--line);
@@ -756,7 +756,7 @@
         heroTitle: 'Little Tools & Other AI Things',
         heroSub: 'Vanessa Li · 2025—2026 · 51 posts',
         mediaNote: 'Note: videos and images in the original Feishu doc are behind a login and are not archived here — they appear as placeholders; all text is complete.',
-        searchPlaceholder: 'Search titles, text, or keywords…',
+        searchPlaceholder: 'Search titles, text…',
         tocTitle: 'Contents',
         countUnit: 'posts',
         video: 'Video',
@@ -981,7 +981,7 @@
         countEl.textContent = total + (lang === 'zh' ? ' 篇' : ' posts');
         countEl.classList.remove('filtering');
       }
-      countEl.setAttribute('aria-label', ui.tocTitle);
+      countEl.setAttribute('aria-label', lang === 'zh' ? '条目数' : 'Entry count');
     }
 
     let activeId = null;
