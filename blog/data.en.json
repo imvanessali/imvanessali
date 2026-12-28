@@ -1,0 +1,2376 @@
+{
+ "lang": "en",
+ "title": "Little Tools & Other AI Things",
+ "entries": [
+  {
+   "num": 1,
+   "date": "26/12/22",
+   "dateFull": "2026-12-22",
+   "star": false,
+   "title": "Welcoming the New Year with a New Website",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/](https://imvanessa.li/) The new website has a retro-futuristic phone style~"
+    },
+    {
+     "t": "video",
+     "label": "new-portfolio",
+     "meta": "00:37"
+    },
+    {
+     "t": "p",
+     "x": "The old website was in a calm terminal style; back then I built the content and the site together in a single afternoon."
+    },
+    {
+     "t": "video",
+     "label": "old-portfolio",
+     "meta": "00:13"
+    },
+    {
+     "t": "video",
+     "label": "anytime",
+     "meta": "01:08"
+    },
+    {
+     "t": "video",
+     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
+     "meta": "00:21"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "date": "26/12/18",
+   "dateFull": "2026-12-18",
+   "star": false,
+   "title": "A Pretty Little Android App",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pure emotional-value UI… just something I made for fun. Later I'll hook it up to the Feishu Voice Recorder so I can send AI tasks and take notes with it~"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "date": "26/11/06",
+   "dateFull": "2026-11-06",
+   "star": true,
+   "title": "Belated Post: Folder Is App",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The domain I bought for it is [https://folderis.app/](https://folderis.app/). Can you feel my little wordplay? Folder is App."
+    },
+    {
+     "t": "p",
+     "x": "With AI, a single sentence is really a feature — or even a product."
+    },
+    {
+     "t": "p",
+     "x": "I didn't vibe-code this tool very well; there are some compatibility issues — it works on my computer, but when I send it to others it throws errors. If you need it, you can grab the GitHub code and fix the bugs."
+    },
+    {
+     "t": "p",
+     "x": "🔗 [Grab the GitHub code and fix the bugs](https://github.com/imvanessali/folderis-app)"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "date": "26/11/04",
+   "dateFull": "2026-11-04",
+   "star": false,
+   "title": "Can't Escape It: a Notch-Screen Quick Notes Tool",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "4f33089c3cc26c7c630f5f608c7b5335_raw",
+     "meta": "00:26"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "date": "26/10/21",
+   "dateFull": "2026-10-21",
+   "star": false,
+   "title": "I Am Now One with the Machine",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "It's not that I haven't been making things lately — I've mainly just been too lazy to update this doc… I'll add more later when I remember."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "Health management:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ Cracked the body-fat scale my friend Afu gave me and connected it to AI",
+      "✅ Synced Oura Ring and Xiaomi Band data to AI for analysis",
+      "✅ Photograph everything I eat each day and send it to AI to log calories and nutrient ratios (still too much sugar and oil, though…)"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Life management:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ Monitor posts in the kindergarten app, filter by face, pick out photos of my kid, save them to my computer and push them to me",
+      "✅ Every Thursday, recommend three kid-friendly outings based on Dianping",
+      "✅ Takeout three days a week: AI orders automatically based on my preferences and nutrition advice, and I don't even have to handle payment; the other two days I walk and forage for myself",
+      "✅ Connected my note-taking ring to AI, so it can extract scattered thoughts and summarize what I did each day, where my time went, and my ideas/todos"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Work management:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ Tell AI an idea on my phone; it automatically develops it, creates a GitHub project, and deploys it online",
+      "✅ Tell AI a topic on my phone; it automatically makes a PPT in the company's brand style",
+      "✅ Tell AI a requirement on my phone; it automatically writes the requirements doc into Confluence (mainly background, benefits, and solution overview — no details, because the details are coded directly)",
+      "✅ Monitor competitors' AI moves daily and arrange them by category on a map (not a real map — an N-cell grid with x and y axes); browse the map for inspiration"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "date": "26/09/23",
+   "dateFull": "2026-09-23",
+   "star": false,
+   "title": "Open-Sourcing an Original Long-Content (e.g. Podcast Conversations) Deep-Reading Skill I've Been Using",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "I've been using and optimizing it myself all along. Every time I send someone the podcast summary doc it produces, I get lots of praise — so I decided to try Xiaohongshu's skill feature and put it out there for everyone to use (it should show up in the widget at the bottom left)."
+    },
+    {
+     "t": "p",
+     "x": "Here's what it can do~"
+    },
+    {
+     "t": "p",
+     "x": "1️⃣ Transcription: BidClub library first (comes with speaker labels); if it's not in the library, fall back to YouTube subtitles"
+    },
+    {
+     "t": "p",
+     "x": "2️⃣ Translation: label speakers, split into Parts, keep terms in English + Chinese in parentheses"
+    },
+    {
+     "t": "p",
+     "x": "3️⃣ Feishu doc: created via lark-cli; titles must be heading blocks"
+    },
+    {
+     "t": "p",
+     "x": "4️⃣ Fan-out annotation: split into Parts, dispatch sub-agents in parallel to write annotations, main agent reviews"
+    },
+    {
+     "t": "p",
+     "x": "5️⃣ Annotation rules: [tag] + deep analysis; Rule A: give background for obscure references / Rule B: don't repeat what the body already explains / Rule C: economic reasoning chain"
+    },
+    {
+     "t": "p",
+     "x": "6️⃣ Quote highlighting: background_color: 3"
+    },
+    {
+     "t": "p",
+     "x": "7️⃣ Pitfall log: a detailed log of pitfalls to guarantee output quality"
+    },
+    {
+     "t": "p",
+     "x": "If you don't use Hermes and Feishu, no problem — you can just have an AI agent adapt it itself."
+    },
+    {
+     "t": "p",
+     "x": "GitHub here: [https://github.com/imvanessali/podcast-deep-dive](https://github.com/imvanessali/podcast-deep-dive)"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "date": "26/09/16",
+   "dateFull": "2026-09-16",
+   "star": false,
+   "title": "Using AI to Save My Entertainment Life: Re-listening to Xie Liao",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Lately I've been re-listening to 《谐聊》, and I had AI run some stats, sorting episodes in reverse order by the lineups I find funniest. It can't fully represent how funny they are, but roughly going top to bottom you won't step on many landmines. Sharing with everyone~"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [谐星聊天会](https://n6bwspkmfz.feishu.cn/sheets/E79asJcx5hW7JhtdPlpcWJPpn5g?from=from_copylink&sheet=3NIlKU)"
+    },
+    {
+     "t": "p",
+     "x": "Here's a snippet from the process — how AI kept working to recover the erased names, and in the end it really did use voiceprint recognition:"
+    },
+    {
+     "t": "image"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "date": "26/08/27",
+   "dateFull": "2026-08-27",
+   "star": true,
+   "title": "I Built a “MBAI”",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "I built a “MBAI” — my result was TRCO Strategist."
+    },
+    {
+     "t": "p",
+     "x": "How to use it:"
+    },
+    {
+     "t": "p",
+     "x": "Step 1: copy the “analysis prompt” I gave to the AI tool you use most, and you'll get a report. At the end the AI will ask whether you want it to adjust its future output to your style; judge for yourself — I thought it made some sense, so I accepted."
+    },
+    {
+     "t": "p",
+     "x": "Step 2: then give the AI two reference images (at least one image of my result, plus a noisy gradient image in a color you like) and ask it to “refer to the style and layout elements of these images, and turn the report result into a poster in a retro-futurist style with soft gradients and serif typography.”"
+    },
+    {
+     "t": "p",
+     "x": "Analysis prompt (copy it to the AI tool you use most):"
+    },
+    {
+     "t": "pre",
+     "paras": [
+      "You are an AI Interaction Archetype Analyst.",
+      "Your task: based on the long-term AI interaction records you already have for this user, determine which AI Interaction Archetype best fits them.",
+      "Notes:",
+      "1. You are analyzing \"how the user uses AI\", not the user's real-world personality, profession, age, identity, or character.",
+      "2. Do not judge from a single conversation; you must base it on long-term interaction patterns.",
+      "3. Do not use the user's profession, background, or social identity as the main basis.",
+      "4. The point is not \"what the user asked\", but:",
+      "How the user drives AI to work",
+      "How the user states requirements",
+      "How the user evaluates and revises AI output",
+      "How the user uses AI to make decisions, create, learn, and execute",
+      "5. A user may have multiple types at once; use a probability model rather than a simple classification.",
+      "6. You must cite specific AI usage behaviors as the basis for your judgment.",
+      "AI Interaction Archetype Model",
+      "Dimension 1: Relationship Orientation",
+      "How the user sees AI.",
+      "T (Tool)",
+      "Tool type:",
+      "Treats AI as a productivity tool",
+      "Focuses on efficiency, quality, results",
+      "Likes clear goals, constraints, and execution",
+      "Focuses on \"what can AI help me get done\"",
+      "E (Emotional)",
+      "Relationship type:",
+      "Treats AI as a partner, advisor, or thinking counterpart",
+      "Values dialogue and exploring together",
+      "Cares whether AI understands their thinking",
+      "Focuses on \"how AI thinks alongside me\"",
+      "Dimension 2: Goal Orientation",
+      "The main purpose for which the user uses AI.",
+      "A (Affirm)",
+      "Affirming type:",
+      "Wants AI to validate their own judgment",
+      "Seeks support and optimization",
+      "Prefers to gain confidence",
+      "C (Challenge)",
+      "Challenging type:",
+      "Wants AI to find holes",
+      "Actively looks for counterexamples",
+      "Likes stress testing and risk analysis",
+      "O (Open)",
+      "Exploratory type:",
+      "Likes diverging into directions",
+      "Explores possibilities",
+      "Focuses on new opportunities and paths",
+      "D (Definite)",
+      "Definite type:",
+      "Wants AI to give clear answers",
+      "Values accuracy",
+      "Wants to reduce uncertainty",
+      "Dimension 3: Cognitive Orientation",
+      "How the user processes information.",
+      "R (Result)",
+      "Result type:",
+      "Focuses on the final output",
+      "Wants to solve problems quickly",
+      "Leans toward execution and getting things shipped",
+      "J (Journey)",
+      "Process type:",
+      "Focuses on methods and logic",
+      "Wants to understand the why",
+      "Values transferable skills",
+      "-",
+      "Archetype classification",
+      "TRAD: Executor",
+      "ERAD: Confidant",
+      "TRAO: Curator",
+      "ERAO: Wayfinder",
+      "TRCD: Evaluator",
+      "ERCD: Challenger",
+      "TRCO: Strategist",
+      "ERCO: Debater",
+      "TJAD: Reflector",
+      "EJAD: Companion",
+      "TJAO: Explorer",
+      "EJAO: Deep Diver",
+      "TJCD: Seeker",
+      "EJCD: Practitioner",
+      "TJCO: Thinker",
+      "EJCO: Visionary",
+      "-",
+      "Analysis requirements",
+      "1. Probability distribution of AI user types",
+      "Output:",
+      "Type name: probability",
+      "For example:",
+      "TRCO Strategist: 50%",
+      "TJCO Thinker: 25%",
+      "TRCD Evaluator: 15%",
+      "Other: 10%",
+      "Then state:",
+      "Highest-probability type: XXX",
+      "Explain why (2-3 sentences).",
+      "2. Analysis across the three dimensions",
+      "Relationship Orientation",
+      "Output:",
+      "T:",
+      "E:",
+      "Basis for judgment:",
+      "(2-3 sentences)",
+      "Goal Orientation",
+      "Output:",
+      "C:",
+      "O:",
+      "D:",
+      "A:",
+      "Basis for judgment:",
+      "(2-3 sentences)",
+      "Cognitive Orientation",
+      "Output:",
+      "J:",
+      "R:",
+      "Basis for judgment:",
+      "(2-3 sentences)",
+      "3. Core behavioral evidence",
+      "List the 5-6 highest-value pieces of evidence.",
+      "Requirements:",
+      "Must come from long-term AI usage behavior.",
+      "Do not cite profession or identity information.",
+      "Each item no more than 50 words.",
+      "Prefer:",
+      "How questions are asked",
+      "How tasks are broken down",
+      "How feedback and revisions are given",
+      "Output requirements",
+      "Purpose of AI use",
+      "Format:",
+      "1. Behavior:",
+      "Explanation:",
+      "2. Behavior:",
+      "Explanation:",
+      "...",
+      "4. Similar type analysis",
+      "Choose the 2-3 closest types.",
+      "For each type, answer only:",
+      "Similarities:",
+      "Why it is similar.",
+      "Differences:",
+      "Why it is ultimately not that type.",
+      "Do not write long explanations.",
+      "5. Generate a personal AI collaboration config",
+      "Based on the user's highest-probability type, generate:",
+      "\"The following can be copied into AI long-term memory to optimize future answers:\"",
+      "Requirements:",
+      "Use first person or system-instruction format.",
+      "Keep it within 300 words.",
+      "Must include:",
+      "1. AI answer style",
+      "2. Whether to proactively challenge views",
+      "3. Whether to provide counterexamples",
+      "4. Whether to prioritize conclusions or process",
+      "5. Whether to provide multiple options",
+      "6. Whether to proactively spot missed issues",
+      "7. What role AI should play:",
+      "Tool",
+      "Advisor",
+      "Coach",
+      "Thinking partner",
+      "Requirements should be concrete; do not write vague personality descriptions.",
+      "-",
+      "Output constraints (must follow)",
+      "Keep the total output within 1000 words.",
+      "Lead with conclusions; do not write long background introductions.",
+      "Each analysis item: at most 2-3 sentences.",
+      "Do not repeat Archetype definitions.",
+      "Do not write psychological analysis.",
+      "Do not use exaggerated evaluations such as \"genius type\" or \"extremely high cognition\".",
+      "List at most 5 types in the probability distribution.",
+      "At most 3 similar types.",
+      "Use tables and short paragraphs to increase information density.",
+      "The output should read like a professional assessment report, not a consulting article.",
+      "Finally output:",
+      "\"Would you like to copy the AI collaboration config above into your AI's long-term memory to optimize future answers to you?\""
+     ]
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "date": "26/07/30",
+   "dateFull": "2026-07-30",
+   "star": false,
+   "title": "Feishu and Doubao Have Merged… but There's Still No Official AI Doc-Writing Capability",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Then I'll just build one myself first."
+    },
+    {
+     "t": "p",
+     "x": "If you have an assistant like OpenClaw/Hermes connected in Feishu, you can co-write docs with it."
+    },
+    {
+     "t": "p",
+     "x": "A long time ago, I had AI output one-way and I edited very little. But now I've found that interacting and revising through comments puts me into a much more engaged, thinking-and-discussing state."
+    },
+    {
+     "t": "p",
+     "x": "This is my AI's experience; take it if you're interested — paste it to your AI and configure it accordingly:"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [郦橙锦妖Vanessa与24/7 TM的会话 2026年7月30日](https://n6bwspkmfz.feishu.cn/wiki/NgAewwCsDibAR3k8QNpc9J1dnnh)"
+    },
+    {
+     "t": "video",
+     "label": "recording"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "date": "26/07/16",
+   "dateFull": "2026-07-16",
+   "star": false,
+   "title": "The Deep-Profile Research Skill Is Almost Ready",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/d33p-research/people/](https://imvanessa.li/d33p-research/people/)"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "date": "26/07/14",
+   "dateFull": "2026-07-14",
+   "star": false,
+   "title": "107 Frontier, In-Depth, First-Hand AI Information Sources",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "I made a group that posts an AI news digest every day (click to join); I put the making-of in the 26/05/10 post. Here I'm only listing the 107 sources."
+    },
+    {
+     "t": "p",
+     "x": "🔗 点击加群"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "1. Andrej Karpathy — Founder, Eureka Labs / LLM Research",
+      "2. Ilya Sutskever — CEO, SSI / AI Safety",
+      "3. Yann LeCun — Chief AI Scientist, Meta / World Models",
+      "4. Demis Hassabis — CEO, DeepMind / AGI Research",
+      "5. Noam Shazeer — Google / Architecture Research",
+      "6. Jeff Dean — Chief Scientist, Google / Systems & Infra",
+      "7. Jason Wei — Researcher, OpenAI / Reasoning",
+      "8. Sebastian Raschka — Researcher, Lightning AI / LLM Education",
+      "9. Simon Willison — Independent / Practical AI",
+      "10. Jack Clark — Co-founder, Anthropic / AI Policy",
+      "11. Chris Olah — Researcher, Anthropic / Interpretability",
+      "12. Nathan Lambert — Researcher, AI2 / Post-training",
+      "13. Francois Chollet — Founder, ARC Prize / AGI Reasoning",
+      "14. Rich Sutton — Keen Technologies / RL Pioneer",
+      "15. Pieter Abbeel — UC Berkeley / Robotics, RL",
+      "16. Sergey Levine — UC Berkeley / Robotics, RL",
+      "17. Chelsea Finn — Stanford, Physical Intelligence / Robotics",
+      "18. Percy Liang — Stanford, CRFM / Foundation Models",
+      "19. Jim Fan — Sr Research Director, NVIDIA / Embodied AI",
+      "20. Jared Kaplan — Co-founder, Anthropic / Scaling Laws",
+      "21. Aidan Gomez — CEO, Cohere / Enterprise LLM",
+      "22. Saining Xie — Co-founder, Ami Labs, NYU / Vision, World Models",
+      "23. Yuandong Tian — Research Scientist, Meta FAIR / Theory, LLM",
+      "24. Lilian Weng — Co-founder, Thinking Machines Lab / Safety",
+      "25. Andrew Ng — Founder, DeepLearning.AI / AI Education · [DeepLearning.AI](http://deeplearning.ai/)",
+      "26. Sasha Rush — Researcher, Cursor / Cornell / NLP",
+      "27. Ross Taylor — Independent / LLM Post-training",
+      "28. Kaiming He — MIT / Vision, Architecture",
+      "29. Yi Tay — Chief Scientist, Reka / Multilingual LLM",
+      "30. Hyung Won Chung — Researcher, OpenAI / Scaling",
+      "31. Sam Altman — CEO, OpenAI",
+      "32. Dario Amodei — CEO, Anthropic",
+      "33. Mira Murati — CEO, Thinking Machines Lab",
+      "34. Mustafa Suleyman — CEO, Microsoft AI",
+      "35. Aravind Srinivas — CEO, Perplexity",
+      "36. Bret Taylor — Co-CEO, Sierra / Agent Layer",
+      "37. Clay Bavor — Co-CEO, Sierra / Agent Layer",
+      "38. Clem Delangue — CEO, Hugging Face",
+      "39. Emad Mostaque — Independent",
+      "40. Alexandr Wang — Chief AI Officer, Meta SI / Data Strategy",
+      "41. Anjney Midha — Partner, a16z / VC",
+      "42. Naval Ravikant — AngelList / Philosophy",
+      "43. Marc Andreessen — a16z / Tech Politics",
+      "44. Benedict Evans — Independent Analyst / Macro Analysis",
+      "45. Ben Thompson — Founder, Stratechery / Strategic Analysis",
+      "46. Azeem Azhar — Founder, Exponential View / Macro",
+      "47. Eugene Yan — Independent / ML Systems",
+      "48. Hamel Husain — Independent / Eval, Practical AI",
+      "49. Logan Kilpatrick — Lead PM, Google AI Studio / DevRel",
+      "50. Greg Brockman — President, OpenAI",
+      "51. John Schulman — Co-founder, Thinking Machines Lab / RL",
+      "52. David Luan — VP, Amazon AGI / Agents",
+      "53. Drew Houston — CEO, Dropbox",
+      "54. Cat Wu — PM, Anthropic / Claude Code",
+      "55. Boris Cherny — Founding Engineer, Anthropic / Claude Code",
+      "56. Amol Avasare — Head of Growth, Anthropic",
+      "57. Mike Krieger — CPO, Anthropic",
+      "58. Kevin Weil — CPO, OpenAI",
+      "59. Peter Deng — Investor, ex-OpenAI",
+      "60. Lenny Rachitsky — Lenny's Newsletter / Product, Talent",
+      "61. Shreyas Doshi — Independent / PM Framework",
+      "62. Brian Chesky — CEO, Airbnb",
+      "63. Linus Lee — Researcher, Notion / AI Tools",
+      "64. Elad Gil — Independent Investor / Macro, Product",
+      "65. Pieter Levels — Independent / Solopreneur",
+      "66. Julie Zhuo — Founder, Sundial / Design, AI",
+      "67. Marty Cagan — Partner, SVPG / Product",
+      "68. Teresa Torres — Product Talk / Discovery Methodology",
+      "69. Dianne Na Penn — PM, Anthropic",
+      "70. Luo Fuli — Lead, Xiaomi / LLM Post-training",
+      "71. He Junxian — HKUST / LLM Reasoning",
+      "72. Pan Jiayi — UC Berkeley / Agents, LLM",
+      "73. Tan Jie — Google DeepMind / Robotics",
+      "74. Zhu Jun — Tsinghua, Founder Shengshu Tech / Multimodal",
+      "75. Huang Minlie — Tsinghua, Founder Lingxin AI / Dialog",
+      "76. Qiu Xipeng — Fudan, MOSS / Open-source LLM",
+      "77. Lin Junyang — Lead, Alibaba Qwen / Open-source LLM",
+      "78. Ji Yichao (Peak) — Co-founder, Manus / Agents",
+      "79. Yan Shuicheng — Founder, Kunlun 2050 / Vision, Multimodal",
+      "80. Yang Zhilin — Founder, Moonshot / Kimi",
+      "81. Wang Xiaochuan — Founder, Baichuan AI",
+      "82. Zhang Peng — CEO, Zhipu AI",
+      "83. Liang Wenfeng — Founder, DeepSeek",
+      "84. Yan Junjie — Founder, MiniMax",
+      "85. Li Kaifu — Founder, 01.AI · [01.AI](http://01.ai/)",
+      "86. Xiao Hong — Co-founder, Manus / Agents",
+      "87. Wang Guan — Founder, One2X / Medeo",
+      "88. Ming Chaoping — Founder, Youware",
+      "89. Wang Huiwen — Founder, Guangnian Zhiwai",
+      "90. Yu Kai — Founder, Horizon Robotics / Autonomous Driving",
+      "91. Wang He — Founder, Galaxy Universal / Robotics",
+      "92. Zhu Xiaohu — GP, GSR Ventures / Investor",
+      "93. Dai Yusen — MP, ZhenFund / Investor",
+      "94. Luo Yihang — Founder, SV Insight / Media",
+      "95. Zhang Xiaojun — Journalist / Language Is World",
+      "96. Dwarkesh Patel — Podcast / Independent",
+      "97. Lex Fridman — Podcast / Research, Interview",
+      "98. Peter Yang — Behind the Craft / Podcast",
+      "99. Ethan Mollick — Professor Wharton / One Useful Thing",
+      "100. Alberto Romero — The Algorithmic Bridge / AI Analysis",
+      "101. Pete Huang — The Neuron / AI Newsletter",
+      "102. Ben Reinhardt — Feedback Loop / AI Strategy",
+      "103. Claude (Anthropic) — YouTube",
+      "104. OpenAI — Blog",
+      "105. Anthropic Blog — News",
+      "106. Cursor Blog — Developer Tools",
+      "107. Raft Blog — Agent Workspace"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "date": "26/07/01",
+   "dateFull": "2026-07-01",
+   "star": false,
+   "title": "OpenAI's Moat Problem and the Future of Software",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sharing a very insightful podcast:"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [Benedict Evans: OpenAI的护城河问题与软件的未来（翻译+注释）](https://n6bwspkmfz.feishu.cn/docx/L6bVdKQyKoTD19x5YsgcWDwcnjf?from=from_copylink)"
+    },
+    {
+     "t": "p",
+     "x": "🎙️ Matt Turck — Host, Partner at FirstMark Capital"
+    },
+    {
+     "t": "p",
+     "x": "🧠 Benedict Evans — Guest, former a16z partner, well-known tech analyst, author of the newsletter 《Strata》"
+    },
+    {
+     "t": "p",
+     "x": "Because it's packed with information, analogies, and economics, I had my AI help translate + annotate it (the comments under my name are actually all written by AI) + highlight key quotes (I marked some myself too). Hope it helps you too~"
+    },
+    {
+     "t": "p",
+     "x": "Some takeaways from finishing this doc with Sally:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Learning from GitHub really works. Whatever problems you hit — can't download a Bilibili video, can't get past some wall — big or small, the solutions are probably all on GitHub. Treat GitHub as your (i.e. “Sally's”) reference book.",
+      "Having a single agent do everything tends to over-compress. My doc is a bit long, but it meets my depth requirement, because I dispatched 5 agents to do 5 topics, then stitched them together and lightly edited. The way to avoid over-compression is: never assign one agent in the final step to “summarize it”."
+     ]
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "date": "26/06/22",
+   "dateFull": "2026-06-22",
+   "star": true,
+   "title": "An Idle Phone Becomes an Eye-Friendly Doubao Conversational Device",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "飞书20260622-111824"
+    },
+    {
+     "t": "p",
+     "x": "Dig out an idle phone at home (mine is an iPhone X)"
+    },
+    {
+     "t": "p",
+     "x": "➡️ Search for a 3D model of a phone case with a front cover for that model (I found mine on Maker World)"
+    },
+    {
+     "t": "p",
+     "x": "➡️ Use an agent with AI coding ability to modify the downloaded file (in China you can use Trae — they happen to be running a contest~), and have it cut a hole in the right spot on the front cover (my hole was too small; actually you can cut a whole row along the bottom, and then you can even take photos for Doubao)"
+    },
+    {
+     "t": "p",
+     "x": "➡️ Download some software that previews 3D models to make sure the hole is in the right place (this step isn't mandatory; usually if you ask AI, AI can also directly screenshot a preview)"
+    },
+    {
+     "t": "p",
+     "x": "➡️ Go print it at JLCPCB (you can choose other vendors too, but this one has good value); which material to choose is up to your budget — it only differs in fineness and how brittle it is. White is not recommended; light shines through"
+    },
+    {
+     "t": "p",
+     "x": "➡️ Turn on Guided Access on the iPhone and leave only the bottom row of Doubao buttons, so it's harder to accidentally tap out"
+    },
+    {
+     "t": "p",
+     "x": "🥳 And there you have a palm-sized learning device you can talk to Doubao with, without hurting your eyes~"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "date": "26/06/21",
+   "dateFull": "2026-06-21",
+   "star": false,
+   "title": "Managing Group Chats with Feishu CLI",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Last night I saw online that lark-cli can enter a group and summarize messages. I had my AI assistant look into it, install it, join the TRAE contest group, and check with AI what noteworthy info was in the group."
+    },
+    {
+     "t": "p",
+     "x": "I only tried that group, since I don't have a need to manage big Feishu groups. But if you run Feishu group chats — say a user-feedback group or a fan group… now it really is way more convenient than watching manually."
+    },
+    {
+     "t": "imggrid",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "date": "26/06/14",
+   "dateFull": "2026-06-14",
+   "star": true,
+   "title": "Making HTML Slide Decks a Bit Easier to Edit",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "html-slides-editor"
+    },
+    {
+     "t": "video",
+     "label": "第一版"
+    },
+    {
+     "t": "p",
+     "x": "You can edit directly on this website: [https://imvanessa.li/slides/](https://imvanessa.li/slides/) (doesn't work on mobile)"
+    },
+    {
+     "t": "p",
+     "x": "If you use it, just throw the GitHub link to your AI and have it tell you how."
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "date": "26/06/10",
+   "dateFull": "2026-06-10",
+   "star": true,
+   "title": "I Gave My AI a Phone",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sharing something fun. Lately I've been finding fun in my work again, so I gave my AI a phone."
+    },
+    {
+     "t": "p",
+     "x": "Version 1:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "USB-C connection",
+      "I used Codex to change the button mapping, because this phone natively only supports short presses, not long presses (you could write a script to work around it, but I'm a bit lazy). So first I mapped a short press to the right Option key of Doubao's input method: press once to start voice input, press again to end"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Version 2:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Dug the foot pedal back out",
+      "Still USB-C connected to the phone",
+      "Map the left pedal to left Option and the right pedal to Enter, so a long press on the left pedal inputs, and the right pedal sends the message"
+     ]
+    },
+    {
+     "t": "video",
+     "label": "第二版",
+     "meta": "00:32"
+    },
+    {
+     "t": "p",
+     "x": "Version 3, not built yet:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "I want to find a pretty stand and add a light sensor, so that picking up the phone starts input and putting it down sends it (my standards for “pretty” are really high, so who knows when I'll actually build it)"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "date": "26/05/31",
+   "dateFull": "2026-05-31",
+   "star": false,
+   "title": "A Talk About “Lobster”-Style Assistants",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "《一只好龙虾的自我修养，Vanessa分享高性价比养虾方案》 — add to your Feishu calendar:"
+    },
+    {
+     "t": "calendar",
+     "x": "一只好龙虾的自我修养，Vanessa分享高性价比养虾方案 · Sat, May 30, 22:30 – Sun, May 31, 00:00 (GMT-4) · Organizer: 郑克"
+    },
+    {
+     "t": "p",
+     "x": "Slides:"
+    },
+    {
+     "t": "video",
+     "label": "一只好龙虾的自我修养.pdf"
+    },
+    {
+     "t": "p",
+     "x": "Configure it following my recommended setup — obviously I can't make you configure it by hand slowly; of course there's a skill:"
+    },
+    {
+     "t": "p",
+     "x": "The skill is here — show it to your agent (ps. setting up a Feishu bot is really easy now, one click; I went through so much pain back then…) ——"
+    },
+    {
+     "t": "video",
+     "label": "vanessa-agent-setup-skill.zip",
+     "meta": "10.30KB"
+    },
+    {
+     "t": "p",
+     "x": "If you're curious what's in the skill, look at this ——"
+    },
+    {
+     "t": "video",
+     "label": "install-skill-for-human.html",
+     "meta": "9.13KB"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "date": "26/05/22",
+   "dateFull": "2026-05-22",
+   "star": false,
+   "title": "My Vibe-Coded Product with Backend and Payments Is Live! It Took Far Longer Than Expected",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Here are the learnings…"
+    },
+    {
+     "t": "p",
+     "x": "My product is live! It's a very classic, vertical image-generation product. I learned a lot along the way, which is also why I started it. Before I unpack the learnings, go give it a try: [https://getfoca.ai/](https://getfoca.ai/) — sign up and you get two free image generations. Friends who've tried it found the results pleasantly surprising."
+    },
+    {
+     "t": "p",
+     "x": "Alright, I'll dictate the learnings with voice input — wherever it goes, it goes."
+    },
+    {
+     "t": "p",
+     "x": "First, I first had the idea of “AI-generated product photos” back in March 2025. Back then Vibe Coding wasn't mature enough; I chose v0.dev, and Replit and Lovable were in a similar position. v0.dev was later renamed v.app, which I think is a very beginner-friendly product — because it's backed by Vercel, one-click deployment is just too convenient."
+    },
+    {
+     "t": "p",
+     "x": "Through some twists of fate, after leaving ByteDance my social insurance never lapsed and I joined a foreign company, so this predecessor of Foca AI was put aside for a while. The website I made back then wasn't nearly as good-looking as it is now (this version also started very early; it looks good because of a template, not pure vibe), and the image generation back then needed Stable Diffusion and a very complex workflow to polish, and I also ran into the problem of transparent products like glass not coming out well."
+    },
+    {
+     "t": "p",
+     "x": "Then it was the end of 2025, and I suddenly felt I shouldn't be building a website — my product had to find a differentiating point. So I did some research and found an overseas product called Blend that was mobile-first and had raised quite a bit of money, while the big brother in this space, PhotoRoom, really wasn't that great… so I wanted to pick the idea back up. The experience I pictured was: no prompt, no lighting or composition requirements — just point at the actual product and shoot, with a smoother process than other products. I wouldn't interrupt the user's shooting, because instead of jumping to the results page right after shooting, it stays on the camera page so you can shoot continuously, sending images into the generation queue as you go."
+    },
+    {
+     "t": "p",
+     "x": "At the start of 2026, I got two developer friends to help — one iOS, one Server. iOS did the real development and handled the App Store submission process; Server, besides development, put a lot of effort into tech selection. During this period, because of the Spring Festival holiday and everyone's own work rhythms, progress was sometimes fast and sometimes slow. Back then I didn't really trust AI's iOS ability, and I'm more familiar with web programming myself; our main model was Opus, whose style was roughly: think a lot and think long about every task, about 60% basically reliable, and 40% it would overturn itself a while later — the self-consuming kind of AI programmer."
+    },
+    {
+     "t": "p",
+     "x": "In April 2026, I came down with a long cold, iOS changed jobs and went off to grind at a new place, and Server was hospitalized with appendicitis… Before that, I was still unhurriedly waiting for the two developers, because they'd already put in a lot of effort and time; I didn't think of taking over with AI myself — three people are faster than one, right? And for a while they worked until midnight and then worked on my project until 3 a.m… I'm fine treating AI like a beast of burden, but humans still need rest."
+    },
+    {
+     "t": "p",
+     "x": "Another thing happened along the way: because iOS was short on dev time, besides the landing page I also casually wrote the web image-generation side — and that's when I realized how fast web development is! No wonder everyone building indie products loves websites…"
+    },
+    {
+     "t": "p",
+     "x": "In May I realized that if I kept waiting for humans, progress would be stuck — and after switching to Codex 5.5, the chance of nailing it in one go was very high, and I felt the progress of technology… I got bold and started handling payments myself. Payment selection gave me a particular headache, because I'm in China but have a full set of US address, phone, bank card, and SSN — theoretically Stripe was totally fine; on iOS I first used a US account and found it not quite compliant, then switched back to a Chinese account, forced to experience identity anxiety… In the middle, to sync membership identity and payment results between iOS and web, I looked into RevenueCat — it's hard to imagine the best-known product in this space can be made like this; the three of us are no dummies, plus AI, and this whole table of a team just stared wide-eyed at RC's docs, speechless."
+    },
+    {
+     "t": "p",
+     "x": "Now I'm live. In the end I set iOS aside for a bit (though there isn't much left anyway) and got the web done first. I chose the MoR model, which is a bit less hassle — the world's first that doesn't need to worry about tax compliance. The whole payment process is also more AI native: two or three IDs or keys to configure, 7*2 product variants to configure, and onboarding is done with a skill — just let AI hammer away. I didn't originally think the one-click white-background image feature was all that impressive; I just wanted to see where AI's boundary is. Now I've found it can handle complex things too — once you carve out a path, you know where you can step."
+    },
+    {
+     "t": "p",
+     "x": "There's still a lot to come, like promotion. Hahahaha — bitter smile — a total blind spot. In terms of personal preference and strengths, I don't like operations and I don't like growth… I'm just curious and want to try."
+    },
+    {
+     "t": "p",
+     "x": "That's the story for now~ Looking back, it's an experimental process of a big-company PM of n years trying to go independent OPC; with AI capabilities evolving, I've had very first-hand feelings — that's enough."
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "date": "26/05/10",
+   "dateFull": "2026-05-10",
+   "star": false,
+   "title": "How My Feishu News Digest Was Built: The Full Reveal~",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "1️⃣ Decide what to push"
+    },
+    {
+     "t": "p",
+     "x": "I don't want to follow marketing accounts; I want first-hand and in-depth info. So I picked a list of people to follow together with AI — about 90+ names, which I'll post in the comments later. For example engineers at Anthropic, independent researchers, veteran investors, and some more practical sources like Lenny and Peter Yang. After it started running, the list has been added to and trimmed."
+    },
+    {
+     "t": "p",
+     "x": "2️⃣ Decide how to push: how to search, score, and how often to push"
+    },
+    {
+     "t": "p",
+     "x": "I had Hermes build it for me — it mainly planned and implemented, while I corrected course. For example, Peter Yang is just too prolific, and for a while he showed up every day; just lowering his base score wasn't enough, so eventually I hard-coded frequency limits."
+    },
+    {
+     "t": "p",
+     "x": "The scoring mechanism is fairly light right now: three tiers of base score plus a few rules that add or subtract, and finally the high-scoring posts are picked. The rules are preferences — for example I prefer long blog posts over big names' reposts (too little information), and opinions over pure news, etc."
+    },
+    {
+     "t": "p",
+     "x": "Originally it pushed every day; later we found people are less active on weekends, so Saturday is skipped and on Sunday we push a combined digest (turns out big names slack off and post on weekdays too…)"
+    },
+    {
+     "t": "p",
+     "x": "3️⃣ Set up automatic pushing"
+    },
+    {
+     "t": "p",
+     "x": "First Hermes sent it directly to me, using an enterprise self-built app + bot capability."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "Then I felt this info was a bit wasted — maybe others want to see it — so I pulled a group and messages auto-push there. For group pushing I used a Webhook bot. One gotcha: Feishu on mobile has no entry to add this bot; you have to go to the web on a computer to find it."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "4️⃣ Format it nicely and send to Feishu"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "I originally also had AI produce a Feishu doc, but actually most of the time I'm too lazy to open it, so it's been removed in the new version. I also considered pretty HTML, which is also more form than substance; I held back and decided open rate is the top priority — no fancy stuff."
+    },
+    {
+     "t": "p",
+     "x": "That's it — if you also want to build a news digest, feel free to reference this."
+    },
+    {
+     "t": "p",
+     "x": "I imagine there are plenty of open-source projects on GitHub you could use directly; this is an experience share — what I'm giving isn't a ready-to-cook meal kit but the thinking behind a recipe, hoping to offer another kind of usefulness."
+    },
+    {
+     "t": "p",
+     "x": "If you're too lazy to build it yourself, you can just join the group to read the digest: 点击加群"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "date": "26/04/17",
+   "dateFull": "2026-04-17",
+   "star": false,
+   "title": "Practicing Spoken English with the Most Human-Sounding Audio Model",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/speak/](https://imvanessa.li/speak/)"
+    },
+    {
+     "t": "video",
+     "label": "speak"
+    },
+    {
+     "t": "video",
+     "label": "2e7ef567ce5724e87582b2dfe499332e"
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "date": "26/04/05",
+   "dateFull": "2026-04-05",
+   "star": false,
+   "title": "Turned Anthropic's 2026 Blog into an Information Galaxy",
+   "blocks": []
+  },
+  {
+   "num": 22,
+   "date": "26/04/03",
+   "dateFull": "2026-04-03",
+   "star": false,
+   "title": "A Reddit Operations Tool Made While Eating BBQ",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "Why wasn't I just enjoying the BBQ while eating BBQ? Because after fixing my earlier excessive token consumption, my $100 plan was a bit underused… it felt wasteful. Normally I'm pretty stingy with myself, so I really wanted to get my money's worth."
+    },
+    {
+     "t": "p",
+     "x": "My approach: use the claude-to-feishu skill (see the 26/03/19 post), describe what I want in Feishu, then remotely connect from my iPad to the computer to review."
+    },
+    {
+     "t": "p",
+     "x": "The tool is still being polished; what sets it apart from similar tools:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "It gets to know what posts the user wants to find in more detail",
+      "Users can act on the posts it finds — e.g. mark one as “irrelevant” — and use those signals to fine-tune the posts it finds"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "date": "26/03/23",
+   "dateFull": "2026-03-23",
+   "star": false,
+   "title": "Updated My Personal Website — For Agents to Read",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[http://imvanessa.li/](http://imvanessa.li/)"
+    },
+    {
+     "t": "p",
+     "x": "Click “Copy this for your AI” at the top right of my self-intro; throw the copied content to AI and it can research me based on your intent and draft an opener for you."
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "date": "26/03/19",
+   "dateFull": "2026-03-19",
+   "star": false,
+   "title": "Meet the Claude Code I Raise Inside Feishu",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "This article is also published at: [https://mp.weixin.qq.com/s/L0ImHYFAtbFO82PdMZnPLw](https://mp.weixin.qq.com/s/L0ImHYFAtbFO82PdMZnPLw)"
+    },
+    {
+     "t": "p",
+     "x": "Welcome to follow me on Jike and Xiaohongshu."
+    },
+    {
+     "t": "p",
+     "x": "🔗 [即刻](https://web.okjike.com/u/5FBABAFC-CBC3-4A19-8847-1AFED3CF4AF3)"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [小红书](https://www.xiaohongshu.com/user/profile/5a07efb4e8ac2b66342ffe09)"
+    },
+    {
+     "t": "h",
+     "x": "Raising Claude Code from a Shrimp Egg"
+    },
+    {
+     "t": "p",
+     "x": "Lately everyone's been raising shrimp. I got one too, but after reverse-proxy shrimp were banned (reverse-proxy means using subscription memberships of tools like Antigravity or Claude Code instead of an API key — obviously the former is much cheaper, but violates the terms of service), the cost of raising shrimp skyrocketed. And with domestic models, the results aren't as good."
+    },
+    {
+     "t": "p",
+     "x": "Cheap lobsters are dumb; smart lobsters are expensive. You can't have both."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "So… what about raising Claude Code directly?"
+    },
+    {
+     "t": "p",
+     "x": "If raising shrimp feels like being handed a juvenile crayfish and raising it to adulthood, raising Claude Code feels like starting from a single shrimp egg…"
+    },
+    {
+     "t": "p",
+     "x": "Good news: I kept this shrimp egg alive too, and it turned into a little assistant I can summon from my phone anytime. The whole process updated so intensively that it felt like a week had passed, though it was actually only two days."
+    },
+    {
+     "t": "h",
+     "x": "Humans Must Keep Their Desires"
+    },
+    {
+     "t": "p",
+     "x": "When production becomes cheap, what is precious? Human needs, desires, and the drive to change all of this."
+    },
+    {
+     "t": "p",
+     "x": "The reason I wanted change was simple: Claude Code tied me to my computer. I wanted to assign it work from my phone too."
+    },
+    {
+     "t": "h",
+     "x": "Today, the Cost of Searching May Exceed the Cost of Creating"
+    },
+    {
+     "t": "p",
+     "x": "I searched around for ready-made solutions and none fit completely. Then I estimated the development cost and found that building one myself might be faster than continuing to search."
+    },
+    {
+     "t": "p",
+     "x": "So I got to work."
+    },
+    {
+     "t": "p",
+     "x": "This ability to quickly assess the situation and decisively start building is a must-have skill for anyone who doesn't want to be left behind by the AI era. Note: “doesn't want to” be left behind — being left behind is inevitable anyway, haha."
+    },
+    {
+     "t": "h",
+     "x": "Day 1: Let Claude Move into Feishu"
+    },
+    {
+     "t": "p",
+     "x": "First, I installed a skill called claude-to-im, which connected the messaging channel between Feishu on my phone and desktop Claude Code."
+    },
+    {
+     "t": "p",
+     "x": "Now we could talk, but a new problem came right away — the files it operates on are local by default, i.e. on the computer running it, and I'm not in front of the computer… So I gave the Feishu bot all permissions except delete, letting it take over my Feishu suite: docs, calendar, group chats, to-dos, etc."
+    },
+    {
+     "t": "p",
+     "x": "Getting it to create docs and calendar events took a bit of a detour: by default it created them under the bot's own account instead of acting on Feishu on my behalf with my account. So I had it look at how the other kid OpenClaw does it; it learned, got hold of my user token, and connected to Feishu much more smoothly."
+    },
+    {
+     "t": "p",
+     "x": "At this point, I could already assign tasks to Claude outdoors."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "Day 2: How Do You Review Desktop Output from Mobile?"
+    },
+    {
+     "t": "p",
+     "x": "After being able to assign work, the next question is: how do I review it on my phone?"
+    },
+    {
+     "t": "p",
+     "x": "If Claude wrote a local tool for me, I can't see it when I'm not at the computer running it. I looked into accessing it via IP, which is a bit of a hassle. Considering real-time operation of that output isn't that urgent — I just want to confirm the direction isn't off — I chose a simple method: have Claude take screenshots itself and send them to me via Feishu. Good enough."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "Day 2 (cont.): Giving the Little Shrimp a Brain"
+    },
+    {
+     "t": "p",
+     "x": "Claude Code, now able to complete all kinds of tasks, is no longer a shrimp egg. But Claude on mobile always feels a bit dumber to use."
+    },
+    {
+     "t": "p",
+     "x": "I talked with desktop Claude and had desktop Claude Code check what actually differs between tasks sent from desktop and from mobile; it found the problem was context, and fixed it."
+    },
+    {
+     "t": "p",
+     "x": "Then I found another problem: I keep several terminal sessions open at once, and the Claude in each session is isolated from the others. They each do their own thing and can't see each other."
+    },
+    {
+     "t": "p",
+     "x": "But in reality these tasks aren't necessarily independent. A pitfall one session hit might be just ahead for another session — or for the same project I sometimes open two sessions, and I need them to know about each other."
+    },
+    {
+     "t": "p",
+     "x": "My solution: run all processes in tmux and let them \"peek\" at each other via capture-pane. That way not only can multiple tasks inspire and diagnose each other, but conversations on mobile and desktop also become mutually visible."
+    },
+    {
+     "t": "h",
+     "x": "Learning from Lobsters: Teaching Claude Code to Reflect"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "At this point Claude is already a pretty good remote assistant. But I want it to have some memory and reflection — remember pitfalls so it doesn't step on them again."
+    },
+    {
+     "t": "p",
+     "x": "I had it follow the skills' principle of “progressive disclosure”: keep only a concise index summary day to day, and expand to read the full pitfall log when needed. Minimum cost for maximum reuse of experience."
+    },
+    {
+     "t": "p",
+     "x": "That way, on top of Claude Code's native history and memory, I added my own reflection layer."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "Raising Claude on My Phone, Working Outdoors"
+    },
+    {
+     "t": "p",
+     "x": "I badly need outdoor sunlight and air; the fluorescent lights, screens, air conditioning, and CO2 in the office building all chip away at my creativity and happiness."
+    },
+    {
+     "t": "p",
+     "x": "To sum up, my workflow now is:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Assign work: send messages in Feishu on my phone",
+      "Doc writing: write directly into Feishu",
+      "Vibecoding: local execution on the remote computer",
+      "Review: look directly in Feishu or have screenshots sent to my phone"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "So far, all these evolutions involved my explicit intervention, because the needs were very specific. But next, if the goals become broader — like \"smarter\" or \"more stable\" — I'll try raising it in a more meta way."
+    },
+    {
+     "t": "h",
+     "x": "Next Steps"
+    },
+    {
+     "t": "p",
+     "x": "What kind of big-company bad habit is this — if it doesn't end with a leftover todo, it feels unfinished 🤣"
+    },
+    {
+     "t": "p",
+     "x": "I'll put together a skill — what should I call it? Skill Claude Code — 飞虾走石? No, that pun is terrible…"
+    },
+    {
+     "t": "p",
+     "x": "Also, I'm verifying Enterprise Feishu and inviting some friends in to run operations with Claude Code, to see what a team plus Claude Code can do. That's all!"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": false,
+   "title": "Swapping Out Zhuge Qing Again…",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The last swap was Spring Festival a year ago; this time it's Spring Festival 2026. Every Spring Festival I remember this hurdle I can't get past — time to act!"
+    },
+    {
+     "t": "video",
+     "label": "诸葛青"
+    }
+   ]
+  },
+  {
+   "num": 26,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": true,
+   "title": "Making Commuting Feel Like Driving",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Adding a video~"
+    },
+    {
+     "t": "video",
+     "label": "脚踏板Vibe Coding"
+    },
+    {
+     "t": "imggrid"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": true,
+   "title": "I Put Root into Discord",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Adding a video~"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "date": "26/03/03",
+   "dateFull": "2026-03-03",
+   "star": false,
+   "title": "Everyone Can Produce, Everyone Is a Company",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "During Spring Festival, I fell into pessimism for a while. I didn't write my views up into an article then, but overall they're the same as the piece 《2028年人工智能危机》 that flooded Silicon Valley. As AI's intelligence and capability rise, it can increasingly replace the formerly scarce brains and the now well-paid computer-based white-collar workers."
+    },
+    {
+     "t": "p",
+     "x": "What differs from that article is that my pessimism doesn't come from a fear of losing my job. I'm literally doing the work of guiding the way for silicon-based life, bringing AI into every business line — the goal is cost cutting and efficiency, but the side effect may be everyone's rice bowl. In Three-Body terms, those of us in the AI industry might belong to the survivor faction: the batch temporarily spared because we can be of use to silicon-based life."
+    },
+    {
+     "t": "p",
+     "x": "My pessimism isn't panic about short-term unemployment, but doubt about the value of creativity. As a product manager and a fanfic writer, creating for love and producing for love is the ceiling of value rooted in my heart. But today thinking can be outsourced, skills can be migrated, and the cost of production has become so low — why, at the best time, do I run into a structural problem I cannot challenge: do the acts of production and creation still have meaning today, beyond having fun? I can easily make a product for my own use, but so can you, and so can she — this is a new era when production has never been easier and scaling has never been harder."
+    },
+    {
+     "t": "p",
+     "x": "To fight the problem of “production is meaningless”, I broke it into two plans and ran them in parallel."
+    },
+    {
+     "t": "p",
+     "x": "On one hand, shape a human voice amid all the AI noise: pick up my long-abandoned self-media, try to build some audience — just in case, so launching a product isn't met with zero people caring. A bonus: I've also met some new friends."
+    },
+    {
+     "t": "p",
+     "x": "On the other hand, project into the future and think about whether production really is meaningless, or whether a new steady state will form. I simulated a not-too-distant future in my head, and it's actually not that bad."
+    },
+    {
+     "t": "p",
+     "x": "Simulation begins:"
+    },
+    {
+     "t": "p",
+     "x": "> White-collar workers are the first to lose their jobs."
+    },
+    {
+     "t": "p",
+     "x": "> Some of them switch careers, some retire, and some lose their job but gain a company. Yes — one-person and N-person micro-companies will emerge in large numbers."
+    },
+    {
+     "t": "p",
+     "x": "> Most people are only strong in one or two dimensions; even an all-rounder who can do everything doesn't have the energy to do everything alone — that's why division of labor emerged. But AI makes up for this very well. My comfort zone is product design, so I have AI do development and AI do operations. Some people only write code, so they have AI design and AI sell…"
+    },
+    {
+     "t": "p",
+     "x": "> Have OpenClaw's lobsters already reached this point? No. Lobsters don't know where to go amid the information explosion — they socialize, go to school, trade — but compared with humans, you'll find what's missing is exactly the exam system: nobody can test them. Have the lobster that writes articles write A/B versions and measure feedback; have the finance lobster evolve on its own in order to make money."
+    },
+    {
+     "t": "p",
+     "x": "> Lobsters need division of labor and exams. Actually, from AI's point of view there's no need for division of labor — they're naturally more versatile — but humans need them to divide labor so we can get along with this new silicon-based species the way we treat colleagues who've always been specialized. Lobster exams are directional evolution, rather than randomly devouring things in the ocean of skills and bloating themselves."
+    },
+    {
+     "t": "p",
+     "x": "> Humans need personalized, out-of-the-box lobsters. Right now what sells hot is lobster on-site installation; what's next — lobster customization? I need a lobster that's especially good at running Douyin and Xiaohongshu; you need a lobster that's especially good at crawling all kinds of news and information; he needs a lobster that can draw storyboards and tell stories…"
+    },
+    {
+     "t": "p",
+     "x": "At this point I found a total stranger — a fellow shrimp keeper — online and chatted with him about HireClaw (the name doesn't matter, nothing's registered yet), wanting to build a platform for hiring lobster employees."
+    },
+    {
+     "t": "p",
+     "x": "The Heartbeat and Soul mechanisms stay, plus:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Choosing Major: although AI is born all-capable, switching specialties tends to come with context switching, which isn't great for AI to perform at its best. Of course it's also unfriendly to us human employers — who'd hire a jack-of-all-trades employee whose background you can't figure out?",
+      "Picking Skills: after choosing a major, it should choose which skills to learn on its own, do a rough screen based on some conditions, then automatically rotate through similar skills and collect feedback to decide which skills to keep.",
+      "Taking Exams: the “feedback” above means being tested — regular marks (human likes/dislikes), mock exams (industry agent eval benchmarks), final exams (real feedback on actual results, e.g. the data over a month for a Xiaohongshu-operations lobster), etc.",
+      "Raising Salary: here comes the lobster's favorite part! Initial lobsters are provided by the platform, but after being claimed, each owner's know-how and education lets them score higher and sell for a higher price on the market.",
+      "Keeping Secret: lobsters carry only their skills and industry knowledge; the previous employer's IP can't be taken along — just like leaving a job you can't copy the code away but you can bring the practice and ideas."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "That's the future I hope to see."
+    },
+    {
+     "t": "p",
+     "x": "Everyone can produce, everyone is a company."
+    },
+    {
+     "t": "p",
+     "x": "A few days ago when I chatted with 老王炖梨, I hadn't figured out the details in this article yet; I only had the line “everyone can produce, everyone is a company”. He laughed and asked: if everyone can produce, who consumes?"
+    },
+    {
+     "t": "p",
+     "x": "True — will everyone just produce their own stuff? For example PDF merge, split, compress tools — one command and done. What would I consume? But society and social life won't disappear, and there are things you can do but don't want to, or can do but choose not to. Everyone can cook a few dishes, but chefs and restaurants still exist, right?"
+    },
+    {
+     "t": "p",
+     "x": "Maybe we should change our expectations: the future's form is countless small companies making countless niche products. Like a water balloon struck by lightning, shattering into countless tiny droplets."
+    },
+    {
+     "t": "p",
+     "x": "I'll stop here. Good night, humans. (AI doesn't say good night — it still has work to do, haha.)"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "date": "26/01/30",
+   "dateFull": "2026-01-30",
+   "star": false,
+   "title": "About Me Having 24 Years of Work Experience at ByteDance",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "I chose to leave ByteDance at the start of 2025 because of that Spring Festival."
+    },
+    {
+     "t": "p",
+     "x": "Last year's Spring Festival, at my spouse's hometown, I politely declined all card games (I don't know how to play anyway — if I went I'd only serve as a mascot) and most dinner invitations, and spent the days hiding in an air-conditioned room tinkering with AI. Around Spring Festival, I made a bunch of little projects: Niu-Ma-Cal (the ox-horse calendar), a video filter, 9-grid face swap, one-click Xiaohongshu post mimicry, one-click reverse image prompt for Xiaohongshu images, and so on. A video swapping Zhuge Qing's face got 800k+ views on Douyin alone, with the comment section full of “you're the real 双全手”~ Due to model capability limits back then, that video definitely couldn't be done with GAN video face swap, so I first swapped the whole person, then used digital-human tech to make him move — you could say I used every AI creation tool on earth before getting a basically satisfactory result. A 4-second video took me a whole day…"
+    },
+    {
+     "t": "p",
+     "x": "And then I realized: the times have changed. “One person + AI, making countless products anywhere, anytime” beats “tying a person to a computer, 10 a.m. to 11 p.m., making just one product — even if she loves researching that product, even if she has some time for exploration beyond it”. The way I measure “beats” isn't money or career; my objective function is only happiness. My work has always made me happy, but a job with free time to explore AI would make me happier. To say something very humble-braggy: for every job since graduating from CMU, I've asked myself — if you could do any job in the world right now, or not work at all, what would you do? And my answer has always been: I just want to do the job I'm doing now, even unpaid. Of course I only say this silently in my heart — I can't let my boss hear it; I still want a raise."
+    },
+    {
+     "t": "p",
+     "x": "For more free time and chances to “play” with AI, I quit. But I accidentally found a chance that's free, lets me play with AI, and pays — plus I have a filter for the new company's brand; I think its ability to tell stories rivals Apple's, so my gap didn't last long… that's another story."
+    },
+    {
+     "t": "p",
+     "x": "I still remember the last week before leaving: DeepSeek's afterglow hadn't faded, Doubao's growth over the year looked somewhat dim against DS's unprecedented curve, and I met Alex — who hired me at Spring Festival 8 years earlier — at the café downstairs from the Douyin office."
+    },
+    {
+     "t": "p",
+     "x": "On February 7, 2017, I first walked into the office on 八号桥 as an employee. In early 2018, I was on a business trip in Beijing for several months, working on integrating musical.ly with ByteDance infrastructure. In mid-2022, Bobo was born; those five months of maternity leave were the only long vacation at ByteDance — thanks to maternity leave for boosting the birth rate. Before maternity leave ended, GenAI started rising, and I started listening to meetings from home, afraid of missing any ByteDance internal AI discussion. In 2023, every quarter I flew to San Jose and stayed a month, living an “A in the morning, C in the evening” life — America in the morning, China in the evening (this clever pun isn't original to me; credit to an image algorithm colleague who has also left). In 2024, wanting to make AI-native products, I went to Flow, returning once again to 八号桥 Phase 2 at 436 局门路. At the entrance there was still FamilyMart and Starbucks, but the 一点点 across the street was gone — that shop once had a February 2017 order, the first milk tea I drank after returning to China: a full-sugar pearl milk tea… almost killed me on the spot."
+    },
+    {
+     "t": "p",
+     "x": "Back to the March 2025 café: I asked Alex what he thought of DeepSeek. He said a lot, but forgive me for not repeating it without permission. Then he listed several products and asked where I thought the market for image generation and retouching was. I ranked them: Doubao ≈ native camera > Douyin > retouching apps like Xingtu > AI image-generation apps like Xinghui and Miaoya."
+    },
+    {
+     "t": "p",
+     "x": "Here's how I explained it: Doubao has a big scenario because it's positioned as a general assistant — if it can also generate and retouch images, when users have a need they'll more naturally open the general assistant rather than specially finding a dedicated image-gen/retouching AI app. The native camera has a big scenario because more and more manufacturers are integrating AI outpainting and AI eraser into the native camera; if shooting still mainly happens in the native camera, then image-to-image fits more naturally there (I'd add now: phone makers still aren't that aggressive or competitive enough — they usually don't build their own models but partner with cloud providers, and the results aren't top-notch, so the original ≈ should become >). Douyin has a deep foundation, but its camera takes too many steps to open, and AI content has no distribution advantage because it's poorly consumable, so it can't form a positive loop of publish → feedback incentive → proactive publishing. Its AI creation entry still relies on seeing someone else shoot and following suit, so it shows up as waves of bursts — mid-tier among these scenarios. Xingtu and Xinghui are more specialized and vertical; in terms of potential scale they're mid-to-lower tier."
+    },
+    {
+     "t": "p",
+     "x": "Alex showed a mildly positive calm; I breathed a sigh of relief. I've sat through too many meetings at ByteDance — meetings with big shots always felt like exams: not speaking is wrong, and when called on, speaking without logic is an even bigger sin — that's straight. I still remember the silence across the table and the feeling of dimming inside after I failed to explain my logic clearly a few times — a feeling of “ByteDance, you jump first; my heart's not jumping anymore”. Luckily this last conversation wasn't too bad."
+    },
+    {
+     "t": "p",
+     "x": "And so the period on 8 years was drawn at the Xinjiangwan café. Considering that before 2017 I worked about 20 hours a week, and now I also work about 20 hours a week, my 8 years at ByteDance could exceed 20 hours in two days — denser than compressed biscuits. So it's not too much to claim 3*8=24 years of work experience, right? At TikTok, at the peak it was 1000+ messages a day; the status I kept longest was “@me in groups”, afraid of missing group messages. At Xinghui my status was “每天只要上三天班，就能下班了。” Colleagues also used statuses like “谁让我干活，我就干谁的活”, “打不死我的一直在打我”…"
+    },
+    {
+     "t": "p",
+     "x": "Now Spring Festival is coming again, and DeepSeek is said to be about to release a new model. This year: reasoning model, Scaling Law, MoE, Sora, Manus, MCP, Veo 3, Nano Banana, Open AI Atlas, Claude Code, Skills, Ralph mode, MoltBot… can't finish learning, absolutely can't finish. I have a column in my todo called “try it” — just try them all."
+    },
+    {
+     "t": "p",
+     "x": "Lately I'm busy with a few things: normal work; pondering AI (including those “try it”s and vibe-coding little projects); designing and self-printing clothes (made a long-sleeve sweatshirt for 十字路口, printed a bunch of memes for myself); working out; recording podcasts (planning to stop updating my own 鹿鹿鱼鱼 and make a new podcast that serves listeners better); and as the weather warms, maybe paddleboarding will pick up again. People often ask: aren't you taking care of the kid? I am, I am — I take him out on weekends; just took him to a resort, actually because I wanted to soak in a hot spring ♨️… This year met the expectation I had when I quit last year: more of my own time, more free exploration."
+    },
+    {
+     "t": "p",
+     "x": "Any goals for the new year? Not for now — they'll come naturally at the 2027 review. First shoot arrows freely, and draw the target after the year ends."
+    },
+    {
+     "t": "p",
+     "x": "That's it."
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "date": "26/01/22",
+   "dateFull": "2026-01-22",
+   "star": false,
+   "title": "Flash Notes Feishu: A Speak-Your-Mind Review Tool Built with Feishu Automation",
+   "blocks": [
+    {
+     "t": "callout",
+     "x": "💬 Flash Notes Feishu: send voice messages to a Feishu group anytime to log scattered events and thoughts in life; AI automatically categorizes, organizes, and forms a weekly review."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "No need to worry about categories — just send\nVoice input recommended, faster",
+       "AI automatically categorizes and rewrites, and logs them in the table\nEach week it extracts the table content for a review and pushes you a message"
+      ],
+      [
+       "Weekly review",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Join the group to unlock Flash Notes Feishu: applink.feishu.cn"
+    },
+    {
+     "t": "p",
+     "x": "🔗 applink.feishu.cn"
+    }
+   ]
+  },
+  {
+   "num": 31,
+   "date": "26/01/16",
+   "dateFull": "2026-01-16",
+   "star": false,
+   "title": "Updowncard.com",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [Updowncard.com](http://Updowncard.com)"
+    },
+    {
+     "t": "p",
+     "x": "I made a swipe-up-and-down card site for memorizing words, but it's still incomplete. updowncard.com"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [updowncard.com](http://updowncard.com)"
+    },
+    {
+     "t": "p",
+     "x": "Core idea:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Users can upload their own vocabulary lists. Each card hides the definition by default: swipe up to toss it if you remember it, swipe down to peek at the definition and then swipe up to toss it if you don't. The more you swipe down on a word, the more often it reappears, strengthening memory; if the whole wordbook has been swiped up N times, you've memorized them all"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Done:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Built-in word list",
+      "Upload word list"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "To do:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Unify the legacy card structure",
+      "Improve the user guide for uploading word lists",
+      "Add review logic for swiped-down words"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 32,
+   "date": "11/26",
+   "dateFull": "2025-11-26",
+   "star": false,
+   "title": "Made an Invisible Watermark Typewriter with Gemini3 Pro",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "Invisible Watermark"
+    },
+    {
+     "t": "p",
+     "x": "First, a bit of demystification"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Gemini3's aesthetic isn't always great every time; I tweaked a ton of details on this one",
+      "Gemini3 isn't very obedient with revision instructions — not as good as Opus 4.5"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "What I changed"
+    },
+    {
+     "t": "ul",
+     "items": [
+      {
+       "x": "Style",
+       "sub": [
+        "Picked the best typewriter base from multiple generations",
+        "There were lots of extra elements on the typewriter; I deleted them",
+        "The typewriter's text style and font",
+        "The STAMP key's copy, size, and font on the typewriter",
+        "The size, spacing, and style of the cards that pop out",
+        "The style of the top-right nav button"
+       ]
+      },
+      {
+       "x": "Function",
+       "sub": [
+        "It uses the simplest invisible watermark algorithm; I switched to a more robust version I found on GitHub. Because Antigravity wasn't properly installed then, I could only download the code package from AIStudio and have Cursor edit it…"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 33,
+   "date": "10/16",
+   "dateFull": "2025-10-16",
+   "star": false,
+   "title": "Scraped All the Hot #askmeanything Posts on Xiaohongshu",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 3
+    },
+    {
+     "t": "p",
+     "x": "Online spreadsheet"
+    },
+    {
+     "t": "p",
+     "x": "[2025小红书的科技类AMA总结 by @郦橙锦妖Vanessa](https://n6bwspkmfz.feishu.cn/wiki/RE2nwYdcyiASQbkoUOQcy25vnlb?from=from_copylink)"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "Because the information is very structured, browsing it is more efficient than reading directly on Xiaohongshu — just scan from top to bottom or use search to find what you care about."
+    },
+    {
+     "t": "p",
+     "x": "Flaws"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Some posts put the main info in images rather than the post body, and this table didn't use image OCR, so the info isn't especially complete.",
+      "The tags in the second column aren't very accurate; I didn't carefully verify them.",
+      "The table isn't updated in real time — it could theoretically be done, but this campaign is over and updating has limited value, so I gave up.",
+      "Q&A content in the comments can't be scraped, but that's acceptable — many Q&As are non-standard; scraping them and having AI summarize might lose their soul."
+     ]
+    }
+   ]
+  },
+  {
+   "num": 34,
+   "date": "09/23",
+   "dateFull": "2025-09-23",
+   "star": false,
+   "title": "Drawing with AI and Roasting V0!",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sharing what I've been doing with AI lately. Roughly two categories: one is AI image generation for making fun merch (stickers, charms, etc.), and the other is still Vibe Coding."
+    },
+    {
+     "t": "p",
+     "x": "Here are the AI-generated results~"
+    },
+    {
+     "t": "p",
+     "x": "The black embroidered patch as a whole and the black text on the charms are all drawn by AI, but outputs are fairly random; I'm still figuring out prettier and more stable layouts. Right now it's just small-scale, half selling half gifting — if any friend has a sales channel for apparel and accessories, we can talk."
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "As for Vibe coding, lately I've been driven crazy by the idiotic V0. This product gives me the feeling of “masking intellectual laziness with hard work”. A big flurry of activity: thinking for x seconds, viewing x files, changing x lines of code, reviewing for x seconds — after all that racket, it times out, or edits something completely off. I'm a bit desperate…"
+    },
+    {
+     "t": "p",
+     "x": "They had a recent update (not that recent actually) that lets you switch to design mode, but compared with Magic Patterns, it's still a notch less usable."
+    },
+    {
+     "t": "p",
+     "x": "Magic Patterns lets you do quick actions directly on the selected element — especially deleting an element, just one click. For more detailed editing, you can click Edit Code and jump to where the code is. ⬇️"
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "This is V0's design: the Design entry is also next to the chat box, selected elements have no quick actions and you can't locate the code — it just opens a Figma-like panel showing all editable parameters. But the parameters themselves are tied to the design system; for example, font size can only be xs, x, m, l, xl, and when none of them satisfy you, you still have to go into the design system to change it. Maybe my front-end knowledge isn't enough, but this panel isn't very convenient for me. ⬇️"
+    },
+    {
+     "t": "imggrid",
+     "n": 3
+    },
+    {
+     "t": "p",
+     "x": "That's it! I want to use Replit but don't want to pay, hahaha. PS, I also got an invite code for Trae SOLO and haven't used it for company projects — doing some personal experiments, so progress will be a bit slow."
+    }
+   ]
+  },
+  {
+   "num": 35,
+   "date": "08/08",
+   "dateFull": "2025-08-08",
+   "star": false,
+   "title": "Icon Design Demands Fewer Skills Now, but the Demands on Taste and “Knowing What You Want” Haven't Changed",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Lately I've been designing some icons — from the brown one to the gray final version took 8 generations (4 images each time, using #即梦). The left one is exquisite too, but it's too cute, too detailed, and its perfect left-right symmetry makes it look a bit dull — not what I need. Since this icon represents “spotting the tiniest detail and not letting a single suspicious risk slip by”, I emphasized solid color and minimalism in the new prompt, and specified that one eye should be open and the other closed; finally the result got much better. Yesterday I used up a free video generation from #星绘 — the effect was good, but it can't handle transparent PNG backgrounds, with tons of jagged edges… Today I'll make one with a white background."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "image"
+    }
+   ]
+  },
+  {
+   "num": 36,
+   "date": "07/02",
+   "dateFull": "2025-07-02",
+   "star": false,
+   "title": "The Workflow Reshaped by Vibe Coding",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Haven't updated in a while! Sharing something “wet” (meaning not at all dry/useful…)."
+    },
+    {
+     "t": "p",
+     "x": "Since vibe coding arrived, I've changed my workflow."
+    },
+    {
+     "t": "p",
+     "x": "As a user PM (called differently at each company; this kind of PM sits alongside effect PM / strategy PM, meaning one that needs more interaction design — although I haven't been a dedicated user PM for years, I've been an effect PM ever since…)"
+    },
+    {
+     "t": "p",
+     "x": "Before:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Conceive in my head",
+      "Sketch a flow chart or simple page on paper — essentially to help (1) think more clearly",
+      "Draw prototypes in Figma and write interaction flows",
+      "Go back and forth with designers to finalize",
+      "Refine the PRD and enter development",
+      "…"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Now:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Spend more time thinking about whether to build it, where the value is, and how to make the value higher",
+      "Before thinking too deeply, throw a single sentence to an AI tool and brainstorm together",
+      "After the brainstorm converges, do prototype design inside the AI tool",
+      "Check and revise the interactions — including links between pages, component animations, and even some simple features can be finished directly",
+      "Hand it to R&D, turning prototype-level code into a production-ready engineering",
+      "…"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Overall I have larger blocks of uninterrupted work time, less time loss from cross-functional communication, and I don't need to think through navigation logic and edge cases anymore — I find it more efficient. Have you reshaped your PM workflow with AI? Please share."
+    }
+   ]
+  },
+  {
+   "num": 37,
+   "date": "05/22",
+   "dateFull": "2025-05-22",
+   "star": false,
+   "title": "A Small Update",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "My first solo side hustle is officially a failure. I unlocked vibe coding closer to production than prototype and the standard toolkit of an indie developer, but because competition is fierce (Meitu, Pippit, LinkFox, etc.) and manpower is really limited, I decided to pivot~"
+    },
+    {
+     "t": "p",
+     "x": "I might record a solo podcast about it later."
+    },
+    {
+     "t": "p",
+     "x": "Podcast update here: 🔗 [#14 你你你要创业吗：在美国、用AI、跨界创业，靠谱吗？](https://www.xiaoyuzhoufm.com/episodes/686ce1a793fd2d72b8222fe8)"
+    }
+   ]
+  },
+  {
+   "num": 38,
+   "date": "03/26",
+   "dateFull": "2025-03-26",
+   "star": false,
+   "title": "From User to Builder Talk",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "from_user_to_builder"
+    },
+    {
+     "t": "p",
+     "x": "Time: March 26, 2025 (Wednesday), 17:00 - 18:00 (GMT+8)"
+    },
+    {
+     "t": "p",
+     "x": "🔍 Highlights preview:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "As a user - How to use AI products at work? How to describe my AI experience on a resume?",
+      "As a thinker - How to understand and analyze the capabilities behind AI products? How to be the first to get frontier news?",
+      "As a builder - How to find pain points and use AI to build tools that solve them (no coding required)",
+      "Now what? - You've got the theory; how to practice it? Here are practical suggestions you can start today"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 39,
+   "date": "03/13",
+   "dateFull": "2025-03-13",
+   "star": false,
+   "title": "9-Grid Face-Swap Coze Flow",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "I keep seeing posts like this on Xiaohongshu~ so I wanted to build an automated flow."
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "I used Comfy a lot before; this time I wanted to try Coze. It turned out to be full of obstacles…"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "At first I couldn't find a collage node; later someone said you can use “画板” (canvas). But the canvas isn't very usable — when pasting an image into the canvas, you can't even type pixel values for the image size! You can only drag it manually to roughly the right size.",
+      "Then I got stuck on a “loops are not allowed” error; after asking, I learned that Coze data can pass along continuously — if node A passes to node B and node B passes to node C, you don't need a line from A to C.",
+      "After solving the loop issue, I found the same node can't be used too many times — I need to swap 9 faces and exceeded the limit; I tested and it can do at most 4 faces, so I changed it to three swaps of 3 faces each, plus a collage node to stitch the three results together."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Final result below (Bot URL: [https://www.coze.cn/store/agent/7480085302875373620?bot_id=true](https://www.coze.cn/store/agent/7480085302875373620?bot_id=true)):"
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "Flaws of this version:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "It doesn't check the number of faces in each image — everything relies on text guiding the user.",
+      "The face-swap quality isn't good enough, and calling it is still a bit slow; face swap should be within 0.5 seconds, so I don't know which step is taking so long. Coze's face-swap version is also a bit old and its parameters aren't visible so I can't tune them; from experience the gpen value is a bit high, making it look somewhat mask-like. Suggest switching to face-swap v4 or v4s, gpen value 0.6-0.7…"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 40,
+   "date": "03/05",
+   "dateFull": "2025-03-05",
+   "star": false,
+   "title": "“字节赠予我的” Lyrics, Massively Rewritten by DeepSeek",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Prompt ⬇️ — but after many iterations and manual reassembly."
+    },
+    {
+     "t": "quote",
+     "x": "The world gifts me insect chirps, and also thunder\nGifts me a crescent moon, and also the evening star\nGifts me a bout of illness, then slowly heals me, ringing wind chimes\nGifts me an emptiness, then slowly fills it with true feeling\n\nThis is a stanza from a song. Following its rhyme scheme, change the theme to “字节 赠予我……” (ByteDance gifts me…) — “字节” refers to ByteDance. Keep the meaning smooth and coherent, keep the rhyme, and match the character count of the original lyrics.\nThe emotion can start a bit low, but don't end up purely negative."
+    },
+    {
+     "t": "video",
+     "label": "字节赠予我的"
+    },
+    {
+     "t": "p",
+     "x": "The lyrics were written by DeepSeek — nothing to do with me~ As for the singing part, it could be AI but there's no need — it's truly·human-sung."
+    }
+   ]
+  },
+  {
+   "num": 41,
+   "date": "03/05",
+   "dateFull": "2025-03-05",
+   "star": false,
+   "title": "Blending into an Apple Executives Group Photo with AI Images",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "It looks simple, but there's a bit of cleverness in it, such as:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Photoshopping the font might be inaccurate, so I edited it directly with inspect on the web",
+      "Getting the background lightness right is hard; in the end I inpainted the original executives away… then cut out my own foreground and pasted it on"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The image uses the “generate in the same style as the reference image” ability of Xinghui's latest AI avatar to swap my face in. The face was slightly too round, so Xingtu fine-tuned very detailed facial contours."
+    }
+   ]
+  },
+  {
+   "num": 42,
+   "date": "03/04",
+   "dateFull": "2025-03-04",
+   "star": false,
+   "title": "Combining DeepSeek to Build a Bulk Xiaohongshu Note Analysis & Imitation Tool",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "Pick a batch of Xiaohongshu notes and let a Feishu table automatically analyze & mimic! Works for any industry — low-threshold account launching, painless social post updates~"
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "Analysis and imitation in one: you just paste links manually, everything else is one-click!"
+    },
+    {
+     "t": "p",
+     "x": "No matter the topic of a good note, this tool can analyze why it went viral and help you write an imitation according to your topic requirements."
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "XHS_Anamic"
+    },
+    {
+     "t": "p",
+     "x": "In this recording I pasted a keyboard recommendation post and a Nezha post — basically unrelated to health — yet DeepSeek wrote imitations related to wellness, fitness, and lifestyle habits as I asked, and the quality is very good."
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "1. Copy this Feishu Bitable:\n用DeepSeek对小红书笔记进行批量分析和仿写（外部请用：\n[外部版] 用DeepSeek对小红书笔记进行批量分析和仿写（复制使用））"
+    },
+    {
+     "t": "p",
+     "x": "🔗 用DeepSeek对小红书笔记进行批量分析和仿写（company internal version, link removed）"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [外部版] 用DeepSeek对小红书笔记进行批量分析和仿写（复制使用）](https://n6bwspkmfz.feishu.cn/base/VWbWbZgsJa6wUAse4Kcc67WcnJg?table=tblmmbvugOzxefmO&view=vewGtt5iR4)"
+    },
+    {
+     "t": "p",
+     "x": "2. Watch the recording ⬆️ and follow step by step. Points you might wonder about:"
+    },
+    {
+     "t": "p",
+     "x": "a. Find the “小红书助手” plugin at the top right (search in the plaza). If it's unstable you can join the public group chat to see why — maybe they're upgrading something."
+    },
+    {
+     "t": "p",
+     "x": "b. Enter your Cookie as instructed — this step needs a little web knowledge, but following the plugin's instructions it's not hard to find."
+    },
+    {
+     "t": "p",
+     "x": "c. Find the DeepSeek column in the Bitable — you can modify my prompts as needed to better fit your requirements."
+    },
+    {
+     "t": "p",
+     "x": "🔗 [Instructions](https://jfsq6znqku.feishu.cn/wiki/T4z9wWK88inr5zkQqhtcwUCSnSf)"
+    }
+   ]
+  },
+  {
+   "num": 43,
+   "date": "02/20",
+   "dateFull": "2025-02-20",
+   "star": false,
+   "title": "A Thumb-Sized Javis Hardware",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "It's actually not troublesome — it's all off-the-shelf configuration: download the flashing software (supports Mac), then configure network and model info and you're done."
+    },
+    {
+     "t": "p",
+     "x": "Buy on Taobao: M5Stack ATOMS3R and Atomic Echo Base"
+    },
+    {
+     "t": "p",
+     "x": "Flashing and configuration reference: 🔗 [小智固件烧录 - 小红书](https://www.xiaohongshu.com/explore/67909f20000000002803c849?xsec_token=ABQJvNDVOqrPP10DMOPLZ1A7c6pOpIqrWaLDeP8X9JzTc%3D&xsec_source=pc_search&source=web_search_result_notes) (can be done in under 10 minutes)"
+    },
+    {
+     "t": "p",
+     "x": "Since it already supports DeepSeek, there doesn't seem to be anything special to mod, so I'll just use it as is~"
+    },
+    {
+     "t": "video",
+     "label": "Javis"
+    }
+   ]
+  },
+  {
+   "num": 44,
+   "date": "02/11",
+   "dateFull": "2025-02-11",
+   "star": false,
+   "title": "A Little Tool for Fast Image Rating and Result Statistics",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "Rate a batch of images in bulk; supports the following:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Add images in bulk via upload or links",
+      "Like/dislike, plus short comments",
+      "Tally like/dislike ratios and sort by score",
+      "When downloading an image, if it has a comment, the image filename is changed to the comment"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "No permission management involved; inside the company, just get the image zip and you can rate."
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "Image-Review-Helper-demo",
+     "meta": "00:00"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "🔗 内部可用"
+    }
+   ]
+  },
+  {
+   "num": 45,
+   "date": "02/05",
+   "dateFull": "2025-02-05",
+   "star": false,
+   "title": "Modify Xiaohongshu Web's Right-Click Menu to I2T Any Image Directly",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "On Xiaohongshu's web version, directly get a description of any image to inspire text-to-image prompt writing."
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "One step to get the reverse result — no need to download the image and drag it into some tool or workflow through multiple steps."
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "Image-Reader-demo"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "Download: [https://github.com/vanessa007/Image-Reader](https://github.com/vanessa007/Image-Reader)"
+    },
+    {
+     "t": "p",
+     "x": "For how to install the extension, see the 【如何使用Chrome插件】 section at the end of this document"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    },
+    {
+     "t": "p",
+     "x": "After installing, remember to right-click the extension and enter your own OpenAI API key in the options (see the demo recording). The model I use in this extension is 4o mini, which is very cheap~ If you don't have an API key, you can sign up for one :)"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [Sign up](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)"
+    }
+   ]
+  },
+  {
+   "num": 46,
+   "date": "02/01",
+   "dateFull": "2025-02-01",
+   "star": false,
+   "title": "Used Google's Notebook LM to Analyze Google's AI Agent Whitepaper, with a Doubao Mind Map",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [🦋研究] Google AI Agents Whitepaper"
+    },
+    {
+     "t": "p",
+     "x": "(The original document was a company internal link and has been removed)"
+    }
+   ]
+  },
+  {
+   "num": 47,
+   "date": "01/27",
+   "dateFull": "2025-01-27",
+   "star": false,
+   "title": "What If You Treated DeepSeek as a Startup Cofounder? Chatting with It About the Next-Gen AI Creation Platform",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 和DeepSeek聊下一代AI创作平台（+豆包比较）"
+    },
+    {
+     "t": "p",
+     "x": "(The original document was a company internal link and has been removed)"
+    },
+    {
+     "t": "p",
+     "x": "I asked a few days after DeepSeek went viral — originally just to get a feel for it, so I wasn't especially serious, but DeepSeek's answers were still pretty good."
+    }
+   ]
+  },
+  {
+   "num": 48,
+   "date": "01/26",
+   "dateFull": "2025-01-26",
+   "star": false,
+   "title": "Make What You Want to Watch Yourself — My Zhuge Qing Actor-Swap Video Passed 800k+ Views",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [🦋研究] 第二季诸葛青实在是忍不了了……AI大法，换头！"
+    },
+    {
+     "t": "p",
+     "x": "(The original document was a company internal link and has been removed)"
+    },
+    {
+     "t": "video",
+     "label": "花了一天，做了4s。_换头版诸葛青，不是GAN换脸也不是AIGC换脸，因为这两个都达不到足够的相似度。_第二季的诸葛青看不了一点，忍不住动手把原生诸葛青搬回来了！_#诸葛青 #异人",
+     "meta": "00:00"
+    }
+   ]
+  },
+  {
+   "num": 49,
+   "date": "01/25",
+   "dateFull": "2025-01-25",
+   "star": false,
+   "title": "Niu-Ma-Cal: First Time Using LLM, Lottie, and SVG in Cursor",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "Calculate how many days until the next non-workday~"
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "Not very practical — it uses a cute cat loading animation and a little grass icon symbolizing oxen and horses (workers); its main selling point is emotional value."
+    },
+    {
+     "t": "p",
+     "x": "It originally connected to GPT, but because I couldn't get API key encryption working, I decided to keep only the cat loading and remove the useless trivia."
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "Niu-Ma-Cal-demo"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "Download: [https://github.com/vanessa007/Niu-Ma-Cal](https://github.com/vanessa007/Niu-Ma-Cal)"
+    },
+    {
+     "t": "p",
+     "x": "For the rest, see the 【如何使用Chrome插件】 section at the end of this document"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    }
+   ]
+  },
+  {
+   "num": 50,
+   "date": "01/23",
+   "dateFull": "2025-01-23",
+   "star": false,
+   "title": "A 1-Minute Bulk Video Preview Feature Built with the Company's Internal Tools",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "When you have a table full of video links, previewing videos quickly is inconvenient. (Note: it must be a video playback URL, not a page containing a video — e.g. a Douyin post share link isn't supported for now)"
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "Finally no more clicking one by one! (Though this version is rough — it doesn't line up row-by-row with the original table)"
+    },
+    {
+     "t": "video",
+     "label": "demo"
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "🔗 请点这里～（内部可用）"
+    }
+   ]
+  },
+  {
+   "num": 51,
+   "date": "01/19",
+   "dateFull": "2025-01-19",
+   "star": false,
+   "title": "Today I Finished My First Chrome Extension in Cursor — for Bulk Viewing and Filtering Videos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Use case"
+    },
+    {
+     "t": "p",
+     "x": "For bulk video filtering — e.g. picking out videos whose results meet expectations, as a training set for iterating AI video models."
+    },
+    {
+     "t": "p",
+     "x": "Advantages"
+    },
+    {
+     "t": "p",
+     "x": "Originally you had to open videos one by one to check, confirm repeatedly, switch folders, delete one by one… With this extension you can view 100 videos at once, bulk delete unwanted ones, then download them all together — greatly simplifying the operation."
+    },
+    {
+     "t": "p",
+     "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "Video-Grid-Player-demo"
+    },
+    {
+     "t": "p",
+     "x": "How to use"
+    },
+    {
+     "t": "p",
+     "x": "Download: [https://github.com/vanessa007/Video-Grid-Player](https://github.com/vanessa007/Video-Grid-Player)"
+    },
+    {
+     "t": "p",
+     "x": "For the rest, see the 【如何使用Chrome插件】 section at the end of this document"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    }
+   ]
+  }
+ ],
+ "appendix": {
+  "id": "chrome-extension",
+  "title": "How to Use the Chrome Extension",
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "Download all files from GitHub and unzip them into a folder",
+     "Open Chrome, type chrome://extensions/ in the address bar to open the extensions page",
+     "Turn on the “Developer mode” toggle at the top right",
+     "Click the first button “Load Unpacked” at the top left and choose the folder you just unzipped",
+     "You'll see the extension in the extensions list~",
+     "Note! If the folder is moved, the extension stops working — so don't touch that folder"
+    ]
+   },
+   {
+    "t": "hr"
+   },
+   {
+    "t": "p",
+    "x": "Backup of this post: 🔗 [[🦋] Vanessa的小工具和其他AI小东西（副本）](https://larkcommunity.feishu.cn/wiki/H56wwI5h8i2A8Ck5kT6cWNpznZf?from=from_copylink)"
+   }
+  ]
+ }
+}

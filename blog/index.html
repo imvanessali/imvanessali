@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小工具和其他 AI 小东西 · Vanessa Li</title>
+  <meta name="description" content="Vanessa Li 的 51 篇 AI 小工具和实践记录（中英双语）— 小工具和其他 AI 小东西。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0b;
+      --bg-soft: #111113;
+      --bg-card: #0e0e10;
+      --line: #1f1f23;
+      --line-soft: #18181c;
+      --text: #ededee;
+      --text-soft: #c9c9cf;
+      --muted: #8b8b93;
+      --faint: #63636b;
+      --accent: #4ade80;
+      --accent-soft: #86efac;
+      --accent-dim: rgba(74, 222, 128, 0.12);
+      --star: #fbbf24;
+      --mono: 'JetBrains Mono', 'Courier New', monospace;
+      --sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      --bar-h: 58px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* faint grid, matching the calm terminal aesthetic of projects.imvanessa.li */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(#1b1b20 1px, transparent 1px),
+        linear-gradient(90deg, #1b1b20 1px, transparent 1px);
+      background-size: 72px 72px;
+      -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.12) 45%, rgba(0,0,0,0.45));
+      mask-image: linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.12) 45%, rgba(0,0,0,0.45));
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 65% 45% at 15% 0%, rgba(74, 222, 128, 0.06), transparent 70%),
+        radial-gradient(ellipse 55% 40% at 92% 100%, rgba(74, 222, 128, 0.045), transparent 70%);
+    }
+
+    ::selection { background: var(--accent); color: #0a0a0b; }
+
+    a { color: var(--accent-soft); text-decoration: underline; text-decoration-color: rgba(74, 222, 128, 0.3); text-underline-offset: 3px; transition: color 0.15s, text-decoration-color 0.15s; }
+    a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+    button { font: inherit; color: inherit; }
+
+    /* ---------- progress ---------- */
+    #progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0;
+      background: var(--accent);
+      z-index: 100;
+      transition: width 0.08s linear;
+      opacity: 0.85;
+    }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 70;
+      background: rgba(10, 10, 11, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.72rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .brand:hover { color: var(--accent); }
+    .brand .dot { color: var(--accent); }
+    .brand .crumb { color: var(--faint); }
+
+    .top-link {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .top-link:hover { color: var(--accent); }
+
+    .topbar-right {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-wrap svg {
+      position: absolute;
+      left: 10px;
+      width: 13px;
+      height: 13px;
+      stroke: var(--faint);
+      pointer-events: none;
+    }
+    #search {
+      width: 230px;
+      max-width: 100%;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      padding: 0.44rem 1.7rem 0.44rem 1.9rem;
+      outline: none;
+      transition: border-color 0.2s, width 0.2s;
+    }
+    #search::placeholder { color: var(--faint); }
+    #search:focus { border-color: rgba(74, 222, 128, 0.55); }
+    #search::-webkit-search-cancel-button { display: none; }
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      width: 20px;
+      height: 20px;
+      border: none;
+      background: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      line-height: 1;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+    }
+    .search-clear:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+    .search-clear.show { display: flex; }
+
+    .count {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.18rem 0.6rem;
+      white-space: nowrap;
+    }
+    .count.filtering { color: var(--accent); border-color: rgba(74, 222, 128, 0.4); }
+
+    .lang-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--line);
+      flex-shrink: 0;
+    }
+    .lang-toggle button {
+      background: none;
+      border: none;
+      padding: 0.2rem 0.1rem;
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .lang-toggle button:hover { color: var(--text); }
+    .lang-toggle button[aria-pressed="true"] { color: var(--accent); }
+    .lang-toggle button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+    .lang-toggle .sep { color: #3a3a40; }
+
+    .toc-toggle {
+      display: none;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.36rem 0.6rem;
+      color: var(--text-soft);
+      cursor: pointer;
+    }
+    .toc-toggle:hover { border-color: rgba(74, 222, 128, 0.45); }
+
+    /* ---------- hero ---------- */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 3.2rem 1.5rem 1.6rem;
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: clamp(1.9rem, 4.6vw, 3rem);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.01em;
+    }
+    .hero-sub {
+      margin-top: 0.85rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.1rem;
+    }
+    .hero-sub a { text-decoration: none; }
+    .hero-sub .sep { color: var(--faint); }
+    .media-note {
+      margin-top: 1.1rem;
+      display: inline-block;
+      max-width: 64ch;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border: 1px dashed #2d2d34;
+      border-radius: 8px;
+      padding: 0.5rem 0.85rem;
+      background: rgba(255, 255, 255, 0.015);
+      line-height: 1.6;
+    }
+    .media-note::before { content: 'ⓘ '; color: var(--accent); }
+
+    /* ---------- layout ---------- */
+    .layout {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.8rem 1.5rem 5rem;
+      display: grid;
+      grid-template-columns: 258px minmax(0, 1fr);
+      gap: 2.8rem;
+      align-items: start;
+    }
+
+    /* ---------- TOC ---------- */
+    .toc {
+      position: sticky;
+      top: calc(var(--bar-h) + 1rem);
+      max-height: calc(100vh - var(--bar-h) - 2rem);
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .toc-head {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      flex-shrink: 0;
+    }
+    .toc-head-count { color: var(--faint); }
+    .toc-close {
+      display: none;
+      margin-left: auto;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      width: 24px;
+      height: 24px;
+      color: var(--muted);
+      cursor: pointer;
+      line-height: 1;
+    }
+    .toc-list {
+      overflow-y: auto;
+      padding: 0.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      scrollbar-width: thin;
+      scrollbar-color: #2a2a31 transparent;
+    }
+    .toc-list::-webkit-scrollbar { width: 6px; }
+    .toc-list::-webkit-scrollbar-thumb { background: #2a2a31; border-radius: 3px; }
+    .toc-item {
+      display: grid;
+      grid-template-columns: 1.9rem 1fr;
+      column-gap: 0.4rem;
+      align-items: baseline;
+      padding: 0.42rem 0.55rem;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.38;
+      border-left: 2px solid transparent;
+      transition: background 0.15s, color 0.15s;
+    }
+    .toc-item:hover { background: rgba(255, 255, 255, 0.04); color: var(--text); }
+    .toc-item.active {
+      background: var(--accent-dim);
+      border-left-color: var(--accent);
+      color: var(--text);
+    }
+    .toc-num { font-family: var(--mono); font-size: 0.68rem; color: var(--accent); }
+    .toc-date { font-family: var(--mono); font-size: 0.64rem; color: var(--faint); grid-column: 2; justify-self: end; }
+    .toc-title {
+      grid-column: 1 / -1;
+      margin-top: 0.1rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .toc-item.appendix .toc-num { color: var(--muted); }
+
+    /* mobile drawer backdrop */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .backdrop.show { opacity: 1; pointer-events: auto; }
+
+    /* ---------- entries ---------- */
+    .entries { min-width: 0; }
+    .entry {
+      padding: 2.4rem 0 1.8rem;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: calc(var(--bar-h) + 1.2rem);
+    }
+    .entry:first-child { border-top: none; padding-top: 0.4rem; }
+    .entry-head { margin-bottom: 1rem; }
+    .entry-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .entry-num { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .entry-num:hover { text-decoration: underline; }
+    .entry-date {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.05rem 0.55rem;
+      font-size: 0.66rem;
+      color: var(--muted);
+    }
+    .entry-star { color: var(--star); font-size: 0.78rem; }
+    .entry-title {
+      margin-top: 0.55rem;
+      font-size: clamp(1.28rem, 2.2vw, 1.58rem);
+      font-weight: 600;
+      line-height: 1.32;
+      letter-spacing: 0.005em;
+    }
+
+    .entry-body { color: var(--text-soft); font-size: 0.95rem; line-height: 1.82; }
+    .entry-body > * { max-width: 100%; }
+    .entry-body p { margin: 0.8rem 0; white-space: pre-line; }
+    .entry-body h3 {
+      margin: 1.55rem 0 0.45rem;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: 0.02em;
+    }
+    .entry-body h3::before { content: '▸ '; color: var(--accent); font-family: var(--mono); font-size: 0.85em; }
+    .entry-body ul, .entry-body ol { margin: 0.55rem 0 0.95rem; padding-left: 1.4rem; }
+    .entry-body li { margin: 0.42rem 0; padding-left: 0.1rem; }
+    .entry-body li::marker { color: var(--accent); font-family: var(--mono); font-size: 0.85em; }
+    .entry-body li ul { margin: 0.35rem 0 0.2rem; }
+    .entry-body li ul li::marker { color: var(--muted); }
+
+    .entry-body blockquote {
+      margin: 1rem 0;
+      padding: 0.75rem 1.1rem;
+      border-left: 2px solid #3a3a40;
+      border-radius: 0 8px 8px 0;
+      background: rgba(255, 255, 255, 0.02);
+      color: #b9b9c1;
+      white-space: pre-line;
+      font-size: 0.92rem;
+    }
+
+    .callout {
+      margin: 1rem 0;
+      padding: 0.85rem 1.05rem;
+      border-left: 2px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      background: var(--accent-dim);
+      color: var(--text);
+      font-size: 0.92rem;
+    }
+
+    .cal {
+      display: flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      margin: 0.9rem 0;
+      padding: 0.6rem 0.85rem;
+      border: 1px dashed #2d2d34;
+      border-radius: 8px;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .entry-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.84rem;
+      border: 1px solid var(--line);
+    }
+    .entry-body td {
+      border: 1px solid var(--line);
+      padding: 0.6rem 0.8rem;
+      vertical-align: top;
+      white-space: pre-line;
+      color: var(--text-soft);
+    }
+    .entry-body td:first-child { color: var(--text); background: rgba(255, 255, 255, 0.02); width: 44%; }
+    .entry-body td:empty::before { content: '—'; color: var(--faint); }
+
+    /* media placeholder chips */
+    .media {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.2rem 0.55rem;
+      width: fit-content;
+      max-width: 100%;
+      margin: 0.75rem 0;
+      padding: 0.45rem 0.8rem;
+      border: 1px dashed #2f2f37;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.015);
+      font-family: var(--mono);
+      font-size: 0.73rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .media-ico { font-size: 0.85rem; }
+    .media-type { color: var(--text-soft); }
+    .media-name { color: var(--muted); word-break: break-word; }
+    .media-meta { color: var(--faint); }
+    .media-tag {
+      font-size: 0.6rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--faint);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 0.42rem;
+    }
+
+    /* prompt box */
+    .prompt-box {
+      position: relative;
+      margin: 1.1rem 0 0.6rem;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--bg-card);
+      overflow: hidden;
+    }
+    .prompt-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      padding: 0.5rem 0.8rem 0.5rem 1rem;
+      border-bottom: 1px solid var(--line-soft);
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--faint);
+      letter-spacing: 0.06em;
+    }
+    .copy-btn {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 0.26rem 0.65rem;
+      color: var(--text-soft);
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .copy-btn:hover { border-color: rgba(74, 222, 128, 0.5); color: var(--accent); }
+    .copy-btn.copied { color: var(--accent); border-color: rgba(74, 222, 128, 0.5); }
+    .prompt-body {
+      max-height: 430px;
+      overflow-y: auto;
+      padding: 0.95rem 1.15rem 1.05rem;
+      font-size: 0.85rem;
+      line-height: 1.75;
+      color: #b9b9c1;
+      scrollbar-width: thin;
+      scrollbar-color: #2a2a31 transparent;
+    }
+    .prompt-body::-webkit-scrollbar { width: 6px; }
+    .prompt-body::-webkit-scrollbar-thumb { background: #2a2a31; border-radius: 3px; }
+    .prompt-body .pre-p { margin: 0 0 0.55rem; white-space: pre-wrap; }
+    .prompt-body .pre-p:last-child { margin-bottom: 0; }
+
+    .entry-body hr { border: none; border-top: 1px dashed var(--line); margin: 1.6rem 0; }
+
+    .entry.hidden, .toc-item.hidden { display: none; }
+
+    .no-results {
+      display: none;
+      padding: 3rem 0;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .no-results.show { display: block; }
+
+    /* appendix */
+    .entry.appendix { margin-top: 0.5rem; }
+
+    /* ---------- footer ---------- */
+    footer {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.6rem 1.5rem 3.5rem;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--faint);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.4rem;
+      line-height: 1.8;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+
+    #toTop {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 60;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: rgba(17, 17, 19, 0.9);
+      color: var(--muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, color 0.2s, border-color 0.2s;
+    }
+    #toTop.show { opacity: 1; pointer-events: auto; }
+    #toTop:hover { color: var(--accent); border-color: rgba(74, 222, 128, 0.45); }
+
+    /* ---------- mobile ---------- */
+    @media (max-width: 979px) {
+      :root { --bar-h: 96px; }
+      .topbar-inner { padding: 0.55rem 1rem; gap: 0.4rem 0.6rem; }
+      .topbar-right { flex: 1 1 auto; margin-left: auto; gap: 0.45rem 0.5rem; }
+      .search-wrap { order: 4; flex: 1 1 100%; min-width: 0; }
+      #search { width: 100%; }
+      .toc-toggle { display: inline-flex; order: 1; }
+      .top-link { display: none; }
+      .count { order: 2; }
+      .lang-toggle { order: 3; }
+      .toc {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(330px, 88vw);
+        max-height: none;
+        z-index: 90;
+        border-radius: 0 14px 14px 0;
+        border-left: none;
+        transform: translateX(-105%);
+        transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+        padding-top: env(safe-area-inset-top, 0);
+      }
+      .toc.open { transform: translateX(0); }
+      .toc-close { display: inline-flex; align-items: center; justify-content: center; }
+      .layout { grid-template-columns: 1fr; padding: 0.4rem 1rem 4rem; gap: 0; }
+      .hero { padding: 2.2rem 1rem 1rem; }
+      .entry { scroll-margin-top: calc(var(--bar-h) + 0.6rem); padding: 2rem 0 1.5rem; }
+      .entry-body { font-size: 0.93rem; }
+      .prompt-body { max-height: 340px; }
+      footer { padding: 1.4rem 1rem 3rem; }
+    }
+
+    @media (max-width: 420px) {
+      .brand { font-size: 0.78rem; }
+      .lang-toggle { font-size: 0.72rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .toc { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://projects.imvanessa.li/">imvanessa<span class="dot">.</span>li<span class="crumb">/blog</span></a>
+      <a class="top-link" href="https://www.imvanessa.li/" target="_blank" rel="noopener">www.imvanessa.li ↗</a>
+      <div class="topbar-right">
+        <button class="toc-toggle" id="tocToggle" type="button" aria-controls="toc" aria-expanded="false">
+          <span aria-hidden="true">☰</span><span data-i18n="tocTitle">目录</span>
+        </button>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="搜索标题、内容或关键词…" aria-label="Search">
+          <button class="search-clear" id="searchClear" type="button" aria-label="Clear">×</button>
+        </div>
+        <span class="count" id="count">51</span>
+        <div class="lang-toggle" role="group" aria-label="语言 / Language">
+          <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+          <span class="sep">/</span>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">&gt; blog</p>
+    <h1 id="heroTitle">小工具和其他 AI 小东西</h1>
+    <p class="hero-sub" id="heroSub">
+      <span>Vanessa Li · 2025—2026 · 51 篇</span>
+      <a href="https://projects.imvanessa.li/">↖ projects.imvanessa.li</a>
+      <a href="https://www.imvanessa.li/" target="_blank" rel="noopener">↗ www.imvanessa.li</a>
+    </p>
+    <p class="media-note" id="mediaNote">说明：原飞书文档中的视频与图片需要登录权限，未归档到本页，以占位标记显示；全部文字内容完整保留。</p>
+  </section>
+
+  <div class="layout">
+    <aside class="toc" id="toc" aria-label="目录 / Contents">
+      <div class="toc-head">
+        <span data-i18n="tocTitle">目录</span>
+        <span class="toc-head-count" id="tocCount">51</span>
+        <button class="toc-close" id="tocClose" type="button" aria-label="Close">×</button>
+      </div>
+      <nav class="toc-list" id="tocList"></nav>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <main class="entries" id="entries"></main>
+  </div>
+
+  <footer id="footer">
+    <span id="footerNote">整理自飞书文档《[🦋] Vanessa的小工具和其他AI小东西》</span>
+    <a href="https://projects.imvanessa.li/">projects.imvanessa.li</a>
+    <a href="https://www.imvanessa.li/" target="_blank" rel="noopener">www.imvanessa.li</a>
+    <a href="#top" id="footerTop">↑ 回到顶部</a>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script>
+    const LANG_KEY = 'lang';
+    const UI = {
+      zh: {
+        htmlLang: 'zh-CN',
+        title: '小工具和其他 AI 小东西 · Vanessa Li',
+        desc: 'Vanessa Li 的 51 篇 AI 小工具和实践记录（中英双语）— 小工具和其他 AI 小东西。',
+        heroTitle: '小工具和其他 AI 小东西',
+        heroSub: 'Vanessa Li · 2025—2026 · 51 篇',
+        mediaNote: '说明：原飞书文档中的视频与图片需要登录权限，未归档到本页，以占位标记显示；全部文字内容完整保留。',
+        searchPlaceholder: '搜索标题、内容或关键词…',
+        tocTitle: '目录',
+        countUnit: '篇',
+        video: '视频',
+        image: '图片',
+        imggrid: '图片组',
+        tag: '存档占位',
+        promptLabel: 'PROMPT · 可复制',
+        copyBtn: '复制提示词',
+        copiedBtn: '已复制 ✓',
+        appendixTag: '附录',
+        noResults: '没有找到匹配的条目，换个关键词试试～',
+        footerNote: '整理自飞书文档《[🦋] Vanessa的小工具和其他AI小东西》',
+        footerTop: '↑ 回到顶部',
+      },
+      en: {
+        htmlLang: 'en',
+        title: 'Little Tools & Other AI Things · Vanessa Li',
+        desc: '51 bilingual notes on Vanessa Li’s little AI tools and experiments — Little Tools & Other AI Things.',
+        heroTitle: 'Little Tools & Other AI Things',
+        heroSub: 'Vanessa Li · 2025—2026 · 51 posts',
+        mediaNote: 'Note: videos and images in the original Feishu doc are behind a login and are not archived here — they appear as placeholders; all text is complete.',
+        searchPlaceholder: 'Search titles, text, or keywords…',
+        tocTitle: 'Contents',
+        countUnit: 'posts',
+        video: 'Video',
+        image: 'Image',
+        imggrid: 'Image group',
+        tag: 'archived placeholder',
+        promptLabel: 'PROMPT · copyable',
+        copyBtn: 'Copy prompt',
+        copiedBtn: 'Copied ✓',
+        appendixTag: 'Appendix',
+        noResults: 'No matching entries — try another keyword~',
+        footerNote: 'Compiled from the Feishu doc “[🦋] Vanessa的小工具和其他AI小东西”',
+        footerTop: '↑ Back to top',
+      },
+    };
+
+    const params = new URLSearchParams(location.search);
+    let lang = 'zh';
+    try {
+      const saved = localStorage.getItem(LANG_KEY);
+      if (saved === 'en' || saved === 'zh') lang = saved;
+    } catch {}
+    const qp = params.get('lang');
+    if (qp === 'en' || qp === 'zh') lang = qp;
+
+    const docs = { zh: null, en: null };
+    const $ = id => document.getElementById(id);
+    const entriesEl = $('entries');
+    const tocListEl = $('tocList');
+    const searchEl = $('search');
+    const countEl = $('count');
+    let query = '';
+    let visibleArticles = [];
+
+    const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+    // inline markdown: [label](href) — supports nested [..] inside the label
+    const LINK_RE = /\[((?:[^\[\]]|\[[^\]]*\])+)\]\(([^)\s]+)\)/g;
+    function inline(text) {
+      let s = esc(text);
+      s = s.replace(LINK_RE, (m, label, href) => {
+        const ext = /^https?:\/\//i.test(href);
+        const attrs = ext ? ' target="_blank" rel="noopener"' : '';
+        return `<a href="${href}"${attrs}>${label}</a>`;
+      });
+      return s;
+    }
+
+    function plain(text) {
+      return String(text).replace(LINK_RE, '$1');
+    }
+
+    function renderItems(items, ordered) {
+      const li = items.map(it => {
+        if (typeof it === 'string') return `<li>${inline(it)}</li>`;
+        const sub = (it.sub || []).map(s => `<li>${inline(s)}</li>`).join('');
+        return `<li>${inline(it.x)}${sub ? `<ul>${sub}</ul>` : ''}</li>`;
+      }).join('');
+      return ordered ? `<ol>${li}</ol>` : `<ul>${li}</ul>`;
+    }
+
+    function renderBlock(b, ui) {
+      switch (b.t) {
+        case 'p': return `<p>${inline(b.x)}</p>`;
+        case 'h': return `<h3>${inline(b.x)}</h3>`;
+        case 'ul': return renderItems(b.items, false);
+        case 'ol': return renderItems(b.items, true);
+        case 'quote': return `<blockquote>${inline(b.x)}</blockquote>`;
+        case 'callout': return `<div class="callout">${inline(b.x)}</div>`;
+        case 'calendar': return `<div class="cal"><span>📅</span><span>${inline(b.x)}</span></div>`;
+        case 'video': {
+          const meta = b.meta ? `<span class="media-meta">— ${esc(b.meta)}</span>` : '';
+          return `<div class="media" title="${esc(ui.tag)}"><span class="media-ico">🎬</span><span class="media-type">${esc(ui.video)}</span><span class="media-name">${esc(b.label || '')}</span>${meta}<span class="media-tag">${esc(ui.tag)}</span></div>`;
+        }
+        case 'image':
+          return `<div class="media" title="${esc(ui.tag)}"><span class="media-ico">🖼️</span><span class="media-type">${esc(ui.image)}</span><span class="media-tag">${esc(ui.tag)}</span></div>`;
+        case 'imggrid': {
+          const n = b.n ? ` ×${esc(b.n)}` : '';
+          return `<div class="media" title="${esc(ui.tag)}"><span class="media-ico">🖼️</span><span class="media-type">${esc(ui.imggrid)}${n}</span><span class="media-tag">${esc(ui.tag)}</span></div>`;
+        }
+        case 'table': {
+          const rows = b.rows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('');
+          return `<table><tbody>${rows}</tbody></table>`;
+        }
+        case 'pre': {
+          const paras = b.paras.map(p => `<div class="pre-p">${inline(p)}</div>`).join('');
+          return `<div class="prompt-box"><div class="prompt-bar"><span>${esc(ui.promptLabel)}</span><button class="copy-btn" type="button" data-copy-prompt>${esc(ui.copyBtn)}</button></div><div class="prompt-body">${paras}</div></div>`;
+        }
+        case 'hr': return `<hr>`;
+        default: return '';
+      }
+    }
+
+    function blockSearchText(b) {
+      if (!b) return '';
+      let s = '';
+      if (b.x) s += ' ' + plain(b.x);
+      if (b.label) s += ' ' + b.label;
+      if (b.t === 'ul' || b.t === 'ol') s += ' ' + b.items.map(it => typeof it === 'string' ? plain(it) : plain(it.x) + ' ' + (it.sub || []).map(plain).join(' ')).join(' ');
+      if (b.t === 'table') s += ' ' + b.rows.flat().map(plain).join(' ');
+      if (b.t === 'pre') s += ' ' + b.paras.map(plain).join(' ');
+      return s;
+    }
+
+    function entrySearchText(e) {
+      const bits = [String(e.num), e.date || '', e.dateFull || '', e.title || ''];
+      for (const b of e.blocks) bits.push(blockSearchText(b));
+      return bits.join(' ').toLowerCase();
+    }
+
+    function applyStatic() {
+      const ui = UI[lang];
+      document.documentElement.lang = ui.htmlLang;
+      document.title = ui.title;
+      const md = document.querySelector('meta[name="description"]');
+      if (md) md.setAttribute('content', ui.desc);
+      $('heroTitle').textContent = ui.heroTitle;
+      const sub = $('heroSub');
+      sub.innerHTML = `<span>${esc(ui.heroSub)}</span><a href="https://projects.imvanessa.li/">↖ projects.imvanessa.li</a><a href="https://www.imvanessa.li/" target="_blank" rel="noopener">↗ www.imvanessa.li</a>`;
+      $('mediaNote').textContent = ui.mediaNote;
+      searchEl.placeholder = ui.searchPlaceholder;
+      document.querySelectorAll('[data-i18n="tocTitle"]').forEach(el => { el.textContent = ui.tocTitle; });
+      $('footerNote').textContent = ui.footerNote;
+      $('footerTop').textContent = ui.footerTop;
+      $('toTop').setAttribute('aria-label', lang === 'zh' ? '回到顶部' : 'Back to top');
+      document.querySelectorAll('.lang-toggle [data-lang]').forEach(b => {
+        b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+      });
+    }
+
+    function renderAll() {
+      const doc = docs[lang];
+      if (!doc) return;
+      const ui = UI[lang];
+
+      // entries
+      const html = doc.entries.map(e => {
+        const blocks = e.blocks.map(b => renderBlock(b, ui)).join('');
+        return `<article class="entry" id="e${e.num}" data-num="${e.num}">
+          <header class="entry-head">
+            <div class="entry-meta">
+              <a class="entry-num" href="#e${e.num}">#${String(e.num).padStart(2, '0')}</a>
+              <span class="entry-date">${esc(e.date)}</span>
+              ${e.star ? '<span class="entry-star" title="starred">★</span>' : ''}
+            </div>
+            <h2 class="entry-title">${esc(e.title)}</h2>
+          </header>
+          <div class="entry-body">${blocks}</div>
+        </article>`;
+      }).join('');
+
+      const ap = doc.appendix;
+      const apHtml = ap ? `<article class="entry appendix" id="${esc(ap.id)}" data-num="appendix">
+          <header class="entry-head">
+            <div class="entry-meta"><span class="entry-num">${esc(ui.appendixTag)}</span></div>
+            <h2 class="entry-title">${esc(ap.title)}</h2>
+          </header>
+          <div class="entry-body">${ap.blocks.map(b => renderBlock(b, ui)).join('')}</div>
+        </article>` : '';
+
+      entriesEl.innerHTML = html + apHtml + `<div class="no-results" id="noResults">${esc(ui.noResults)}</div>`;
+
+      // index in DOM for search / scrollspy
+      visibleArticles = Array.from(entriesEl.querySelectorAll('.entry'));
+      visibleArticles.forEach(el => {
+        if (el.dataset.num === 'appendix') {
+          el.dataset.search = (ap.title + ' ' + ap.blocks.map(blockSearchText).join(' ')).toLowerCase();
+        } else {
+          const e = doc.entries[Number(el.dataset.num) - 1];
+          el.dataset.search = entrySearchText(e);
+        }
+      });
+
+      // toc
+      const tocHtml = doc.entries.map(e =>
+        `<a class="toc-item" href="#e${e.num}" data-target="e${e.num}" data-num="${e.num}" title="${esc(e.title)}">
+          <span class="toc-num">${String(e.num).padStart(2, '0')}</span>
+          <span class="toc-date">${esc(e.date)}</span>
+          <span class="toc-title">${esc(e.title)}</span>
+        </a>`
+      ).join('') + (ap ? `<a class="toc-item appendix" href="#${esc(ap.id)}" data-target="${esc(ap.id)}" data-num="appendix" title="${esc(ap.title)}">
+          <span class="toc-num">✦</span>
+          <span class="toc-title" style="grid-column:1/-1">${esc(ap.title)}</span>
+        </a>` : '');
+      tocListEl.innerHTML = tocHtml;
+
+      $('tocCount').textContent = doc.entries.length;
+      $('count').textContent = doc.entries.length + (lang === 'zh' ? ' 篇' : ' posts');
+      countEl.classList.remove('filtering');
+
+      // re-wire search filter state (searchEl value preserved)
+      searchEl.value = query;
+      $('searchClear').classList.toggle('show', !!query);
+      applyFilter();
+      updateScrollSpy();
+    }
+
+    function applyFilter() {
+      const q = query.trim().toLowerCase();
+      const doc = docs[lang];
+      if (!doc) return;
+      const ui = UI[lang];
+      let shown = 0;
+      const articles = Array.from(entriesEl.querySelectorAll('.entry'));
+      const tocItems = Array.from(tocListEl.querySelectorAll('.toc-item'));
+      const matchIds = new Set();
+      articles.forEach(el => {
+        const ok = !q || (el.dataset.search || '').includes(q);
+        el.classList.toggle('hidden', !ok);
+        if (ok) { shown++; matchIds.add(el.id); }
+      });
+      tocItems.forEach(el => {
+        el.classList.toggle('hidden', q ? !matchIds.has(el.dataset.target) : false);
+      });
+      const noRes = $('noResults');
+      if (noRes) noRes.classList.toggle('show', shown === 0);
+      const total = doc.entries.length;
+      if (q) {
+        countEl.textContent = `${shown} / ${total}` + (lang === 'zh' ? ' 篇' : '');
+        countEl.classList.add('filtering');
+      } else {
+        countEl.textContent = total + (lang === 'zh' ? ' 篇' : ' posts');
+        countEl.classList.remove('filtering');
+      }
+      countEl.setAttribute('aria-label', ui.tocTitle);
+    }
+
+    let activeId = null;
+    function updateScrollSpy() {
+      const articles = entriesEl.querySelectorAll('.entry:not(.hidden)');
+      if (!articles.length) return;
+      const barH = document.querySelector('.topbar').offsetHeight || 60;
+      const threshold = barH + 90;
+      let current = articles[0].id;
+      for (const el of articles) {
+        if (el.getBoundingClientRect().top <= threshold) current = el.id;
+        else break;
+      }
+      if (current === activeId) return;
+      activeId = current;
+      tocListEl.querySelectorAll('.toc-item').forEach(a => {
+        a.classList.toggle('active', a.dataset.target === current);
+      });
+      const activeToc = tocListEl.querySelector('.toc-item.active');
+      if (activeToc && window.innerWidth >= 980) {
+        const list = tocListEl;
+        const r = activeToc.getBoundingClientRect();
+        const lr = list.getBoundingClientRect();
+        if (r.top < lr.top + 8 || r.bottom > lr.bottom - 8) {
+          list.scrollBy({ top: r.top - lr.top - lr.height / 2 + r.height / 2, behavior: 'smooth' });
+        }
+      }
+    }
+
+    function updateProgress() {
+      const sc = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      $('progress').style.width = max > 0 ? Math.min(100, (sc / max) * 100) + '%' : '0';
+      $('toTop').classList.toggle('show', sc > 700);
+    }
+
+    let rafPending = false;
+    window.addEventListener('scroll', () => {
+      if (rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(() => {
+        rafPending = false;
+        updateScrollSpy();
+        updateProgress();
+      });
+    }, { passive: true });
+
+    function setLang(next) {
+      if (next !== 'zh' && next !== 'en') return;
+      if (next === lang) return;
+      // remember the entry at the top so re-rendering in the other language keeps our place
+      const keep = window.scrollY > 160 ? activeId : null;
+      lang = next;
+      try { localStorage.setItem(LANG_KEY, lang); } catch {}
+      try {
+        const url = new URL(location.href);
+        if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
+      } catch {}
+      activeId = null;
+      applyStatic();
+      renderAll();
+      if (keep) {
+        const el = document.getElementById(keep);
+        if (el && !el.classList.contains('hidden')) {
+          const top = el.getBoundingClientRect().top + window.scrollY - (document.querySelector('.topbar').offsetHeight + 16);
+          window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+        }
+      }
+    }
+
+    // interactions
+    document.querySelector('.lang-toggle').addEventListener('click', e => {
+      const btn = e.target.closest('[data-lang]');
+      if (btn) setLang(btn.dataset.lang);
+    });
+
+    searchEl.addEventListener('input', () => {
+      query = searchEl.value;
+      $('searchClear').classList.toggle('show', !!query);
+      activeId = null;
+      applyFilter();
+      updateScrollSpy();
+    });
+    $('searchClear').addEventListener('click', () => {
+      query = '';
+      searchEl.value = '';
+      $('searchClear').classList.remove('show');
+      activeId = null;
+      applyFilter();
+      searchEl.focus();
+      updateScrollSpy();
+    });
+
+    // copy prompt buttons (delegated)
+    entriesEl.addEventListener('click', async e => {
+      const btn = e.target.closest('[data-copy-prompt]');
+      if (!btn) return;
+      const box = btn.closest('.prompt-box');
+      const paras = Array.from(box.querySelectorAll('.pre-p')).map(p => p.innerText).join('\n\n');
+      try {
+        await navigator.clipboard.writeText(paras);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = paras;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      btn.textContent = UI[lang].copiedBtn;
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = UI[lang].copyBtn; btn.classList.remove('copied'); }, 1600);
+    });
+
+    // TOC drawer (mobile)
+    const tocEl = $('toc');
+    const backdrop = $('backdrop');
+    const tocToggle = $('tocToggle');
+    function openToc(open) {
+      tocEl.classList.toggle('open', open);
+      backdrop.classList.toggle('show', open);
+      tocToggle.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+    tocToggle.addEventListener('click', () => openToc(!tocEl.classList.contains('open')));
+    $('tocClose').addEventListener('click', () => openToc(false));
+    backdrop.addEventListener('click', () => openToc(false));
+    tocListEl.addEventListener('click', e => {
+      if (e.target.closest('.toc-item') && window.innerWidth < 980) openToc(false);
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') openToc(false); });
+
+    $('toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    $('footerTop').addEventListener('click', e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+    // boot
+    applyStatic();
+    Promise.all([
+      fetch('data.zh.json').then(r => { if (!r.ok) throw new Error('zh ' + r.status); return r.json(); }),
+      fetch('data.en.json').then(r => { if (!r.ok) throw new Error('en ' + r.status); return r.json(); }),
+    ]).then(([zh, en]) => {
+      docs.zh = zh;
+      docs.en = en;
+      renderAll();
+      // honor deep link on first load
+      if (location.hash) {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+      }
+    }).catch(err => {
+      entriesEl.innerHTML = `<div class="no-results show">Failed to load data (${esc(err.message)}) — please refresh.</div>`;
+    });
+  </script>
+</body>
+</html>

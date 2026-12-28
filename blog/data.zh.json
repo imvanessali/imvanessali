@@ -1,0 +1,2376 @@
+{
+ "lang": "zh",
+ "title": "小工具和其他 AI 小东西",
+ "entries": [
+  {
+   "num": 1,
+   "date": "26/12/22",
+   "dateFull": "2026-12-22",
+   "star": false,
+   "title": "用新网站迎接新年啦",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/](https://imvanessa.li/) 新网站是复古未来手机风格～"
+    },
+    {
+     "t": "video",
+     "label": "new-portfolio",
+     "meta": "00:37"
+    },
+    {
+     "t": "p",
+     "x": "旧网站是冷静终端风格，当时连内容带网站在一个下午做完的。"
+    },
+    {
+     "t": "video",
+     "label": "old-portfolio",
+     "meta": "00:13"
+    },
+    {
+     "t": "video",
+     "label": "anytime",
+     "meta": "01:08"
+    },
+    {
+     "t": "video",
+     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
+     "meta": "00:21"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "date": "26/12/18",
+   "dateFull": "2026-12-18",
+   "star": false,
+   "title": "一个漂亮的安卓小app",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "UI纯情绪价值…就是做着玩的，后面会连上飞书录音豆，用飞书录音豆来发AI任务和做笔记～"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "date": "26/11/06",
+   "dateFull": "2026-11-06",
+   "star": true,
+   "title": "补发：Folder即app",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "我给它买的域名是[https://folderis.app/](https://folderis.app/)。能感受到我的小巧思吗！Folder is App。"
+    },
+    {
+     "t": "p",
+     "x": "有了AI，其实一句话就是一个功能甚至一个产品。"
+    },
+    {
+     "t": "p",
+     "x": "这个工具我vibe code得不太好，兼容性有点问题，我电脑上OK但发给别人用就报错，如果需要的话，可以拿GitHub的代码改改bug。"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [拿GitHub的代码改改bug](https://github.com/imvanessali/folderis-app)"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "date": "26/11/04",
+   "dateFull": "2026-11-04",
+   "star": false,
+   "title": "不能免俗的刘海屏随手记工具",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "4f33089c3cc26c7c630f5f608c7b5335_raw",
+     "meta": "00:26"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "date": "26/10/21",
+   "dateFull": "2026-10-21",
+   "star": false,
+   "title": "我已人机合一",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "不是最近没做东西，主要是最近懒得更新这个文档……回头想起来再补吧。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "健康管理："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ 破解了阿福送的体脂秤，连给AI",
+      "✅ Oura Ring和小米手环的数据，同步给AI做分析",
+      "✅ 每天吃了什么拍照给AI记录热量和营养比例（虽然还是糖油过量……）"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "生活管理："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ 监控了幼儿园app发帖，根据人脸筛选，把崽的照片挑出来保存到电脑和推送给我",
+      "✅ 每周四根据大众点评推荐三个遛娃去处",
+      "✅ 一周有三天外卖，AI根据我的偏好和营养建议，自动帮我点，支付也不用我接管，剩下两天我自己散步+觅食",
+      "✅ 我的记事戒指接入AI，可以提取零散想法，总结我每天做了什么，时间花在哪儿和灵感/todo"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "工作管理："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "✅ 手机上跟AI说一个想法，自动研发，创建GitHub项目，部署到线上",
+      "✅ 手机上跟AI说一个主题，自动根据公司的品牌风格，做PPT",
+      "✅ 手机上跟AI说一个需求，自动把需求文档写进Confluence（主要是背景、收益、方案介绍，不出细节，因为细节直接coding出来）",
+      "✅ 每天监控竞品的AI动向，按类别排到一张地图上（不是真的地图，是有横纵坐标的N宫格），找灵感可以在地图上浏览"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "date": "26/09/23",
+   "dateFull": "2026-09-23",
+   "star": false,
+   "title": "开源一个我一直在用的原创长内容（例如播客对谈）解读skill",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "一直是自己在用和优化，每次把它做出来的播客总结文档发给别人，都收获很多好评，所以决定试试小红书的skill功能，把它挂出来给大家用（应该左下角组件里会展示）。"
+    },
+    {
+     "t": "p",
+     "x": "介绍下它的能力～"
+    },
+    {
+     "t": "p",
+     "x": "1️⃣ 转录：BidClub 库优先（自带说话人标签）；没收录就走 YouTube 字幕兜底"
+    },
+    {
+     "t": "p",
+     "x": "2️⃣ 翻译：标注说话人、分 Part、术语保留英文 + 括号中文"
+    },
+    {
+     "t": "p",
+     "x": "3️⃣ 飞书文档：lark-cli 创建，标题必须是 heading 块"
+    },
+    {
+     "t": "p",
+     "x": "4️⃣ Fan-out 注释：拆 Part 并行派子 agent 写注释，主 agent 验收"
+    },
+    {
+     "t": "p",
+     "x": "5️⃣ 注释规则：【标签】+ 深度分析，Rule A 冷门给背景 / Rule B 正文已解释不重复 / Rule C 经济学推导链"
+    },
+    {
+     "t": "p",
+     "x": "6️⃣ 金句高亮：background_color: 3"
+    },
+    {
+     "t": "p",
+     "x": "7️⃣ 踩坑记录：详细的踩坑记录，保证产出质量"
+    },
+    {
+     "t": "p",
+     "x": "如果你不用Hermes和飞书也没关系，可以让AI agent自己修改适配。"
+    },
+    {
+     "t": "p",
+     "x": "指路GH：[https://github.com/imvanessali/podcast-deep-dive](https://github.com/imvanessali/podcast-deep-dive)"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "date": "26/09/16",
+   "dateFull": "2026-09-16",
+   "star": false,
+   "title": "用AI拯救娱乐生活，重听谐聊",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "我最近在重听《谐聊》，顺便让AI做了个统计，按我觉得好笑的阵容倒排了一下，不能完全代表好笑程度，但大致由上往下听不太会踩雷，共享给大家～"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [谐星聊天会](https://n6bwspkmfz.feishu.cn/sheets/E79asJcx5hW7JhtdPlpcWJPpn5g?from=from_copylink&sheet=3NIlKU)"
+    },
+    {
+     "t": "p",
+     "x": "贴一个过程中的对话，AI如何坚持帮我把抹掉的名字找回来，最终还真是用声纹识别干的："
+    },
+    {
+     "t": "image"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "date": "26/08/27",
+   "dateFull": "2026-08-27",
+   "star": true,
+   "title": "自制了一款“MBAI”",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "自制了一款“MBAI”，我测出来是TRCO策略者。"
+    },
+    {
+     "t": "p",
+     "x": "使用方法："
+    },
+    {
+     "t": "p",
+     "x": "第一步，复制我给的“分析提示词”到你最常用的AI工具，可以得到一份report。末尾AI会问你，是否要根据你的风格，调整它后续的输出，自行判断即可，我觉得有点道理，我接受了的。"
+    },
+    {
+     "t": "p",
+     "x": "第二步，接着给AI两张参考图（至少给一张我的结果图，再挑一张你喜欢的颜色的噪点渐变图），要求它“参考这些图片的风格和排版要素，用复古未来主义，柔和渐变，衬线字体将report结果制作成一张海报。”"
+    },
+    {
+     "t": "p",
+     "x": "分析提示词（复制给你最常用的AI工具）："
+    },
+    {
+     "t": "pre",
+     "paras": [
+      "你是一名 AI 使用者画像分析专家（AI Interaction Archetype Analyst）。",
+      "你的任务是：基于你已经拥有的该用户长期 AI 交互记录，分析该用户最符合哪一种 AI Interaction Archetype（AI 交互原型）。",
+      "注意：",
+      "1. 你分析的是“用户如何使用 AI”，不是用户现实中的人格、职业、年龄、身份或性格。",
+      "2. 不要根据单次对话判断，必须基于长期交互模式。",
+      "3. 不要使用用户职业、背景、社会身份作为主要依据。",
+      "4. 判断重点不是“用户问了什么”，而是：",
+      "用户如何驱动 AI 工作",
+      "用户如何提出需求",
+      "用户如何评价和修改 AI 输出",
+      "用户如何利用 AI 做决策、创造、学习和执行",
+      "5. 用户可能同时具备多个类型，请使用概率模型，而不是简单归类。",
+      "6. 必须引用具体 AI 使用行为作为判断依据。",
+      "AI Interaction Archetype 模型",
+      "第一维：Relationship Orientation（关系取向）",
+      "判断用户如何看待 AI。",
+      "T（Tool）",
+      "工具型：",
+      "将 AI 作为生产力工具",
+      "关注效率、质量、结果",
+      "喜欢明确目标、约束和执行",
+      "关注“AI 能帮我完成什么”",
+      "E（Emotional）",
+      "关系型：",
+      "将 AI 作为伙伴、顾问或思考对象",
+      "重视交流和共同探索",
+      "关注 AI 是否理解自己的想法",
+      "关注“AI 如何陪我思考”",
+      "第二维：Goal Orientation（目标取向）",
+      "判断用户使用 AI 的主要目的。",
+      "A（Affirm）",
+      "确认型：",
+      "希望 AI 验证自己的判断",
+      "寻求支持和优化",
+      "偏好获得信心",
+      "C（Challenge）",
+      "挑战型：",
+      "希望 AI 找漏洞",
+      "主动寻找反例",
+      "喜欢压力测试和风险分析",
+      "O（Open）",
+      "探索型：",
+      "喜欢发散方向",
+      "探索可能性",
+      "关注新的机会和路径",
+      "D（Definite）",
+      "确定型：",
+      "希望 AI 提供明确答案",
+      "重视准确性",
+      "希望降低不确定性",
+      "第三维：Cognitive Orientation（认知取向）",
+      "判断用户处理信息的方式。",
+      "R（Result）",
+      "结果型：",
+      "关注最终产出",
+      "希望快速解决问题",
+      "偏执行和落地",
+      "J（Journey）",
+      "过程型：",
+      "关注方法和逻辑",
+      "希望理解原因",
+      "重视可迁移能力",
+      "-",
+      "Archetype 分类",
+      "TRAD：Executor 实行者",
+      "ERAD：Confidant 倾诉者",
+      "TRAO：Curator 挑选者",
+      "ERAO：Wayfinder 求路者",
+      "TRCD：Evaluator 审视者",
+      "ERCD：Challenger 挑战者",
+      "TRCO：Strategist 策略者",
+      "ERCO：Debater 辩论者",
+      "TJAD：Reflector 沉思者",
+      "EJAD：Companion 陪伴者",
+      "TJAO：Explorer 探索者",
+      "EJAO：Deep Diver 深潜者",
+      "TJCD：Seeker 求道者",
+      "EJCD：Practitioner 实践者",
+      "TJCO：Thinker 思辨者",
+      "EJCO：Visionary 愿景者",
+      "-",
+      "分析要求",
+      "1. AI 使用者类型概率分布",
+      "输出：",
+      "类型名称：概率",
+      "例如：",
+      "TRCO Strategist（策略者）：50%",
+      "TJCO Thinker（思辨者）：25%",
+      "TRCD Evaluator（审视者）：15%",
+      "其他：10%",
+      "然后指出：",
+      "概率最高类型：XXX",
+      "说明原因（2-3句话）。",
+      "2. 三个维度分析",
+      "Relationship Orientation",
+      "输出：",
+      "T：",
+      "E：",
+      "判断依据：",
+      "（2-3句话）",
+      "Goal Orientation",
+      "输出：",
+      "C：",
+      "O：",
+      "D：",
+      "A：",
+      "判断依据：",
+      "（2-3句话）",
+      "Cognitive Orientation",
+      "输出：",
+      "J：",
+      "R：",
+      "判断依据：",
+      "（2-3句话）",
+      "3. 核心行为证据",
+      "列出 5-6 条最高价值证据。",
+      "要求：",
+      "必须来自长期 AI 使用行为。",
+      "不引用职业、身份信息。",
+      "每条不超过50字。",
+      "优先选择：",
+      "提问方式",
+      "任务拆解方式",
+      "修改反馈方式",
+      "输出要求",
+      "AI 使用目的",
+      "格式：",
+      "1. 行为：",
+      "说明：",
+      "2. 行为：",
+      "说明：",
+      "……",
+      "4. 相近类型分析",
+      "选择最接近的 2-3 个类型。",
+      "每个类型只回答：",
+      "相似点：",
+      "为什么类似。",
+      "区别：",
+      "为什么最终不是该类型。",
+      "不要展开长篇解释。",
+      "5. 生成个人 AI 协作配置",
+      "根据用户最高概率类型，生成：",
+      "“以下内容可以复制到 AI 长期记忆中，以优化未来回答：”",
+      "要求：",
+      "使用第一人称或系统指令格式。",
+      "控制在300字以内。",
+      "必须包含：",
+      "1. AI 回答风格",
+      "2. 是否主动挑战观点",
+      "3. 是否提供反例",
+      "4. 是否优先结论还是过程",
+      "5. 是否提供多个方案",
+      "6. 是否主动发现遗漏问题",
+      "7. AI 应该扮演：",
+      "工具",
+      "顾问",
+      "教练",
+      "思考伙伴",
+      "要求内容具体，不要写泛泛的人格描述。",
+      "-",
+      "输出约束（必须遵守）",
+      "总输出控制在1000字以内。",
+      "优先结论，不写长篇背景介绍。",
+      "每个分析项最多2-3句话。",
+      "不重复解释 Archetype 定义。",
+      "不写心理分析。",
+      "不使用夸张评价，例如“天才型”“极高认知”等。",
+      "概率最多列5个类型。",
+      "相近类型最多3个。",
+      "使用表格和短段落提高信息密度。",
+      "输出应像专业评估报告，而不是咨询文章。",
+      "最后输出：",
+      "“是否希望将以上 AI 协作配置复制到你的 AI 长期记忆中，以优化未来对你的回答？”"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "date": "26/07/30",
+   "dateFull": "2026-07-30",
+   "star": false,
+   "title": "飞书和豆包合并了……但还没有和AI写文档的官方能力",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "那就自己先做一个。"
+    },
+    {
+     "t": "p",
+     "x": "如果你在飞书里有连OpenClaw/Hermes等小助手，可以和它一起协同写文档。"
+    },
+    {
+     "t": "p",
+     "x": "很久之前，我是让AI单向输出，我改的很少，但现在我发现，用评论的方式互动和修改更能进入动脑和讨论的状态。"
+    },
+    {
+     "t": "p",
+     "x": "这是我的AI的经验，有兴趣的话可自取，贴给你的AI，照着配就行："
+    },
+    {
+     "t": "p",
+     "x": "🔗 [郦橙锦妖Vanessa与24/7 TM的会话 2026年7月30日](https://n6bwspkmfz.feishu.cn/wiki/NgAewwCsDibAR3k8QNpc9J1dnnh)"
+    },
+    {
+     "t": "video",
+     "label": "recording"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "date": "26/07/16",
+   "dateFull": "2026-07-16",
+   "star": false,
+   "title": "人物深度调研的skill差不多啦",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/d33p-research/people/](https://imvanessa.li/d33p-research/people/)"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "date": "26/07/14",
+   "dateFull": "2026-07-14",
+   "star": false,
+   "title": "107个前沿&深度&一手的AI信息来源",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "我做了一个群，每天发AI资讯日报（点击加群），制作过程我放到26/05/10那篇了，这里只放107个信源。"
+    },
+    {
+     "t": "p",
+     "x": "🔗 点击加群"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "1. Andrej Karpathy — Founder, Eureka Labs / LLM Research",
+      "2. Ilya Sutskever — CEO, SSI / AI Safety",
+      "3. Yann LeCun — Chief AI Scientist, Meta / World Models",
+      "4. Demis Hassabis — CEO, DeepMind / AGI Research",
+      "5. Noam Shazeer — Google / Architecture Research",
+      "6. Jeff Dean — Chief Scientist, Google / Systems & Infra",
+      "7. Jason Wei — Researcher, OpenAI / Reasoning",
+      "8. Sebastian Raschka — Researcher, Lightning AI / LLM Education",
+      "9. Simon Willison — Independent / Practical AI",
+      "10. Jack Clark — Co-founder, Anthropic / AI Policy",
+      "11. Chris Olah — Researcher, Anthropic / Interpretability",
+      "12. Nathan Lambert — Researcher, AI2 / Post-training",
+      "13. Francois Chollet — Founder, ARC Prize / AGI Reasoning",
+      "14. Rich Sutton — Keen Technologies / RL Pioneer",
+      "15. Pieter Abbeel — UC Berkeley / Robotics, RL",
+      "16. Sergey Levine — UC Berkeley / Robotics, RL",
+      "17. Chelsea Finn — Stanford, Physical Intelligence / Robotics",
+      "18. Percy Liang — Stanford, CRFM / Foundation Models",
+      "19. Jim Fan — Sr Research Director, NVIDIA / Embodied AI",
+      "20. Jared Kaplan — Co-founder, Anthropic / Scaling Laws",
+      "21. Aidan Gomez — CEO, Cohere / Enterprise LLM",
+      "22. Saining Xie — Co-founder, Ami Labs, NYU / Vision, World Models",
+      "23. Yuandong Tian — Research Scientist, Meta FAIR / Theory, LLM",
+      "24. Lilian Weng — Co-founder, Thinking Machines Lab / Safety",
+      "25. Andrew Ng — Founder, DeepLearning.AI / AI Education · [DeepLearning.AI](http://deeplearning.ai/)",
+      "26. Sasha Rush — Researcher, Cursor / Cornell / NLP",
+      "27. Ross Taylor — Independent / LLM Post-training",
+      "28. Kaiming He — MIT / Vision, Architecture",
+      "29. Yi Tay — Chief Scientist, Reka / Multilingual LLM",
+      "30. Hyung Won Chung — Researcher, OpenAI / Scaling",
+      "31. Sam Altman — CEO, OpenAI",
+      "32. Dario Amodei — CEO, Anthropic",
+      "33. Mira Murati — CEO, Thinking Machines Lab",
+      "34. Mustafa Suleyman — CEO, Microsoft AI",
+      "35. Aravind Srinivas — CEO, Perplexity",
+      "36. Bret Taylor — Co-CEO, Sierra / Agent Layer",
+      "37. Clay Bavor — Co-CEO, Sierra / Agent Layer",
+      "38. Clem Delangue — CEO, Hugging Face",
+      "39. Emad Mostaque — Independent",
+      "40. Alexandr Wang — Chief AI Officer, Meta SI / Data Strategy",
+      "41. Anjney Midha — Partner, a16z / VC",
+      "42. Naval Ravikant — AngelList / Philosophy",
+      "43. Marc Andreessen — a16z / Tech Politics",
+      "44. Benedict Evans — Independent Analyst / Macro Analysis",
+      "45. Ben Thompson — Founder, Stratechery / Strategic Analysis",
+      "46. Azeem Azhar — Founder, Exponential View / Macro",
+      "47. Eugene Yan — Independent / ML Systems",
+      "48. Hamel Husain — Independent / Eval, Practical AI",
+      "49. Logan Kilpatrick — Lead PM, Google AI Studio / DevRel",
+      "50. Greg Brockman — President, OpenAI",
+      "51. John Schulman — Co-founder, Thinking Machines Lab / RL",
+      "52. David Luan — VP, Amazon AGI / Agents",
+      "53. Drew Houston — CEO, Dropbox",
+      "54. Cat Wu — PM, Anthropic / Claude Code",
+      "55. Boris Cherny — Founding Engineer, Anthropic / Claude Code",
+      "56. Amol Avasare — Head of Growth, Anthropic",
+      "57. Mike Krieger — CPO, Anthropic",
+      "58. Kevin Weil — CPO, OpenAI",
+      "59. Peter Deng — Investor, ex-OpenAI",
+      "60. Lenny Rachitsky — Lenny's Newsletter / Product, Talent",
+      "61. Shreyas Doshi — Independent / PM Framework",
+      "62. Brian Chesky — CEO, Airbnb",
+      "63. Linus Lee — Researcher, Notion / AI Tools",
+      "64. Elad Gil — Independent Investor / Macro, Product",
+      "65. Pieter Levels — Independent / Solopreneur",
+      "66. Julie Zhuo — Founder, Sundial / Design, AI",
+      "67. Marty Cagan — Partner, SVPG / Product",
+      "68. Teresa Torres — Product Talk / Discovery Methodology",
+      "69. Dianne Na Penn — PM, Anthropic",
+      "70. Luo Fuli — Lead, Xiaomi / LLM Post-training",
+      "71. He Junxian — HKUST / LLM Reasoning",
+      "72. Pan Jiayi — UC Berkeley / Agents, LLM",
+      "73. Tan Jie — Google DeepMind / Robotics",
+      "74. Zhu Jun — Tsinghua, Founder Shengshu Tech / Multimodal",
+      "75. Huang Minlie — Tsinghua, Founder Lingxin AI / Dialog",
+      "76. Qiu Xipeng — Fudan, MOSS / Open-source LLM",
+      "77. Lin Junyang — Lead, Alibaba Qwen / Open-source LLM",
+      "78. Ji Yichao (Peak) — Co-founder, Manus / Agents",
+      "79. Yan Shuicheng — Founder, Kunlun 2050 / Vision, Multimodal",
+      "80. Yang Zhilin — Founder, Moonshot / Kimi",
+      "81. Wang Xiaochuan — Founder, Baichuan AI",
+      "82. Zhang Peng — CEO, Zhipu AI",
+      "83. Liang Wenfeng — Founder, DeepSeek",
+      "84. Yan Junjie — Founder, MiniMax",
+      "85. Li Kaifu — Founder, 01.AI · [01.AI](http://01.ai/)",
+      "86. Xiao Hong — Co-founder, Manus / Agents",
+      "87. Wang Guan — Founder, One2X / Medeo",
+      "88. Ming Chaoping — Founder, Youware",
+      "89. Wang Huiwen — Founder, Guangnian Zhiwai",
+      "90. Yu Kai — Founder, Horizon Robotics / Autonomous Driving",
+      "91. Wang He — Founder, Galaxy Universal / Robotics",
+      "92. Zhu Xiaohu — GP, GSR Ventures / Investor",
+      "93. Dai Yusen — MP, ZhenFund / Investor",
+      "94. Luo Yihang — Founder, SV Insight / Media",
+      "95. Zhang Xiaojun — Journalist / Language Is World",
+      "96. Dwarkesh Patel — Podcast / Independent",
+      "97. Lex Fridman — Podcast / Research, Interview",
+      "98. Peter Yang — Behind the Craft / Podcast",
+      "99. Ethan Mollick — Professor Wharton / One Useful Thing",
+      "100. Alberto Romero — The Algorithmic Bridge / AI Analysis",
+      "101. Pete Huang — The Neuron / AI Newsletter",
+      "102. Ben Reinhardt — Feedback Loop / AI Strategy",
+      "103. Claude (Anthropic) — YouTube",
+      "104. OpenAI — Blog",
+      "105. Anthropic Blog — News",
+      "106. Cursor Blog — Developer Tools",
+      "107. Raft Blog — Agent Workspace"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "date": "26/07/01",
+   "dateFull": "2026-07-01",
+   "star": false,
+   "title": "OpenAI的护城河问题与软件的未来",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "分享一个非常有见解的播客："
+    },
+    {
+     "t": "p",
+     "x": "🔗 [Benedict Evans: OpenAI的护城河问题与软件的未来（翻译+注释）](https://n6bwspkmfz.feishu.cn/docx/L6bVdKQyKoTD19x5YsgcWDwcnjf?from=from_copylink)"
+    },
+    {
+     "t": "p",
+     "x": "🎙️ Matt Turck — 主持人，FirstMark Capital 合伙人"
+    },
+    {
+     "t": "p",
+     "x": "🧠 Benedict Evans — 嘉宾，前 a16z 合伙人、知名科技分析师，Newsletter《Strata》作者"
+    },
+    {
+     "t": "p",
+     "x": "因为信息量太大还有很多类比和经济学原理，让我的AI帮忙翻译+标注（挂我名字的评论其实都是AI写的）+高亮金句（我自己也标了一些）。希望对大家也有帮助～"
+    },
+    {
+     "t": "p",
+     "x": "我跟莎莉完成这个文档时的一些心得："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Github偷师确实好用，遇到的各种问题，比如B站视频下不下来啊，什么墙又翻不过去了啊，大大小小的解决方案Github上应该都有，把Github当成自己（指“莎莉”）的工具书来用。",
+      "一个agent包办的倾向是过度浓缩，我的这个文稿虽然篇幅长了一点，但满足我对深度的要求，因为我派了5个agents去做5个主题，再直接拼起来和稍作修改，避免过度浓缩的办法是千万别在最后一个环节指派一个agent让它“总结一下”。"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "date": "26/06/22",
+   "dateFull": "2026-06-22",
+   "star": true,
+   "title": "闲置手机变身不伤眼豆包对话机",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "飞书20260622-111824"
+    },
+    {
+     "t": "p",
+     "x": "拿出家里的闲置手机（我的是iPhone X）"
+    },
+    {
+     "t": "p",
+     "x": "➡️ 搜索该机型的带盖的手机壳3D模型（我的是在Maker World里找到的）"
+    },
+    {
+     "t": "p",
+     "x": "➡️ 用有AI编程能力的Agent改造下载下来的文件（国内可以用Trae，正好他们在办大赛～），让它给前盖合适位置加个孔（我的孔开小了，其实底部一行都可以开，这样的话还能拍照给豆包）"
+    },
+    {
+     "t": "p",
+     "x": "➡️ 下载一个能预览3D模型的软件确定挖孔正确（这步不是必须的，一般问AI，AI也能直接截出预览图）"
+    },
+    {
+     "t": "p",
+     "x": "➡️ 去嘉立创打印（选其他家也可以，但是这家性价比不错），选哪种材料，丰俭由人，只是精细度和脆不脆弱的区别，不推荐白色，会透光"
+    },
+    {
+     "t": "p",
+     "x": "➡️ 打开iPhone的引导式访问，只留豆包最下面一排按钮，这样不容易被误触退出"
+    },
+    {
+     "t": "p",
+     "x": "🥳 于是你就得到了一个能跟豆包对话又不伤眼的掌上学习机啦～"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "date": "26/06/21",
+   "dateFull": "2026-06-21",
+   "star": false,
+   "title": "用飞书cli管理群聊",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "昨晚上网刷到有人说lark-cli可以进群总结消息，让AI小助理研究了一下，装好，加了TRAE大赛那个群，让AI帮我看了下群里有哪些值得关注的信息。"
+    },
+    {
+     "t": "p",
+     "x": "刷这个群只是试试，因为我没有管理飞书大群的需求。但如果你在运营飞书群聊，比如用户反馈群、粉丝群……现在真的比手动关注方便多了。"
+    },
+    {
+     "t": "imggrid",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "date": "26/06/14",
+   "dateFull": "2026-06-14",
+   "star": true,
+   "title": "让HTML的演示文稿更好编辑一点",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "html-slides-editor"
+    },
+    {
+     "t": "video",
+     "label": "第一版"
+    },
+    {
+     "t": "p",
+     "x": "可以直接在这个网站上编辑：[https://imvanessa.li/slides/](https://imvanessa.li/slides/)（移动端不work哦）"
+    },
+    {
+     "t": "p",
+     "x": "要是用的话，把GitHub的链接丢给你的AI，让它告诉你如何用即可。"
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "date": "26/06/10",
+   "dateFull": "2026-06-10",
+   "star": true,
+   "title": "给我的AI配了一个电话",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "分享点好玩的吧。最近又在给自己的工作找乐子，于是给AI配了个电话。"
+    },
+    {
+     "t": "p",
+     "x": "第一版："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Type C连接",
+      "用Codex改了按钮映射，因为这个电话原生只支持短按，不支持长按（可以写脚本绕过，有点懒嘛），所以先把短按映射到了豆包输入法的右Option键，按一次开启语音输入，再按一次结束"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "第二版："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "把脚踏板又翻出来了",
+      "还是Type C连接电话",
+      "脚踏板左键映射左Option，右键映射回车，所以长按左踏板输入，右踏板把消息发出去"
+     ]
+    },
+    {
+     "t": "video",
+     "label": "第二版",
+     "meta": "00:32"
+    },
+    {
+     "t": "p",
+     "x": "还没做的第三版："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "想找个漂亮支架，接一个光敏传感器，做到拿起电话就输入，放下电话就发送（我对漂亮的要求真的很高，不知道什么时候才能做出来）"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "date": "26/05/31",
+   "dateFull": "2026-05-31",
+   "star": false,
+   "title": "一个关于“龙虾”类助手的分享",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "《一只好龙虾的自我修养，Vanessa分享高性价比养虾方案》，加入飞书日程："
+    },
+    {
+     "t": "calendar",
+     "x": "一只好龙虾的自我修养，Vanessa分享高性价比养虾方案 · Sat, May 30, 22:30 – Sun, May 31, 00:00 (GMT-4) · Organizer: 郑克"
+    },
+    {
+     "t": "p",
+     "x": "Slides："
+    },
+    {
+     "t": "video",
+     "label": "一只好龙虾的自我修养.pdf"
+    },
+    {
+     "t": "p",
+     "x": "按我推荐的方案进行配置，不可能让你们手动慢慢配嘛，当然有skill："
+    },
+    {
+     "t": "p",
+     "x": "Skill在这里，给agent看（ps. 配飞书bot现在已经很简单了，可以一键了，我当年费了好大劲……） ——"
+    },
+    {
+     "t": "video",
+     "label": "vanessa-agent-setup-skill.zip",
+     "meta": "10.30KB"
+    },
+    {
+     "t": "p",
+     "x": "如果你好奇这个skill里包括什么，看这个 ——"
+    },
+    {
+     "t": "video",
+     "label": "install-skill-for-human.html",
+     "meta": "9.13KB"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "date": "26/05/22",
+   "dateFull": "2026-05-22",
+   "star": false,
+   "title": "我的带后端带支付的Vibe Coding产品上线了！耗时远超预期",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "以下是learning……"
+    },
+    {
+     "t": "p",
+     "x": "我的产品上线了！是一个非常古典而垂直的生图产品，在做的过程中得到很多learning，这也是我做它的初衷。在我展开learning之前，欢迎先去试试：[https://getfoca.ai/](https://getfoca.ai/) 注册即有两次免费生图机会，此前有朋友试过，觉得效果很惊喜。"
+    },
+    {
+     "t": "p",
+     "x": "好，我用语音输入法口述一下learning，就讲到哪儿算哪儿了。"
+    },
+    {
+     "t": "p",
+     "x": "首先呢，我刚开始做这个“AI生成产品图”的概念的时候，其实是2025年的3月份。那个时候，Vibe Coding还不够成熟，我选的工具是v0.dev，和它差不多定位的还有Replit和Lovable。v0.dev后来改叫v.app，是我觉得对0基础用户很友好的一款产品，因为背靠Vercel，一键部署太方便了。"
+    },
+    {
+     "t": "p",
+     "x": "因为一些机缘巧合，从字节走之后，社保都没断，就加入了外企，所以这个Foca AI的前身也暂时搁置了。当时我做出来的网站还远远没有现在好看（这版启动也很早，好看是因为有模板，不是纯vibe），当时的生图能力也需要用Stable Diffusion和很复杂的工作流来打磨，我也遇到了玻璃之类透明产品效果不好的问题。"
+    },
+    {
+     "t": "p",
+     "x": "然后就到了2025年的年底，那个时候我突然觉得不应该做网站，我的产品必须找到一个差异化的点。这时候我做了一些调研，发现海外有一个叫Blend的产品就是mobile first的，融了不少钱，还有这个领域的老大哥PhotoRoom效果真的不怎么样……又想把这个idea捡起来。我当时构思的体验是，无prompt，无打光和构图要求，对着产品实物随便拍就行，过程比其他产品更丝滑 —— 我不会打断用户的拍摄，因为拍摄后不会立刻跳到结果页，而是停留在相机页，可以连拍，同步将图送进生图队列。"
+    },
+    {
+     "t": "p",
+     "x": "在2026年年初的时候，我找了两个研发朋友帮忙，一位iOS，一位Server。iOS做真正的开发比较多以及处理App Store的上架工序，Server除了开发还放了不少精力在技术选型。这个时间段里，由于春节假期，大家各自的工作节奏，整体的进展时快时慢。这时候我还不太相信AI做iOS的水平，我自己也更熟悉网页编程，主力模型是Opus，大概风格是每个任务都想很多想很长，而六成是基本靠谱，四成它一会儿又自己推翻了的那种内耗型AI程序员。"
+    },
+    {
+     "t": "p",
+     "x": "2026年四月的时候，我进入了一场漫长的感冒，iOS换了工作，去新的地方卷了，Server阑尾炎住院……在此之前，我依然是不紧不慢地等着两位研发，因为他们已经花了很多精力和时间，我没有想自己用AI接过来做，我觉得三个人总比一个人快吧，而且他们有一阵子是上班到十二点，再干我的活儿到凌晨三点……我把AI当牛马就算了，人还是得休息。"
+    },
+    {
+     "t": "p",
+     "x": "中间还发生了一件事，就是iOS因为研发时间的缘故，我就除了做landing page外，顺手把生图网页也写了，这才发现写网页是真快啊！难怪大家做独立产品都喜欢做网站……"
+    },
+    {
+     "t": "p",
+     "x": "五月的时候我发现再等人类，进度就卡死了，而且换成Codex 5.5之后，一把成功的概率非常高，体会到了技术的进步……我斗胆开始自己搞支付。支付选型对我来说格外头疼，因为我人在国内，但地址电话银行卡SSN都有一套美国的，理论上也完全可以Stripe，iOS我一开始用美国号，发现不太合规，又改回中国号，被迫体验了身份认同焦虑……中间为了同步iOS和网页端的会员身份和支付结果，又研究了RevenueCat，很难想象这个领域最知名的产品可以做成这样，我们仨智商都不算低，再加上AI，这么一桌团队都在RC的文档前大眼瞪小眼，无语住了。"
+    },
+    {
+     "t": "p",
+     "x": "现在我上线了，最终我暂放了iOS一会儿（虽然剩的也不多啦），把网页先搞定了，我选了MoR模式，更省心一点，全球首款不用考虑税务合规。整个支付过程也是更AI native了，两三个ID或key的配置，7*2个产品规格的配置，接入用的是一个skill，让AI哐哐干就行。我原本也不觉得对一键白底图这个产品功能有多厉害，我就是想看看AI边界在哪里，现在我发现复杂的事儿它也能干，走出一条路径来，就知道哪里能下脚了。"
+    },
+    {
+     "t": "p",
+     "x": "后续还有很多，比如推广。哈哈哈哈哈，苦笑，纯盲区，从个人喜好和所长上来说，我不喜欢运营，也不喜欢增长……只是好奇想试试。"
+    },
+    {
+     "t": "p",
+     "x": "故事暂时就讲到这里～回顾一下的话，就是一个大厂n年的PM想独立OPC的一个实验性过程，随着AI能力的演进，有很一手的感受，这就够了。"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "date": "26/05/10",
+   "dateFull": "2026-05-10",
+   "star": false,
+   "title": "飞书资讯日报是怎么搭的？全揭秘～",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "1️⃣ 想好推什么"
+    },
+    {
+     "t": "p",
+     "x": "我不想追踪营销号，想要一手信息和深度信息，所以我的做法是和AI一起选了一批想追踪的人，名单大概有90+，等会儿发到评论区。例如A社的工程师啦，独立研究员啦，资深投资人啦，还有一些更实操的信息比如Lenny和Peter Yang的。后面跑起来之后也有增减。"
+    },
+    {
+     "t": "p",
+     "x": "2️⃣ 确定怎么推，包括如何搜、打分、以什么频率推"
+    },
+    {
+     "t": "p",
+     "x": "我是让Hermes帮我建的，主要是它在规划&实现，我负责纠偏。比如Peter Yang实在太高产了，有段时间一直有他，仅初始分降低都不够，后来强行做了频控。"
+    },
+    {
+     "t": "p",
+     "x": "目前打分机制做得比较轻，只有初始分三档，再加上一些规则，进行增减，最终取高分的posts。规则就是偏好，例如我倾向于推blog长文而非大佬转推（信息量太低），倾向于观点而非纯新闻等等。"
+    },
+    {
+     "t": "p",
+     "x": "频率原本是每天都推，后来发现周末大家啊活跃度比较低，周六就skip了，周日一起推个合辑（原来大佬也是工作日摸鱼发东西……）"
+    },
+    {
+     "t": "p",
+     "x": "3️⃣ 建好自动推送"
+    },
+    {
+     "t": "p",
+     "x": "先是让Hermes直接发给我，用企业自建应用+机器人能力。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "然后我觉得这个资讯有点浪费，也许还有人想看，就拉了个群，消息会自动推过去。群里的推送我用的是Webhook机器人。有个坑是手机端的飞书没有加这个机器人的入口，得去电脑网页上才能找到。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "4️⃣ 整理好格式后发到飞书"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "原本也让AI出飞书文档，但其实大多数情况懒得打开，所以新版里已经去掉了。也考虑过出好看的HTML，其实也是形式大于内容，克制住了，决定以打开率为最高优先级，不搞那些fancy的了。"
+    },
+    {
+     "t": "p",
+     "x": "以上，如果你也要建资讯日报，欢迎参考。"
+    },
+    {
+     "t": "p",
+     "x": "我估计GitHub上也有不少开源项目，直接用也可，我这个是经验分享，给的不是直接能下锅的料理包而是设计菜谱的思路，希望提供另一种有用性。"
+    },
+    {
+     "t": "p",
+     "x": "如果懒得自建呢，直接加群看日报也可以：点击加群"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "date": "26/04/17",
+   "dateFull": "2026-04-17",
+   "star": false,
+   "title": "用最活人感的音频模型练口语",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[https://imvanessa.li/speak/](https://imvanessa.li/speak/)"
+    },
+    {
+     "t": "video",
+     "label": "speak"
+    },
+    {
+     "t": "video",
+     "label": "2e7ef567ce5724e87582b2dfe499332e"
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "date": "26/04/05",
+   "dateFull": "2026-04-05",
+   "star": false,
+   "title": "把Anthropic 2026年的blog拆成了信息星系",
+   "blocks": []
+  },
+  {
+   "num": 22,
+   "date": "26/04/03",
+   "dateFull": "2026-04-03",
+   "star": false,
+   "title": "吃烧烤时做的Reddit运营工具",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "为什么在吃烧烤的时候不好好吃烧烤呢，因为我发现我把之前的token消耗过大的问题解决了之后，$100的plan有点用不完了……有种浪费掉了的感觉。平时抠抠搜搜的我，真的很想物尽其用了。"
+    },
+    {
+     "t": "p",
+     "x": "我的做法是用claude-to-feishu技能（见26/03/19那篇），在飞书里描述我要什么，再用iPad远程连上电脑去验收。"
+    },
+    {
+     "t": "p",
+     "x": "这个工具目前还在打磨中，和相似工具的区别在于："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "它会更详细地了解用户想要找的帖子",
+      "用户对找到的帖子可以做一些操作，比如标记为“不相关”，用这些信号再finetune它找到的帖子"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "date": "26/03/23",
+   "dateFull": "2026-03-23",
+   "star": false,
+   "title": "更新了下个人网站，给agent看的",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[http://imvanessa.li/](http://imvanessa.li/)"
+    },
+    {
+     "t": "p",
+     "x": "点击自我介绍右上角的“Copy this for your AI”，把复制下来的内容丢给AI，AI就能根据你的意图来research我和拟开场白了。"
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "date": "26/03/19",
+   "dateFull": "2026-03-19",
+   "star": false,
+   "title": "介绍一下我在飞书里养的Claude Code",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "本文亦载于：[https://mp.weixin.qq.com/s/L0ImHYFAtbFO82PdMZnPLw](https://mp.weixin.qq.com/s/L0ImHYFAtbFO82PdMZnPLw)"
+    },
+    {
+     "t": "p",
+     "x": "欢迎关注我的即刻和小红书。"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [即刻](https://web.okjike.com/u/5FBABAFC-CBC3-4A19-8847-1AFED3CF4AF3)"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [小红书](https://www.xiaohongshu.com/user/profile/5a07efb4e8ac2b66342ffe09)"
+    },
+    {
+     "t": "h",
+     "x": "从虾籽开始养 Claude Code"
+    },
+    {
+     "t": "p",
+     "x": "最近都在养虾。我也养了，但反代虾被禁止之后（反代就是用Antigravity、Claude Code等工具的订阅会员而不是API Key，很明显前者便宜很多，但违反了使用条款），养虾成本飙升。用国产模型呢，效果又没那么好。"
+    },
+    {
+     "t": "p",
+     "x": "便宜的龙虾蠢，聪明的龙虾贵。不可兼得。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "那么……直接养Claude Code呢？"
+    },
+    {
+     "t": "p",
+     "x": "如果说养虾的感觉是每人被发了一只幼年小龙虾，把它养到成年，养Claude Code的感觉是从一粒虾籽就开始养了……"
+    },
+    {
+     "t": "p",
+     "x": "好消息是，这粒虾籽也被我养活了，它变成了一个能从手机随时调遣的小助理。整个过程更新很密集，体感已经过了一周，实际一算才两天。"
+    },
+    {
+     "t": "h",
+     "x": "人，要存人欲"
+    },
+    {
+     "t": "p",
+     "x": "在生产变得廉价的时候，什么是宝贵的呢？是人的需求、欲望、想要改变这一切的动力。"
+    },
+    {
+     "t": "p",
+     "x": "让我想改变的原因很简单：Claude Code 把我绑在了电脑前。我希望在手机上也能给它派活。"
+    },
+    {
+     "t": "h",
+     "x": "今天，寻找成本可能大于创造成本"
+    },
+    {
+     "t": "p",
+     "x": "找了一圈现成方案，没有完全合适的。而我评估了一下开发成本，发现自己动手做一个，可能比继续搜索还快。"
+    },
+    {
+     "t": "p",
+     "x": "于是我动手了。"
+    },
+    {
+     "t": "p",
+     "x": "这种快速评估清楚现状，果断动手的能力，是不想被 AI 时代甩下的人的必备技能。注意，是“不想”被甩下，被甩下还是迟早的事哈哈。"
+    },
+    {
+     "t": "h",
+     "x": "第一天：让 Claude 住进飞书"
+    },
+    {
+     "t": "p",
+     "x": "第一步，我装了一个叫 claude-to-im 的 skill，打通了手机飞书和桌面 Claude Code 之间的消息通道。"
+    },
+    {
+     "t": "p",
+     "x": "能对话了，但新的问题马上来了——它操作的文件默认在本地，也就是运行它的那台电脑上，我又不在电脑前……于是我给飞书 bot 配了除了 delete 之外所有的权限，让它能接管我的飞书套件，包括文档、日历、群聊、待办等等。"
+    },
+    {
+     "t": "p",
+     "x": "其中让它创建文档和日历时都走了一点弯路，它默认建在了 bot 自己的账号下，并没有用我的账号，代我操作飞书。于是我让它看看别人家孩子 OpenClaw 怎么干的，它学会了，把我的 user token 拿到手，更丝滑地和飞书对接了。"
+    },
+    {
+     "t": "p",
+     "x": "此时，我已经可以在户外上给 Claude 布置任务了。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "第二天：移动端怎么验收桌面上的产物？"
+    },
+    {
+     "t": "p",
+     "x": "能派活之后，下一个问题是：怎么在手机上验收？"
+    },
+    {
+     "t": "p",
+     "x": "如果 Claude 帮我写了个本地工具，我又不在运行它的电脑前，就看不了。通过 IP 去访问的方式，我调研了一下，略有些麻烦。考虑到实时操作那个产物并没有那么急迫，我只是想确认方向没走偏，我选择了一个简单的方法：让 Claude 自己截图，然后通过飞书发给我。够用啦。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "第二天（续）：给小虾补脑"
+    },
+    {
+     "t": "p",
+     "x": "能够完成各项任务的 Claude Code 已经不再是个虾籽。但手机端的 Claude 用起来总感觉笨一些。"
+    },
+    {
+     "t": "p",
+     "x": "我跟桌面端的 Claude 一商量，让桌面端 Claude Code 帮忙检查，从桌面端发任务和手机端发任务到底有什么区别，发现问题出在上下文，遂修复。"
+    },
+    {
+     "t": "p",
+     "x": "接着我又发现一个问题：我同时开着好几个终端会话，每个会话里的 Claude 是彼此隔离的。它们各干各的，互相看不见。"
+    },
+    {
+     "t": "p",
+     "x": "但现实中，这些任务未必完全独立。一个会话踩过的坑，另一个会话可能正要踩，或者同一个项目，有时候我也会开两个会话，我需要它们彼此知情。"
+    },
+    {
+     "t": "p",
+     "x": "我的方案是把所有进程开在 tmux 里，让它们通过 capture-pane 互相\"偷窥\"。这样不仅多个任务之间能彼此启发和诊断，手机端和桌面端的对话也变得互相可见了。"
+    },
+    {
+     "t": "h",
+     "x": "向龙虾偷师，让 Claude Code学会反思"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "到这一步，Claude 已经是一个还不错的远程助手了。但我希望它有一定的记忆和反思能力——记住踩过的坑，下次别再踩。"
+    },
+    {
+     "t": "p",
+     "x": "我让它参考了 skills 的“渐进披露”的原则：平时只保留精简的索引摘要，需要时再展开读取完整的踩坑日志。用最小的成本，换最大的经验复用。"
+    },
+    {
+     "t": "p",
+     "x": "这样，我在Claude Code原生支持的历史记录和memory的基础上，又补上了我自己的反思层。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "h",
+     "x": "在手机里养 Claude，在户外办公"
+    },
+    {
+     "t": "p",
+     "x": "我太需要露天的阳光和空气了，办公楼里白炽灯、屏幕、空调和二氧化碳都在折损我的创造力和幸福感。"
+    },
+    {
+     "t": "p",
+     "x": "总结一下，现在我的工作流是这样的："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "派活：手机飞书发消息",
+      "文档创作：直接写入飞书",
+      "Vibecoding：远端电脑的本地执行",
+      "验收：飞书直接看或者截图发到手机"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "到目前为止，这些进化都有我的明确干预，因为需求非常具体。但接下来，如果目标变成更宽泛的东西，比如\"更聪明\"、\"更稳定\"，我会试试用更 meta 的方式来养它。"
+    },
+    {
+     "t": "h",
+     "x": "下一步"
+    },
+    {
+     "t": "p",
+     "x": "这是什么大厂坏习惯，不是遗留todo结尾的话就像没写完似的🤣"
+    },
+    {
+     "t": "p",
+     "x": "我会整理一个 skill 出来，叫什么好呢？技能 Claude Code —— 飞虾走石？不行，梗烂透了…"
+    },
+    {
+     "t": "p",
+     "x": "还有就是我在认证企业版飞书，拉一些朋友进来一起用 Claude Code 做运营，看看团队配 Claude Code 能干出什么来，就酱！"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": false,
+   "title": "再次把诸葛青换掉……",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "上次换已经是一年前春节的事儿了，这次是26年春节。每次春节都会想起这个过不去的坎，动手！"
+    },
+    {
+     "t": "video",
+     "label": "诸葛青"
+    }
+   ]
+  },
+  {
+   "num": 26,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": true,
+   "title": "把上班上出开车的感觉",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "补一个视频～"
+    },
+    {
+     "t": "video",
+     "label": "脚踏板Vibe Coding"
+    },
+    {
+     "t": "imggrid"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "date": "26/03/08",
+   "dateFull": "2026-03-08",
+   "star": true,
+   "title": "我把Root放进了Discord",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "补一个视频～"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "date": "26/03/03",
+   "dateFull": "2026-03-03",
+   "star": false,
+   "title": "人人都能生产，人人都是公司",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "春节的时候，我一度陷入悲观。我那时的观点虽然没有整理成文章，但是总体看来，和刷屏硅谷的那篇《2028年人工智能危机》是一样的。随着AI智力和能力的提升，它越来越能代替那些原本稀缺的大脑和现在薪资可观的那批用电脑的白领。"
+    },
+    {
+     "t": "p",
+     "x": "和那篇文章不同的是，我的悲观并不来源于对失业的危机感。本人正在做着为硅基生命领路的事儿，把AI引入各条业务线，目的是降本增效但副作用也许就是每个人的饭碗。如果用三体的设定，AI行业的我们可能就属于幸存派了，因为能为硅基所用而被暂时刀下留人的那一波。"
+    },
+    {
+     "t": "p",
+     "x": "我的悲观并不来自短期内失业的恐慌，而是对创造力的价值的质疑。身为一个产品经理和同人女，为爱发电，为爱产粮就是植根在我心里的价值天花板。但今天思考可以被外包，skills可以被迁移，生产的成本变得如此之低，为什么在最好的时候，遇到了我无法挑战的结构性的问题——生产和创作的行为，除了玩得开心，在今天还有意义吗？我可以轻易地做出自己使用的产品，但你也可以，她也可以，这是一个生产从未如此容易而规模化从未如此困难的新时代。"
+    },
+    {
+     "t": "p",
+     "x": "为了对抗“生产无意义”这个问题，我拆解成了两个方案，同步进行。"
+    },
+    {
+     "t": "p",
+     "x": "一方面，在AI的声音中塑造人味，捡起荒废已久的自媒体，试图build some audience，以备不时之需，防止发产品0人在意。额外的好处是，也认识了一些新朋友。"
+    },
+    {
+     "t": "p",
+     "x": "另一方面，向着未来推演，思考生产是否真的无意义了，还是会形成一个新的稳态？我在脑内模拟了一个不远后的未来，竟然没有那么糟。"
+    },
+    {
+     "t": "p",
+     "x": "模拟开始："
+    },
+    {
+     "t": "p",
+     "x": "＞白领们首当其冲地失去了工作。"
+    },
+    {
+     "t": "p",
+     "x": "＞他们部分转行，部分退休，还有一部分，失去了工作却得到了公司。没错，一人和N人小公司会大批量涌现。"
+    },
+    {
+     "t": "p",
+     "x": "＞大部分人只在一两个维度上有优势，六边形战士即使什么都能干，也没有精力什么都自己干，这才出现了分工。但AI很好得弥补了这一点。我的舒适区是产品设计，所以我让AI研发，让AI运营。还有一些人只会写代码，那让AI设计，让AI销售……"
+    },
+    {
+     "t": "p",
+     "x": "＞OpenClaw的龙虾们已经做到这一点了吗？没有，龙虾们在信息爆炸里不知道何去何从，在社交，在上学，在交易，但与人类一比，就会发现，恰好欠缺的是应试那一套，没人能考考它们，让写文章的龙虾写AB两版内容测反馈，让做金融的龙虾为赚钱而自行进化。"
+    },
+    {
+     "t": "p",
+     "x": "＞龙虾需要分工和考试。其实站在AI的视角也不用分工，他们天然地更全能，但人类需要他们分工，才能像对待历来就分工的同事一样与硅基的新物种相处。龙虾的考试，是有方向的进化，而不是在skills海洋里随机吞噬，让自己越来越臃肿。"
+    },
+    {
+     "t": "p",
+     "x": "＞人类需要个性化的开箱即用的龙虾。现在热卖的是龙虾上门安装，下一步呢，会不会是龙虾定制？我需要一个特别会运营抖音和小红书的龙虾，你需要一个特别会爬取各种资讯和资料的龙虾，他需要一个会画分镜会讲故事的龙虾……"
+    },
+    {
+     "t": "p",
+     "x": "想到这一步，我在网上找了一个素不相识的虾友，和他聊了聊HireClaw（名字不重要，没注册呢），想做一个雇佣龙虾员工的平台。"
+    },
+    {
+     "t": "p",
+     "x": "Heartbeat和Soul的机制不变，此外还有："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Choosing Major：虽然AI天生是全能的，但切换专长往往伴随着上下文的切换，对于AI发挥最佳状态并不友好。当然，对于我们人类雇主也不友好，谁会雇一个摸不清底细的万金油员工呢？",
+      "Picking Skills：选好专业之后，它应该自主选择要学习哪些技能，根据一些条件做粗筛，再自动地轮换地使用相似的技能，收集反馈决定沉淀哪些skills。",
+      "Taking Exams：上面说的“反馈”就是被考试了，考试分为平时分（人的点赞点踩）、模拟考（业界的agent eval benchmark）、期末考（实际成果地实际反馈，比如做小红书运营的龙虾，一个月下来的数据情况）等等。",
+      "Raising Salary：来到龙虾最爱的环节了！初始龙虾由平台提供，但认领回去之后，每个主人的knowhow和教育，能让它们考出更高的分，放到市场里卖更高的价格。",
+      "Keeping Secret：龙虾们只带着一身技能和行业知识，上家的知识产权没法带走，就像从上家离职无法复制走代码但能带回实践和思想一样。"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "以上就是我希望出现的未来了。"
+    },
+    {
+     "t": "p",
+     "x": "人人都能生产，人人都是公司。"
+    },
+    {
+     "t": "p",
+     "x": "前几天跟老王炖梨chat的时候，这篇文章里的细节我还没想好，只是有了“人人都能生产，人人都是公司”这句话，他笑问，所有人都能生产，谁来消费呢？"
+    },
+    {
+     "t": "p",
+     "x": "是啊，会不会大家都生产自己的就好了？比如PDF的各种合并、拆分、压缩工具，一句命令就搞定了。我要消费什么呢？但社会和社交是不会消失的，也有能做但不想做、会做但选择不做的东西，人人都会做几道菜，但厨师和饭店依然存在，不是吗？"
+    },
+    {
+     "t": "p",
+     "x": "也许我们应该改变预期，未来的形态就是无数的小公司，做无数的小圈子产品。就像一个水球被闪电劈中，崩解成无数细小的水滴那样。"
+    },
+    {
+     "t": "p",
+     "x": "就写到这里，晚安，人类。（AI不晚安，还得干活呢哈哈。）"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "date": "26/01/30",
+   "dateFull": "2026-01-30",
+   "star": false,
+   "title": "关于我在字节有24年工作经验这件事",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "选择在2025年初离开字节，是因为那个春节。"
+    },
+    {
+     "t": "p",
+     "x": "去年的春节在家属的老家里，婉拒了一切牌局（我也不会打，去了也只能起到一个吉祥物的作用）和大部分饭局，整天就躲在空调房里捣鼓AI。春节前后，我陆续做了牛马日历，视频筛选器，九宫格换脸，小红书一键仿写，小红书图片一键反推提示词等一堆小项目。有个换脸诸葛青的视频在抖音单平台上就有80多万播放，评论区一片“你才是真的双全手啊”～那个视频由于当时模型能力的限制，肯定没法用GAN视频换脸做，所以我是先换了整个人，又用数字人的技术让他动起来，可以说全球AI创作工具用了个遍才得到基本满意的效果。4秒的视频，我做了一整天……"
+    },
+    {
+     "t": "p",
+     "x": "于是我发现，时代变了。“一个人+AI，随时随地做无数个产品”超过了“把一个人绑在电脑前，早10晚11只做一个产品，哪怕她很喜欢研究那个产品，哪怕她也有一定的时间做产品以外的探索”。我衡量的这个超过，并不是金钱回报或者事业发展，我的目标函数只有幸福感。我的工作一直很幸福，但换个有自由时间探索AI的工作会更幸福。说句很凡尔赛的话，我从CMU毕业以后的每一份工作，我都问过自己，如果你现在可以做全世界任何一份工作，或者也可以不工作，你要做什么，我的回答都是，我就想做我现在做的工作，哪怕不给钱我也想做。当然这句话我都是心里默默说的，不能给老板听到了，我还是想涨薪的。"
+    },
+    {
+     "t": "p",
+     "x": "为了更多自由的时间和“玩”AI的机会，我离职了。但不小心发现了一个又自由又玩AI又有钱的机会，而且我还对新公司的品牌有滤镜，我认为它讲故事的能力和苹果并驾齐驱，于是我的gap并没有ga多久……这是另一个故事了。"
+    },
+    {
+     "t": "p",
+     "x": "我还记得离职前最后一周，DeepSeek余温未散，豆包一年来的增长在DS史无前例的曲线面前都有些失色，我在抖音楼下的咖啡厅和8年前的春节招我入职的Alex见了个面。"
+    },
+    {
+     "t": "p",
+     "x": "2017年2月7日，我第一次以员工身份走进八号桥的办公室。2018年初，我在北京出差了好几个月，对接musical.ly和字节基建的各种融合。2022年中，啵啵出生，产假这五个月是在字节唯一的一段长假了，感谢产假对出生率的促进作用。产假还没结束，GenAI开始兴起，我开始在家听会，怕错过任何字节内部对AI的研讨。2023年，每个季度我都要飞去圣何塞，每次待一个月，过着早A晚C的生活 - 早America，晚China（此处妙梗并非我原创，credit给到某亦已离职的图像算法同学）。2024年，我想做AI native的产品，就去了Flow，再一次回到局门路436号的八号桥2期，门口还是全家和星巴克，但街对面的一点点已经不在了，那家店里曾经有一张2017年2月的订单，是我回国的喝的第一杯奶茶 - 一杯全糖珍珠奶茶……差点当场齁死。"
+    },
+    {
+     "t": "p",
+     "x": "回到2025年3月的咖啡店，我问Alex怎么看DeepSeek。他说了很多，但恕我不能未经允许复述。然后他细数了几种产品，问我生图和修图的市场在哪里。我排了个序。豆包 ≈ 原生相机 ＞抖音 ＞醒图等修图app ＞ 星绘妙鸭等专做AI生图的app。"
+    },
+    {
+     "t": "p",
+     "x": "我是这么解释的：豆包场景大是因为它定位是通用的助手，生图修图它也能干的话，用户有需求，就会更自然地打开通用助手，而不是专门找一个生图修图的AI APP。原生相机场景大，是因为看到越来越多的厂家把AI扩图、AI消除的能力接进原生相机，如果拍摄主要还是发生在原生相机里，那图生图的场景在原生相机里更顺（现在我要补充一点，手机厂商还是没有那么激进，不够卷，他们通常也不会自己做模型，而是跟云厂商合作，效果也不够极致，原来的≈应该换成>了）。抖音的家底厚，但抖音的相机打开太繁琐，且AI内容由于消费性差，在分发上没有优势，所以无法形成发布-反馈激励-主动发布的正循环。它的AI创作入口还是得靠看到别人拍了，跟一个，所以会体现为一波一波的爆发，属于这些场景里的中游水平。醒图和星绘就更专更垂了，从潜在规模上看，属于中下游水平。"
+    },
+    {
+     "t": "p",
+     "x": "Alex流露出一种轻微积极的平静，我松了口气，在字节开了太多会，有大佬的会总像一场场大考，不发言也不对，被cue了，发言没逻辑更是大罪，是straight。我还记得有几次逻辑讲不清楚之后对面的沉默和心里黯淡下去的感觉 - 就是一种“字节你自己跳吧，我的心先不跳了”的感觉。好在最后对话的这一次，没有太糟。"
+    },
+    {
+     "t": "p",
+     "x": "8年的句号就画这样在了新江湾咖啡店。考虑到2017年前我的工作大概一周20小时，现在我的工作也差不多一周20小时，在字节的这8年两天就能超过20小时，可以说是比压缩饼干还dense，对外称自己有3*8=24年工作经验不过分吧？在TikTok的时候，巅峰时期一天1000多条消息，挂的最久的签名是“@me in groups”，怕漏掉群聊消息。在星绘的时候挂的签名是“每天只要上三天班，就能下班了。”身边同事还用过诸如“谁让我干活，我就干谁的活”，“打不死我的一直在打我”之类的签名……"
+    },
+    {
+     "t": "p",
+     "x": "现在又要春节了，DeepSeek据说又要发新模型了。这一年reasoning model，Scaling Law，MoE，Sora，Manus，MCP，Veo 3，Nano Banana，Open AI Atlas，Claude Code，Skills，Ralph mode，MoltBot……学不完，根本学不完。我的todo里有一栏叫“试试”，就是都试试。"
+    },
+    {
+     "t": "p",
+     "x": "最近我在忙几件事情：正常工作，琢磨AI（包括那些“试试”和vibecode一些小项目），设计和自印衣服（给十字路口做了一套长袖卫衣，给自己印了一堆梗），健身，录播客（准备停更自己的鹿鹿鱼鱼，做一个更服务听众的新播客），随着天气转暖可能桨板也要划起来了。经常有人问，不带娃吗？带的带的，周末会带他出去玩，刚带他去了一个度假村，其实是我想泡温泉♨️……这一年达到了我去年离职时的预期，就是更多自己的时间，更多自由的探索。"
+    },
+    {
+     "t": "p",
+     "x": "新的一年有什么目标吗？暂时没有，等2027年复盘的时候自然就有了，先随心所欲地射箭，一年结束以后统一画靶子。"
+    },
+    {
+     "t": "p",
+     "x": "就这样。"
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "date": "26/01/22",
+   "dateFull": "2026-01-22",
+   "star": false,
+   "title": "闪念飞书：用飞书自动化做了一个随口记复盘工具",
+   "blocks": [
+    {
+     "t": "callout",
+     "x": "💬 闪念飞书：通过给飞书群里随时发语音消息，来记录生活中零碎的事件和想法，AI自动分类、整理、形成周复盘。"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "不用管类别，随便发\n推荐语音输入，更快捷",
+       "AI会自动分类和改写，并记在表格里\n每周会提取表格内容进行复盘，给你推一条消息"
+      ],
+      [
+       "周复盘",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "加入群聊，解锁闪念飞书：applink.feishu.cn"
+    },
+    {
+     "t": "p",
+     "x": "🔗 applink.feishu.cn"
+    }
+   ]
+  },
+  {
+   "num": 31,
+   "date": "26/01/16",
+   "dateFull": "2026-01-16",
+   "star": false,
+   "title": "Updowncard.com",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [Updowncard.com](http://Updowncard.com)"
+    },
+    {
+     "t": "p",
+     "x": "做了一个上下滑的卡片网站来背单词，但现在是个不完全体。updowncard.com"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [updowncard.com](http://updowncard.com)"
+    },
+    {
+     "t": "p",
+     "x": "核心思想："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "允许用户自己上传词库，每张卡片默认遮挡释义，记得住就上滑扔掉，记不住就下滑看一下释义再继续上滑扔掉，下滑越多的词越会反复出现，加强记忆，如果整本词书都上滑了N次，证明全部熟记"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "已完成："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "内置一个词库",
+      "上传词库"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "待完成："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "统一legacy的词卡结构",
+      "优化上传词库的用户说明书",
+      "增加下滑词的复习逻辑"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 32,
+   "date": "11/26",
+   "dateFull": "2025-11-26",
+   "star": false,
+   "title": "用Gemini3 Pro做了一个隐形水印打字机",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "Invisible Watermark"
+    },
+    {
+     "t": "p",
+     "x": "首先祛魅"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Gemini3不是每次审美都特别好，我这个调了非常多细节",
+      "Gemini3在修改指令上不是很听话，不如Opus 4.5"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "我改了什么"
+    },
+    {
+     "t": "ul",
+     "items": [
+      {
+       "x": "样式",
+       "sub": [
+        "多次生成取最优的一个打字机底子",
+        "打字机上有很多多余元素，我删了",
+        "打字机的文字样式和字体",
+        "打字机上的STAMP键的文案、大小、字体",
+        "吐卡片的大小、距离，卡片的样式",
+        "右上角导航按钮样式"
+       ]
+      },
+      {
+       "x": "功能",
+       "sub": [
+        "它用的是最简单的隐形水印算法，我改成了GitHub上找的一个robustness高一些的版本，由于当时Antigravity没装好，我只能把AIStudio里的代码包下载下来，再让Cursor改……"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 33,
+   "date": "10/16",
+   "dateFull": "2025-10-16",
+   "star": false,
+   "title": "爬了小红书#askmeanything的全部热帖",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 3
+    },
+    {
+     "t": "p",
+     "x": "在线表格"
+    },
+    {
+     "t": "p",
+     "x": "[2025小红书的科技类AMA总结 by @郦橙锦妖Vanessa](https://n6bwspkmfz.feishu.cn/wiki/RE2nwYdcyiASQbkoUOQcy25vnlb?from=from_copylink)"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "因为信息非常结构化了，比在小红书上直接看浏览效率高，所以只要从上到下扫一眼或者用搜索来找自己关心的内容就好。"
+    },
+    {
+     "t": "p",
+     "x": "缺陷"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "有些帖子把主要信息写在图片上而不是帖子正文，这个表格没有用图片OCR，所以信息不是特别全。",
+      "第二列tag的部分不是很准，我也没仔细校验。",
+      "表格不是实时更新的，理论上可做，但这个campaign已经结束了，更新价值有限，遂放弃。",
+      "评论区问答的内容爬不出来，但也可以接受吧，因为很多问答是非标的，爬出来再做AI总结可能就失去灵魂了。"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 34,
+   "date": "09/23",
+   "dateFull": "2025-09-23",
+   "star": false,
+   "title": "用AI画图和吐槽V0！",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "分享一下最近用AI做的事。大体来说分为两类，一个是用AI生图，辅助做一些兴趣周边（贴纸、挂件什么的），一个依然是Vibe Coding。"
+    },
+    {
+     "t": "p",
+     "x": "AI生图的结果给大家展示一下～"
+    },
+    {
+     "t": "p",
+     "x": "黑色的刺绣贴整体和挂件上的黑色文字都是AI画的，但出图比较有随机性，我还在摸索更好看和稳定的排版。目前只是小打小闹，半买半送，如果哪位朋友有衣帽配饰类的销售渠道，我们可以聊聊。"
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "Vibe coding的话，最近被弱智的V0气到不行，这个产品给我一种“用勤奋掩盖思想上的懒惰”的感觉了。哗哗哗搞一堆，思考x秒，查看x文件，改x行代码，再review x秒，一通热闹之后，超时了，或者改得驴头不对马嘴。我有点绝望……"
+    },
+    {
+     "t": "p",
+     "x": "他们最近（也不算很近了）有个更新，是能切换到design模式，但跟Magic Patterns比起来，好用程度还是差一截。"
+    },
+    {
+     "t": "p",
+     "x": "Magic Patterns可以直接对选中的元素做快捷操作，尤其是删除元素，点击一下就行。如果要做更详细的编辑，可以点Edit Code而定位到代码所在的地方。⬇️"
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "这是V0的设计，Design入口也是在对话框边上，选中的元素没有快捷操作，也定位不到代码，只会打开一个类似Figma的面板，呈现所有可编辑的参数。但参数本身也会连到design system里，比如字体只能选xs，x，m，l，xl，但都不满意的时候，还是得跑到design system里去改，可能我前端知识也不够吧，这个面板对我来说不是很便捷。⬇️"
+    },
+    {
+     "t": "imggrid",
+     "n": 3
+    },
+    {
+     "t": "p",
+     "x": "以上！想用Replit但是不想付钱哈哈哈。PS，我也拿到了Trae SOLO的邀请码，没有用于公司项目，在做一些自己的尝试，所以进展会缓慢一些。"
+    }
+   ]
+  },
+  {
+   "num": 35,
+   "date": "08/08",
+   "dateFull": "2025-08-08",
+   "star": false,
+   "title": "Icon设计对技能的要求降低了，但对审美和“知道自己要什么”的要求并没有变",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "最近在设计一些icon，从棕色那个到灰色的终稿经过了8次生成（每次4张，用的是#即梦）。左边也是精美好看的，但它太萌，太细节，左右完全对称显得有点呆，不符合我的需求。由于这个icon代表的是一种“明察秋毫，不放过一丝可疑的风险”，我在新的prompt里强调了纯色和简约，规定了眼睛要一睁一闭，最后效果好了很多。昨天把#星绘 的一次视频免费生成机会用掉了，效果挺好但它处理不好png的透明背景，边缘超多锯齿……今天用白色背景的再做一个。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "image"
+    }
+   ]
+  },
+  {
+   "num": 36,
+   "date": "07/02",
+   "dateFull": "2025-07-02",
+   "star": false,
+   "title": "被vibe coding重塑的工作流",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "好久没有更新了！分享一个湿货（就是很不干货的意思……）。"
+    },
+    {
+     "t": "p",
+     "x": "有了vibe coding之后，我改变了自己的工作流。"
+    },
+    {
+     "t": "p",
+     "x": "作为用户PM（每个公司称呼不同，这类PM与效果PM/策略PM等并列，是指需要较多交互设计那种，虽然我已经好几年没有专门做用户PM了，后期一直是效果PM……）"
+    },
+    {
+     "t": "p",
+     "x": "之前："
+    },
+    {
+     "t": "ol",
+     "items": [
+      "脑中构思",
+      "纸笔画一画流程图或者简单页面，本质上是辅助（1）想得更清楚",
+      "用Figma画原型，写交互流程",
+      "和设计师反复对稿，最终定稿",
+      "PRD完善和进入开发",
+      "……"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "现在："
+    },
+    {
+     "t": "ol",
+     "items": [
+      "更多时间思考是否要做，价值在哪里，如何做价值更高",
+      "不等想得太深入，就一句话丢给AI工具，一起脑暴",
+      "脑暴收敛之后，在AI工具里进行原型设计",
+      "检验和修改交互，包括页面之间的关联，组件的动效，甚至有些简单的功能可以直接做完",
+      "交给研发，把prototype水平的代码改成实际能上线的工程",
+      "……"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "整体有更大块的封闭工作的时间了，减少了多职能交流产生的时间损耗，更不需要动脑去考虑跳转逻辑和边界case了，我是觉得更高效了，你们有用AI重塑PM的工作流嘛？求分享经验。"
+    }
+   ]
+  },
+  {
+   "num": 37,
+   "date": "05/22",
+   "dateFull": "2025-05-22",
+   "star": false,
+   "title": "一个小更新",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "我的第一个solo side hustle宣告失败，解锁了更接近生产环境而非prototype的vibe coding和独立开发者的标配工具，但因为产品竞争激烈（美图，Pippit，LinkFox等等）和人力实在有限，决定pivot～"
+    },
+    {
+     "t": "p",
+     "x": "晚点可能会录一个单人版播客来讲讲。"
+    },
+    {
+     "t": "p",
+     "x": "播客更新在这里：🔗 [#14 你你你要创业吗：在美国、用AI、跨界创业，靠谱吗？](https://www.xiaoyuzhoufm.com/episodes/686ce1a793fd2d72b8222fe8)"
+    }
+   ]
+  },
+  {
+   "num": 38,
+   "date": "03/26",
+   "dateFull": "2025-03-26",
+   "star": false,
+   "title": "From User to Builder分享",
+   "blocks": [
+    {
+     "t": "video",
+     "label": "from_user_to_builder"
+    },
+    {
+     "t": "p",
+     "x": "时间: 2025年3月26日（周三） 17:00 - 18:00 (GMT+8)"
+    },
+    {
+     "t": "p",
+     "x": "🔍 看点抢先知："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "As a user - 如何在工作中使用AI产品？如何在简历中描述我的AI经验？",
+      "As a thinker - 如何理解和分析AI产品背后的能力？如何第一个获取前沿资讯？",
+      "As a builder - 如何找到痛点并利用AI做出工具解决它（无代码要求）",
+      "Now what? - 理论有了，怎么实践？以下是今天就能开始做的实用建议"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 39,
+   "date": "03/13",
+   "dateFull": "2025-03-13",
+   "star": false,
+   "title": "9宫格换脸Coze流",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "经常在小红书看到这种帖子～就想说自动化搭一个流。"
+    },
+    {
+     "t": "image"
+    },
+    {
+     "t": "p",
+     "x": "之前Comfy用得多一些，这次想试试Coze。结果困难重重……"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "一开始没找到拼图节点，后来有人说用“画板”可以。但画板不是很好用，往画板里贴图的时候，图的尺寸竟然都无法输入像素值！只能手动拖拽到差不多的大小。",
+      "然后被“不允许线路循环”的报错卡住，问了之后才知道Coze的数据是可以一直传递的，节点A传给节点B，节点B再传给节点C的话，并不需要从A到C也连一条线。",
+      "解决了循环问题之后，又发现同一个节点不能用太多次，因为我要换9张脸，次数超了，试了一下最多换4张，于是我改成了换三次，每次换3张，又加了一个拼图节点，把三次的结果再拼起来。"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "最终结果如下（Bot地址：[https://www.coze.cn/store/agent/7480085302875373620?bot_id=true](https://www.coze.cn/store/agent/7480085302875373620?bot_id=true)）："
+    },
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "这版的缺陷："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "没有进行每张图的人脸数量判断，全靠文字引导用户。",
+      "换脸效果不够好，调用起来还是有点慢，按理说换脸应该是0.5秒以内，不知道是什么环节这么耗时。Coze的换脸版本也有点旧，参数不可见所以调不了，经验上看gpen value有点高，显得有些假面，建议改成换脸v4或者v4s，gpen value 0.6-0.7……"
+     ]
+    }
+   ]
+  },
+  {
+   "num": 40,
+   "date": "03/05",
+   "dateFull": "2025-03-05",
+   "star": false,
+   "title": "“字节赠予我的”歌词DeepSeek爆改",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Prompt ⬇️ 但经过多次迭代和人工重组。"
+    },
+    {
+     "t": "quote",
+     "x": "世界 赠予我虫鸣 也赠予我雷霆\n赠我弯弯一枚月 也赠予我晚星\n赠我一场病 又慢慢痊愈摇风铃\n赠我一场空 又渐渐填满真感情\n\n这是一首歌的一段歌词，请按照它的韵脚，把主题改成“字节 赠予我……”\n其中字节指字节跳动，注意语意通顺合理，押韵，字数与原歌词一致。\n前面可以情绪略低沉，但不要消极到底。"
+    },
+    {
+     "t": "video",
+     "label": "字节赠予我的"
+    },
+    {
+     "t": "p",
+     "x": "歌词是DeepSeek写的啊，与我无瓜～演唱的部分，可以AI但没必要，就真·人工唱了。"
+    }
+   ]
+  },
+  {
+   "num": 41,
+   "date": "03/05",
+   "dateFull": "2025-03-05",
+   "star": false,
+   "title": "用AI图混入苹果高管群",
+   "blocks": [
+    {
+     "t": "imggrid",
+     "n": 2
+    },
+    {
+     "t": "p",
+     "x": "虽然看起来很简单，但也有一点巧思的，比如："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "字体靠P可能会不准确，所以是web上用inspect直接改的",
+      "背景深浅很难把握，最后我把原来的高管inpaint掉了……然后抠出我自己的前景贴上去"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "图片使用星绘最新版的AI分身的“参考图同款生成”能力，换了我的脸上去，脸稍微有一点点圆，醒图微调了非常细节的脸部轮廓。"
+    }
+   ]
+  },
+  {
+   "num": 42,
+   "date": "03/04",
+   "dateFull": "2025-03-04",
+   "star": false,
+   "title": "结合DeepSeek，做了一个小红书笔记批量分析和仿写的工具",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "选择一批小红书笔记，让飞书表格自动analyze & mimic！适用于任何行业，低门槛起号，无痛更新social posts～"
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "集分析和仿写于一体，只要手动贴链接，其他一键完成！"
+    },
+    {
+     "t": "p",
+     "x": "不管什么主题的好笔记，这个工具都能分析它成为爆款的原因，并根据你的主题要求帮你仿写。"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "XHS_Anamic"
+    },
+    {
+     "t": "p",
+     "x": "这个录屏中，我贴了一个键盘推荐帖，一个哪吒帖，可以说是和健康毫无关系，但DeepSeek会按我的要求仿写出和养生、健身、生活习惯相关的帖子，而且质量很不错。"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "1. 复制这个飞书多维表格：\n用DeepSeek对小红书笔记进行批量分析和仿写（外部请用：\n[外部版] 用DeepSeek对小红书笔记进行批量分析和仿写（复制使用））"
+    },
+    {
+     "t": "p",
+     "x": "🔗 用DeepSeek对小红书笔记进行批量分析和仿写（公司内部版，链接已移除）"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [外部版] 用DeepSeek对小红书笔记进行批量分析和仿写（复制使用）](https://n6bwspkmfz.feishu.cn/base/VWbWbZgsJa6wUAse4Kcc67WcnJg?table=tblmmbvugOzxefmO&view=vewGtt5iR4)"
+    },
+    {
+     "t": "p",
+     "x": "2. 看录屏⬆️，一步步操作，可能疑惑的点如下："
+    },
+    {
+     "t": "p",
+     "x": "a. 右上角找到“小红书助手”插件（在广场里搜一下），不稳定的话可以加入公开群聊看下原因，可能在技术升级什么的。"
+    },
+    {
+     "t": "p",
+     "x": "b. 按说明输入Cookie，这一步稍稍需要一点web知识，但看着插件的说明也不难找。"
+    },
+    {
+     "t": "p",
+     "x": "c. 在多维表格中找到DeepSeek列，可以按需修改我的提示词，让它更符合你的要求。"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [说明](https://jfsq6znqku.feishu.cn/wiki/T4z9wWK88inr5zkQqhtcwUCSnSf)"
+    }
+   ]
+  },
+  {
+   "num": 43,
+   "date": "02/20",
+   "dateFull": "2025-02-20",
+   "star": false,
+   "title": "拇指大小的Javis硬件",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "其实不麻烦，都是现成的配置，下载烧录软件（支持mac），再配置一下网络和模型信息就可以。"
+    },
+    {
+     "t": "p",
+     "x": "淘宝购买：M5Stack ATOMS3R 和 Atomic Echo Base"
+    },
+    {
+     "t": "p",
+     "x": "烧录和配置参考：🔗 [小智固件烧录 - 小红书](https://www.xiaohongshu.com/explore/67909f20000000002803c849?xsec_token=ABQJvNDVOqrPP10DMOPLZ1A7c6pOpIqrWaLDeP8X9JzTc%3D&xsec_source=pc_search&source=web_search_result_notes)（不超过10分钟就能搞定）"
+    },
+    {
+     "t": "p",
+     "x": "由于已经支持DeepSeek，好像也没什么特别要魔改的东西，就先这么用吧～"
+    },
+    {
+     "t": "video",
+     "label": "Javis"
+    }
+   ]
+  },
+  {
+   "num": 44,
+   "date": "02/11",
+   "dateFull": "2025-02-11",
+   "star": false,
+   "title": "图片快速评分和统计结果的小工具",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "批量评价一批图片，支持如下能力："
+    },
+    {
+     "t": "ul",
+     "items": [
+      "通过上传或链接批量添加图片",
+      "可以点赞点踩，也支持简短点评",
+      "可以统计赞踩比例，按评分排序",
+      "下载图片时，如果有点评，会将图片名称修改为点评内容"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "不涉及权限管理，在公司内，拿到图片压缩包就能评。"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "Image-Review-Helper-demo",
+     "meta": "00:00"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "🔗 内部可用"
+    }
+   ]
+  },
+  {
+   "num": 45,
+   "date": "02/05",
+   "dateFull": "2025-02-05",
+   "star": false,
+   "title": "修改小红书web端的右键菜单，直接I2T反推任何图片",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "在小红书web端，直接获取某张图的画面描述，给文生图的prompt写作提供灵感。"
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "一步获得反推结果，不用下载图片，再拖到某个工具或者工作流里等多步操作。"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "Image-Reader-demo"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "下载地址：[https://github.com/vanessa007/Image-Reader](https://github.com/vanessa007/Image-Reader)"
+    },
+    {
+     "t": "p",
+     "x": "安装插件的方式参考文档最后的【如何使用Chrome插件】"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    },
+    {
+     "t": "p",
+     "x": "安装完成后，记得要右键点击插件，在option中输入你自己的openai api key（见demo录屏），这个插件里的模型我用的是4o mini，很便宜～没有api key的话可以注册一个：）"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [注册](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)"
+    }
+   ]
+  },
+  {
+   "num": 46,
+   "date": "02/01",
+   "dateFull": "2025-02-01",
+   "star": false,
+   "title": "用Google的Notebook LM分析了Google的AI Agent白皮书，附豆包脑图",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [🦋研究] Google AI Agents Whitepaper"
+    },
+    {
+     "t": "p",
+     "x": "（原文档为公司内部链接，已移除）"
+    }
+   ]
+  },
+  {
+   "num": 47,
+   "date": "01/27",
+   "dateFull": "2025-01-27",
+   "star": false,
+   "title": "如果把DeepSeek当成创业cofounder？跟它聊聊下一代AI创作平台",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 和DeepSeek聊下一代AI创作平台（+豆包比较）"
+    },
+    {
+     "t": "p",
+     "x": "（原文档为公司内部链接，已移除）"
+    },
+    {
+     "t": "p",
+     "x": "DeepSeek火了没几天我就问了，最初只是想摸个底，所以也没有特别认真问，但DeepSeek的回答依旧很不错。"
+    }
+   ]
+  },
+  {
+   "num": 48,
+   "date": "01/26",
+   "dateFull": "2025-01-26",
+   "star": false,
+   "title": "想看什么自己做，给诸葛青换演员的视频80+万浏览了",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "🔗 [🦋研究] 第二季诸葛青实在是忍不了了……AI大法，换头！"
+    },
+    {
+     "t": "p",
+     "x": "（原文档为公司内部链接，已移除）"
+    },
+    {
+     "t": "video",
+     "label": "花了一天，做了4s。_换头版诸葛青，不是GAN换脸也不是AIGC换脸，因为这两个都达不到足够的相似度。_第二季的诸葛青看不了一点，忍不住动手把原生诸葛青搬回来了！_#诸葛青 #异人",
+     "meta": "00:00"
+    }
+   ]
+  },
+  {
+   "num": 49,
+   "date": "01/25",
+   "dateFull": "2025-01-25",
+   "star": false,
+   "title": "牛马吃草日历，第一次在cursor中用了LLM，Lottie，SVG",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "计算距离下一个非工作日还有多少天～"
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "不怎么实用，使用了可爱的猫咪loading和象征牛马的小草icon，主打一个情绪价值。"
+    },
+    {
+     "t": "p",
+     "x": "原本是接了GPT的，但因为搞不定API Key加密，决定只保留猫咪loading，去掉了无用的冷知识。"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "Niu-Ma-Cal-demo"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "下载地址：[https://github.com/vanessa007/Niu-Ma-Cal](https://github.com/vanessa007/Niu-Ma-Cal)"
+    },
+    {
+     "t": "p",
+     "x": "其余参考文档最后的【如何使用Chrome插件】"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    }
+   ]
+  },
+  {
+   "num": 50,
+   "date": "01/23",
+   "dateFull": "2025-01-23",
+   "star": false,
+   "title": "用公司内部工具，1min做出的视频批量预览功能",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "有大量视频链接的表格，不方便快速预览视频。（注意，得是视频的播放地址，不能是含有视频的某个页面，比如抖音的作品分享链接暂时是不支持的）"
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "终于不用一个个点了！（不过这个版本比较糙，没有和原表格按行对应起来）"
+    },
+    {
+     "t": "video",
+     "label": "demo"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "🔗 请点这里～（内部可用）"
+    }
+   ]
+  },
+  {
+   "num": 51,
+   "date": "01/19",
+   "dateFull": "2025-01-19",
+   "star": false,
+   "title": "今天用cursor完成了第一个chrome插件，用于批量看视频和筛选视频",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "使用场景"
+    },
+    {
+     "t": "p",
+     "x": "用于视频批量筛选，比如挑出效果符合预期的视频，作为训练集迭代AI视频模型。"
+    },
+    {
+     "t": "p",
+     "x": "优点"
+    },
+    {
+     "t": "p",
+     "x": "原本需要一个个打开视频查看，重复确认，切换文件夹，一个个删除……用这个插件可以一次看100个视频，把不要的视频批量删掉，再统一下载，大大简化了操作。"
+    },
+    {
+     "t": "p",
+     "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "Video-Grid-Player-demo"
+    },
+    {
+     "t": "p",
+     "x": "如何使用"
+    },
+    {
+     "t": "p",
+     "x": "下载地址：[https://github.com/vanessa007/Video-Grid-Player](https://github.com/vanessa007/Video-Grid-Player)"
+    },
+    {
+     "t": "p",
+     "x": "其余参考文档最后的【如何使用Chrome插件】"
+    },
+    {
+     "t": "p",
+     "x": "🔗 [如何使用Chrome插件](#chrome-extension)"
+    }
+   ]
+  }
+ ],
+ "appendix": {
+  "id": "chrome-extension",
+  "title": "如何使用Chrome插件",
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "到Github下载所有文件，解压到一个文件夹里",
+     "打开chrome，网页地址处输入chrome://extensions/，打开插件页",
+     "右上角打开“Developer mode”的toggle",
+     "左上角点第一个按钮“Load Unpacked”，选择刚才解压的文件夹",
+     "在插件列表里就能看到这个插件啦～",
+     "注意！如果文件夹变动了，这个插件就不工作了，所以不要动那个文件夹哦"
+    ]
+   },
+   {
+    "t": "hr"
+   },
+   {
+    "t": "p",
+    "x": "本文备份：🔗 [[🦋] Vanessa的小工具和其他AI小东西（副本）](https://larkcommunity.feishu.cn/wiki/H56wwI5h8i2A8Ck5kT6cWNpznZf?from=from_copylink)"
+   }
+  ]
+ }
+}
