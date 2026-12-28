@@ -96,20 +96,6 @@
     .brand:hover { color: var(--accent); }
     .brand .dot { color: var(--accent); }
 
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 1.1rem;
-    }
-    .nav-blog {
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .nav-blog:hover { color: var(--accent); }
-
     .lang-toggle {
       display: flex;
       align-items: center;
@@ -486,13 +472,10 @@
 
   <nav>
     <a class="brand" href="/">imvanessa<span class="dot">.</span>li</a>
-    <div class="nav-right">
-      <a class="nav-blog" href="/blog/">blog</a>
-      <div class="lang-toggle" role="group" aria-label="语言 / Language">
-        <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
-        <span class="sep">/</span>
-        <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
-      </div>
+    <div class="lang-toggle" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+      <span class="sep">/</span>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
     </div>
   </nav>
 
