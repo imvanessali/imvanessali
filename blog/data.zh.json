@@ -16,7 +16,8 @@
     {
      "t": "video",
      "label": "new-portfolio",
-     "meta": "00:37"
+     "meta": "00:37",
+     "src": "media/videos/01.mp4"
     },
     {
      "t": "p",
@@ -25,17 +26,8 @@
     {
      "t": "video",
      "label": "old-portfolio",
-     "meta": "00:13"
-    },
-    {
-     "t": "video",
-     "label": "anytime",
-     "meta": "01:08"
-    },
-    {
-     "t": "video",
-     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
-     "meta": "00:21"
+     "meta": "00:13",
+     "src": "media/videos/02.mp4"
     }
    ]
   },
@@ -49,6 +41,12 @@
     {
      "t": "p",
      "x": "UI纯情绪价值…就是做着玩的，后面会连上飞书录音豆，用飞书录音豆来发AI任务和做笔记～"
+    },
+    {
+     "t": "video",
+     "label": "anytime",
+     "meta": "01:08",
+     "src": "media/videos/03.mp4"
     }
    ]
   },
@@ -66,6 +64,12 @@
     {
      "t": "p",
      "x": "有了AI，其实一句话就是一个功能甚至一个产品。"
+    },
+    {
+     "t": "video",
+     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
+     "meta": "00:21",
+     "src": "media/videos/04.mp4"
     },
     {
      "t": "p",
@@ -87,7 +91,8 @@
     {
      "t": "video",
      "label": "4f33089c3cc26c7c630f5f608c7b5335_raw",
-     "meta": "00:26"
+     "meta": "00:26",
+     "src": "media/videos/05.mp4"
     }
    ]
   },
@@ -103,7 +108,8 @@
      "x": "不是最近没做东西，主要是最近懒得更新这个文档……回头想起来再补吧。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-01.jpg"
     },
     {
      "t": "h",
@@ -218,7 +224,8 @@
      "x": "贴一个过程中的对话，AI如何坚持帮我把抹掉的名字找回来，最终还真是用声纹识别干的："
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-02.jpg"
     }
    ]
   },
@@ -231,7 +238,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-03.jpg",
+      "media/images/img-04.jpg"
+     ]
     },
     {
      "t": "p",
@@ -462,7 +473,9 @@
     },
     {
      "t": "video",
-     "label": "recording"
+     "label": "recording",
+     "meta": "00:25",
+     "src": "media/videos/06.mp4"
     }
    ]
   },
@@ -657,7 +670,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "飞书20260622-111824"
+     "label": "飞书20260622-111824",
+     "meta": "00:09",
+     "src": "media/videos/07.mp4"
     },
     {
      "t": "p",
@@ -706,7 +721,12 @@
     },
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-05.png",
+      "media/images/img-06.png",
+      "media/images/img-07.png"
+     ]
     }
    ]
   },
@@ -719,11 +739,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "html-slides-editor"
-    },
-    {
-     "t": "video",
-     "label": "第一版"
+     "label": "html-slides-editor",
+     "meta": "00:51",
+     "src": "media/videos/08.mp4"
     },
     {
      "t": "p",
@@ -758,6 +776,12 @@
      ]
     },
     {
+     "t": "video",
+     "label": "第一版",
+     "meta": "00:24",
+     "src": "media/videos/09.mp4"
+    },
+    {
      "t": "p",
      "x": "第二版："
     },
@@ -772,7 +796,8 @@
     {
      "t": "video",
      "label": "第二版",
-     "meta": "00:32"
+     "meta": "00:32",
+     "src": "media/videos/10.mp4"
     },
     {
      "t": "p",
@@ -806,7 +831,7 @@
      "x": "Slides："
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "一只好龙虾的自我修养.pdf"
     },
     {
@@ -818,7 +843,7 @@
      "x": "Skill在这里，给agent看（ps. 配飞书bot现在已经很简单了，可以一键了，我当年费了好大劲……） ——"
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "vanessa-agent-setup-skill.zip",
      "meta": "10.30KB"
     },
@@ -827,7 +852,7 @@
      "x": "如果你好奇这个skill里包括什么，看这个 ——"
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "install-skill-for-human.html",
      "meta": "9.13KB"
     }
@@ -902,6 +927,10 @@
    "title": "飞书资讯日报是怎么搭的？全揭秘～",
    "blocks": [
     {
+     "t": "image",
+     "src": "media/images/img-08.png"
+    },
+    {
      "t": "p",
      "x": "1️⃣ 想好推什么"
     },
@@ -934,21 +963,24 @@
      "x": "先是让Hermes直接发给我，用企业自建应用+机器人能力。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-09.png"
     },
     {
      "t": "p",
      "x": "然后我觉得这个资讯有点浪费，也许还有人想看，就拉了个群，消息会自动推过去。群里的推送我用的是Webhook机器人。有个坑是手机端的飞书没有加这个机器人的入口，得去电脑网页上才能找到。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-10.png"
     },
     {
      "t": "p",
      "x": "4️⃣ 整理好格式后发到飞书"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-11.png"
     },
     {
      "t": "p",
@@ -981,11 +1013,9 @@
     },
     {
      "t": "video",
-     "label": "speak"
-    },
-    {
-     "t": "video",
-     "label": "2e7ef567ce5724e87582b2dfe499332e"
+     "label": "speak",
+     "meta": "03:00",
+     "src": "media/videos/11.mp4"
     }
    ]
   },
@@ -995,7 +1025,14 @@
    "dateFull": "2026-04-05",
    "star": false,
    "title": "把Anthropic 2026年的blog拆成了信息星系",
-   "blocks": []
+   "blocks": [
+    {
+     "t": "video",
+     "label": "2e7ef567ce5724e87582b2dfe499332e",
+     "meta": "00:17",
+     "src": "media/videos/12.mp4"
+    }
+   ]
   },
   {
    "num": 22,
@@ -1006,7 +1043,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-12.jpg",
+      "media/images/img-13.jpg"
+     ]
     },
     {
      "t": "p",
@@ -1082,7 +1123,8 @@
      "x": "便宜的龙虾蠢，聪明的龙虾贵。不可兼得。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-14.webp"
     },
     {
      "t": "p",
@@ -1145,7 +1187,8 @@
      "x": "此时，我已经可以在户外上给 Claude 布置任务了。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-15.webp"
     },
     {
      "t": "h",
@@ -1160,7 +1203,8 @@
      "x": "如果 Claude 帮我写了个本地工具，我又不在运行它的电脑前，就看不了。通过 IP 去访问的方式，我调研了一下，略有些麻烦。考虑到实时操作那个产物并没有那么急迫，我只是想确认方向没走偏，我选择了一个简单的方法：让 Claude 自己截图，然后通过飞书发给我。够用啦。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-16.webp"
     },
     {
      "t": "h",
@@ -1191,7 +1235,8 @@
      "x": "向龙虾偷师，让 Claude Code学会反思"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-17.png"
     },
     {
      "t": "p",
@@ -1206,7 +1251,8 @@
      "x": "这样，我在Claude Code原生支持的历史记录和memory的基础上，又补上了我自己的反思层。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-18.png"
     },
     {
      "t": "h",
@@ -1264,7 +1310,9 @@
     },
     {
      "t": "video",
-     "label": "诸葛青"
+     "label": "诸葛青",
+     "meta": "01:11",
+     "src": "media/videos/13.mp4"
     }
    ]
   },
@@ -1281,10 +1329,9 @@
     },
     {
      "t": "video",
-     "label": "脚踏板Vibe Coding"
-    },
-    {
-     "t": "imggrid"
+     "label": "脚踏板Vibe Coding",
+     "meta": "00:14",
+     "src": "media/videos/14.mp4"
     }
    ]
   },
@@ -1298,6 +1345,20 @@
     {
      "t": "p",
      "x": "补一个视频～"
+    },
+    {
+     "t": "imggrid",
+     "n": 2,
+     "srcs": [
+      "media/images/img-19.jpg",
+      "media/images/img-20.jpg"
+     ]
+    },
+    {
+     "t": "video",
+     "label": "Root in Discord",
+     "meta": "00:32",
+     "src": "media/videos/15.mp4"
     }
    ]
   },
@@ -1482,14 +1543,30 @@
     },
     {
      "t": "table",
+     "media": true,
      "rows": [
       [
        "不用管类别，随便发\n推荐语音输入，更快捷",
-       "AI会自动分类和改写，并记在表格里\n每周会提取表格内容进行复盘，给你推一条消息"
+       "AI会自动分类和改写，并记在表格里\n每周会提取表格内容进行复盘，给你推一条消息",
+       "周复盘"
       ],
       [
-       "周复盘",
-       ""
+       {
+        "imgs": [
+         "media/images/img-21.jpg"
+        ]
+       },
+       {
+        "imgs": [
+         "media/images/img-22.jpg",
+         "media/images/img-23.jpg"
+        ]
+       },
+       {
+        "imgs": [
+         "media/images/img-24.png"
+        ]
+       }
       ]
      ]
     },
@@ -1566,7 +1643,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "Invisible Watermark"
+     "label": "Invisible Watermark",
+     "meta": "00:35",
+     "src": "media/videos/16.mp4"
     },
     {
      "t": "p",
@@ -1616,7 +1695,12 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-25.png",
+      "media/images/img-26.png",
+      "media/images/img-27.png"
+     ]
     },
     {
      "t": "p",
@@ -1670,11 +1754,19 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-28.jpg",
+      "media/images/img-29.jpg"
+     ]
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-30.jpg",
+      "media/images/img-31.jpg"
+     ]
     },
     {
      "t": "p",
@@ -1690,7 +1782,11 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-32.png",
+      "media/images/img-33.png"
+     ]
     },
     {
      "t": "p",
@@ -1698,7 +1794,12 @@
     },
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-34.png",
+      "media/images/img-35.png",
+      "media/images/img-36.png"
+     ]
     },
     {
      "t": "p",
@@ -1718,10 +1819,12 @@
      "x": "最近在设计一些icon，从棕色那个到灰色的终稿经过了8次生成（每次4张，用的是#即梦）。左边也是精美好看的，但它太萌，太细节，左右完全对称显得有点呆，不符合我的需求。由于这个icon代表的是一种“明察秋毫，不放过一丝可疑的风险”，我在新的prompt里强调了纯色和简约，规定了眼睛要一睁一闭，最后效果好了很多。昨天把#星绘 的一次视频免费生成机会用掉了，效果挺好但它处理不好png的透明背景，边缘超多锯齿……今天用白色背景的再做一个。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-37.jpg"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-38.jpg"
     }
    ]
   },
@@ -1810,7 +1913,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "from_user_to_builder"
+     "label": "from_user_to_builder",
+     "meta": "00:06",
+     "src": "media/videos/17.mp4"
     },
     {
      "t": "p",
@@ -1843,7 +1948,8 @@
      "x": "经常在小红书看到这种帖子～就想说自动化搭一个流。"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-39.png"
     },
     {
      "t": "p",
@@ -1863,7 +1969,11 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-40.png",
+      "media/images/img-41.png"
+     ]
     },
     {
      "t": "p",
@@ -1894,12 +2004,14 @@
      "x": "世界 赠予我虫鸣 也赠予我雷霆\n赠我弯弯一枚月 也赠予我晚星\n赠我一场病 又慢慢痊愈摇风铃\n赠我一场空 又渐渐填满真感情\n\n这是一首歌的一段歌词，请按照它的韵脚，把主题改成“字节 赠予我……”\n其中字节指字节跳动，注意语意通顺合理，押韵，字数与原歌词一致。\n前面可以情绪略低沉，但不要消极到底。"
     },
     {
-     "t": "video",
-     "label": "字节赠予我的"
-    },
-    {
      "t": "p",
      "x": "歌词是DeepSeek写的啊，与我无瓜～演唱的部分，可以AI但没必要，就真·人工唱了。"
+    },
+    {
+     "t": "video",
+     "label": "字节赠予我的",
+     "meta": "00:37",
+     "src": "media/videos/18.mp4"
     }
    ]
   },
@@ -1912,7 +2024,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-42.png",
+      "media/images/img-43.png"
+     ]
     },
     {
      "t": "p",
@@ -1964,7 +2080,9 @@
     },
     {
      "t": "video",
-     "label": "XHS_Anamic"
+     "label": "XHS_Anamic",
+     "meta": "02:18",
+     "src": "media/videos/19.mp4"
     },
     {
      "t": "p",
@@ -2033,7 +2151,9 @@
     },
     {
      "t": "video",
-     "label": "Javis"
+     "label": "Javis",
+     "meta": "00:29",
+     "src": "media/videos/20.mp4"
     }
    ]
   },
@@ -2076,7 +2196,8 @@
     {
      "t": "video",
      "label": "Image-Review-Helper-demo",
-     "meta": "00:00"
+     "meta": "00:38",
+     "src": "media/videos/21.mp4"
     },
     {
      "t": "p",
@@ -2117,7 +2238,9 @@
     },
     {
      "t": "video",
-     "label": "Image-Reader-demo"
+     "label": "Image-Reader-demo",
+     "meta": "00:19",
+     "src": "media/videos/22.mp4"
     },
     {
      "t": "p",
@@ -2201,7 +2324,8 @@
     {
      "t": "video",
      "label": "花了一天，做了4s。_换头版诸葛青，不是GAN换脸也不是AIGC换脸，因为这两个都达不到足够的相似度。_第二季的诸葛青看不了一点，忍不住动手把原生诸葛青搬回来了！_#诸葛青 #异人",
-     "meta": "00:00"
+     "meta": "00:04",
+     "src": "media/videos/23.mp4"
     }
    ]
   },
@@ -2238,7 +2362,9 @@
     },
     {
      "t": "video",
-     "label": "Niu-Ma-Cal-demo"
+     "label": "Niu-Ma-Cal-demo",
+     "meta": "00:19",
+     "src": "media/videos/24.mp4"
     },
     {
      "t": "p",
@@ -2282,12 +2408,14 @@
      "x": "终于不用一个个点了！（不过这个版本比较糙，没有和原表格按行对应起来）"
     },
     {
-     "t": "video",
-     "label": "demo"
-    },
-    {
      "t": "p",
      "x": "Demo录屏"
+    },
+    {
+     "t": "video",
+     "label": "demo",
+     "meta": "00:06",
+     "src": "media/videos/25.mp4"
     },
     {
      "t": "p",
@@ -2328,7 +2456,9 @@
     },
     {
      "t": "video",
-     "label": "Video-Grid-Player-demo"
+     "label": "Video-Grid-Player-demo",
+     "meta": "00:13",
+     "src": "media/videos/26.mp4"
     },
     {
      "t": "p",
@@ -2356,8 +2486,26 @@
    {
     "t": "ul",
     "items": [
-     "到Github下载所有文件，解压到一个文件夹里",
-     "打开chrome，网页地址处输入chrome://extensions/，打开插件页",
+     "到Github下载所有文件，解压到一个文件夹里"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "media/images/img-44.png"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "打开chrome，网页地址处输入chrome://extensions/，打开插件页"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "media/images/img-45.png"
+   },
+   {
+    "t": "ul",
+    "items": [
      "右上角打开“Developer mode”的toggle",
      "左上角点第一个按钮“Load Unpacked”，选择刚才解压的文件夹",
      "在插件列表里就能看到这个插件啦～",

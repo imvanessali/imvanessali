@@ -16,7 +16,8 @@
     {
      "t": "video",
      "label": "new-portfolio",
-     "meta": "00:37"
+     "meta": "00:37",
+     "src": "media/videos/01.mp4"
     },
     {
      "t": "p",
@@ -25,17 +26,8 @@
     {
      "t": "video",
      "label": "old-portfolio",
-     "meta": "00:13"
-    },
-    {
-     "t": "video",
-     "label": "anytime",
-     "meta": "01:08"
-    },
-    {
-     "t": "video",
-     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
-     "meta": "00:21"
+     "meta": "00:13",
+     "src": "media/videos/02.mp4"
     }
    ]
   },
@@ -49,6 +41,12 @@
     {
      "t": "p",
      "x": "Pure emotional-value UI… just something I made for fun. Later I'll hook it up to the Feishu Voice Recorder so I can send AI tasks and take notes with it~"
+    },
+    {
+     "t": "video",
+     "label": "anytime",
+     "meta": "01:08",
+     "src": "media/videos/03.mp4"
     }
    ]
   },
@@ -66,6 +64,12 @@
     {
      "t": "p",
      "x": "With AI, a single sentence is really a feature — or even a product."
+    },
+    {
+     "t": "video",
+     "label": "现在杂事都是用我自制的这个小插件做的常驻在所有文件夹的右边 - 即刻App",
+     "meta": "00:21",
+     "src": "media/videos/04.mp4"
     },
     {
      "t": "p",
@@ -87,7 +91,8 @@
     {
      "t": "video",
      "label": "4f33089c3cc26c7c630f5f608c7b5335_raw",
-     "meta": "00:26"
+     "meta": "00:26",
+     "src": "media/videos/05.mp4"
     }
    ]
   },
@@ -103,7 +108,8 @@
      "x": "It's not that I haven't been making things lately — I've mainly just been too lazy to update this doc… I'll add more later when I remember."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-01.jpg"
     },
     {
      "t": "h",
@@ -218,7 +224,8 @@
      "x": "Here's a snippet from the process — how AI kept working to recover the erased names, and in the end it really did use voiceprint recognition:"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-02.jpg"
     }
    ]
   },
@@ -231,7 +238,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-03.jpg",
+      "media/images/img-04.jpg"
+     ]
     },
     {
      "t": "p",
@@ -462,7 +473,9 @@
     },
     {
      "t": "video",
-     "label": "recording"
+     "label": "recording",
+     "meta": "00:25",
+     "src": "media/videos/06.mp4"
     }
    ]
   },
@@ -657,7 +670,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "飞书20260622-111824"
+     "label": "飞书20260622-111824",
+     "meta": "00:09",
+     "src": "media/videos/07.mp4"
     },
     {
      "t": "p",
@@ -706,7 +721,12 @@
     },
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-05.png",
+      "media/images/img-06.png",
+      "media/images/img-07.png"
+     ]
     }
    ]
   },
@@ -719,11 +739,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "html-slides-editor"
-    },
-    {
-     "t": "video",
-     "label": "第一版"
+     "label": "html-slides-editor",
+     "meta": "00:51",
+     "src": "media/videos/08.mp4"
     },
     {
      "t": "p",
@@ -758,6 +776,12 @@
      ]
     },
     {
+     "t": "video",
+     "label": "第一版",
+     "meta": "00:24",
+     "src": "media/videos/09.mp4"
+    },
+    {
      "t": "p",
      "x": "Version 2:"
     },
@@ -772,7 +796,8 @@
     {
      "t": "video",
      "label": "第二版",
-     "meta": "00:32"
+     "meta": "00:32",
+     "src": "media/videos/10.mp4"
     },
     {
      "t": "p",
@@ -806,7 +831,7 @@
      "x": "Slides:"
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "一只好龙虾的自我修养.pdf"
     },
     {
@@ -818,7 +843,7 @@
      "x": "The skill is here — show it to your agent (ps. setting up a Feishu bot is really easy now, one click; I went through so much pain back then…) ——"
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "vanessa-agent-setup-skill.zip",
      "meta": "10.30KB"
     },
@@ -827,7 +852,7 @@
      "x": "If you're curious what's in the skill, look at this ——"
     },
     {
-     "t": "video",
+     "t": "file",
      "label": "install-skill-for-human.html",
      "meta": "9.13KB"
     }
@@ -902,6 +927,10 @@
    "title": "How My Feishu News Digest Was Built: The Full Reveal~",
    "blocks": [
     {
+     "t": "image",
+     "src": "media/images/img-08.png"
+    },
+    {
      "t": "p",
      "x": "1️⃣ Decide what to push"
     },
@@ -934,21 +963,24 @@
      "x": "First Hermes sent it directly to me, using an enterprise self-built app + bot capability."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-09.png"
     },
     {
      "t": "p",
      "x": "Then I felt this info was a bit wasted — maybe others want to see it — so I pulled a group and messages auto-push there. For group pushing I used a Webhook bot. One gotcha: Feishu on mobile has no entry to add this bot; you have to go to the web on a computer to find it."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-10.png"
     },
     {
      "t": "p",
      "x": "4️⃣ Format it nicely and send to Feishu"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-11.png"
     },
     {
      "t": "p",
@@ -981,11 +1013,9 @@
     },
     {
      "t": "video",
-     "label": "speak"
-    },
-    {
-     "t": "video",
-     "label": "2e7ef567ce5724e87582b2dfe499332e"
+     "label": "speak",
+     "meta": "03:00",
+     "src": "media/videos/11.mp4"
     }
    ]
   },
@@ -995,7 +1025,14 @@
    "dateFull": "2026-04-05",
    "star": false,
    "title": "Turned Anthropic's 2026 Blog into an Information Galaxy",
-   "blocks": []
+   "blocks": [
+    {
+     "t": "video",
+     "label": "2e7ef567ce5724e87582b2dfe499332e",
+     "meta": "00:17",
+     "src": "media/videos/12.mp4"
+    }
+   ]
   },
   {
    "num": 22,
@@ -1006,7 +1043,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-12.jpg",
+      "media/images/img-13.jpg"
+     ]
     },
     {
      "t": "p",
@@ -1082,7 +1123,8 @@
      "x": "Cheap lobsters are dumb; smart lobsters are expensive. You can't have both."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-14.webp"
     },
     {
      "t": "p",
@@ -1145,7 +1187,8 @@
      "x": "At this point, I could already assign tasks to Claude outdoors."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-15.webp"
     },
     {
      "t": "h",
@@ -1160,7 +1203,8 @@
      "x": "If Claude wrote a local tool for me, I can't see it when I'm not at the computer running it. I looked into accessing it via IP, which is a bit of a hassle. Considering real-time operation of that output isn't that urgent — I just want to confirm the direction isn't off — I chose a simple method: have Claude take screenshots itself and send them to me via Feishu. Good enough."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-16.webp"
     },
     {
      "t": "h",
@@ -1191,7 +1235,8 @@
      "x": "Learning from Lobsters: Teaching Claude Code to Reflect"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-17.png"
     },
     {
      "t": "p",
@@ -1206,7 +1251,8 @@
      "x": "That way, on top of Claude Code's native history and memory, I added my own reflection layer."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-18.png"
     },
     {
      "t": "h",
@@ -1264,7 +1310,9 @@
     },
     {
      "t": "video",
-     "label": "诸葛青"
+     "label": "诸葛青",
+     "meta": "01:11",
+     "src": "media/videos/13.mp4"
     }
    ]
   },
@@ -1281,10 +1329,9 @@
     },
     {
      "t": "video",
-     "label": "脚踏板Vibe Coding"
-    },
-    {
-     "t": "imggrid"
+     "label": "脚踏板Vibe Coding",
+     "meta": "00:14",
+     "src": "media/videos/14.mp4"
     }
    ]
   },
@@ -1298,6 +1345,20 @@
     {
      "t": "p",
      "x": "Adding a video~"
+    },
+    {
+     "t": "imggrid",
+     "n": 2,
+     "srcs": [
+      "media/images/img-19.jpg",
+      "media/images/img-20.jpg"
+     ]
+    },
+    {
+     "t": "video",
+     "label": "Root in Discord",
+     "meta": "00:32",
+     "src": "media/videos/15.mp4"
     }
    ]
   },
@@ -1482,14 +1543,30 @@
     },
     {
      "t": "table",
+     "media": true,
      "rows": [
       [
        "No need to worry about categories — just send\nVoice input recommended, faster",
-       "AI automatically categorizes and rewrites, and logs them in the table\nEach week it extracts the table content for a review and pushes you a message"
+       "AI automatically categorizes and rewrites, and logs them in the table\nEach week it extracts the table content for a review and pushes you a message",
+       "Weekly review"
       ],
       [
-       "Weekly review",
-       ""
+       {
+        "imgs": [
+         "media/images/img-21.jpg"
+        ]
+       },
+       {
+        "imgs": [
+         "media/images/img-22.jpg",
+         "media/images/img-23.jpg"
+        ]
+       },
+       {
+        "imgs": [
+         "media/images/img-24.png"
+        ]
+       }
       ]
      ]
     },
@@ -1566,7 +1643,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "Invisible Watermark"
+     "label": "Invisible Watermark",
+     "meta": "00:35",
+     "src": "media/videos/16.mp4"
     },
     {
      "t": "p",
@@ -1616,7 +1695,12 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-25.png",
+      "media/images/img-26.png",
+      "media/images/img-27.png"
+     ]
     },
     {
      "t": "p",
@@ -1670,11 +1754,19 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-28.jpg",
+      "media/images/img-29.jpg"
+     ]
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-30.jpg",
+      "media/images/img-31.jpg"
+     ]
     },
     {
      "t": "p",
@@ -1690,7 +1782,11 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-32.png",
+      "media/images/img-33.png"
+     ]
     },
     {
      "t": "p",
@@ -1698,7 +1794,12 @@
     },
     {
      "t": "imggrid",
-     "n": 3
+     "n": 3,
+     "srcs": [
+      "media/images/img-34.png",
+      "media/images/img-35.png",
+      "media/images/img-36.png"
+     ]
     },
     {
      "t": "p",
@@ -1718,10 +1819,12 @@
      "x": "Lately I've been designing some icons — from the brown one to the gray final version took 8 generations (4 images each time, using #即梦). The left one is exquisite too, but it's too cute, too detailed, and its perfect left-right symmetry makes it look a bit dull — not what I need. Since this icon represents “spotting the tiniest detail and not letting a single suspicious risk slip by”, I emphasized solid color and minimalism in the new prompt, and specified that one eye should be open and the other closed; finally the result got much better. Yesterday I used up a free video generation from #星绘 — the effect was good, but it can't handle transparent PNG backgrounds, with tons of jagged edges… Today I'll make one with a white background."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-37.jpg"
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-38.jpg"
     }
    ]
   },
@@ -1810,7 +1913,9 @@
    "blocks": [
     {
      "t": "video",
-     "label": "from_user_to_builder"
+     "label": "from_user_to_builder",
+     "meta": "00:06",
+     "src": "media/videos/17.mp4"
     },
     {
      "t": "p",
@@ -1843,7 +1948,8 @@
      "x": "I keep seeing posts like this on Xiaohongshu~ so I wanted to build an automated flow."
     },
     {
-     "t": "image"
+     "t": "image",
+     "src": "media/images/img-39.png"
     },
     {
      "t": "p",
@@ -1863,7 +1969,11 @@
     },
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-40.png",
+      "media/images/img-41.png"
+     ]
     },
     {
      "t": "p",
@@ -1894,12 +2004,14 @@
      "x": "The world gifts me insect chirps, and also thunder\nGifts me a crescent moon, and also the evening star\nGifts me a bout of illness, then slowly heals me, ringing wind chimes\nGifts me an emptiness, then slowly fills it with true feeling\n\nThis is a stanza from a song. Following its rhyme scheme, change the theme to “字节 赠予我……” (ByteDance gifts me…) — “字节” refers to ByteDance. Keep the meaning smooth and coherent, keep the rhyme, and match the character count of the original lyrics.\nThe emotion can start a bit low, but don't end up purely negative."
     },
     {
-     "t": "video",
-     "label": "字节赠予我的"
-    },
-    {
      "t": "p",
      "x": "The lyrics were written by DeepSeek — nothing to do with me~ As for the singing part, it could be AI but there's no need — it's truly·human-sung."
+    },
+    {
+     "t": "video",
+     "label": "字节赠予我的",
+     "meta": "00:37",
+     "src": "media/videos/18.mp4"
     }
    ]
   },
@@ -1912,7 +2024,11 @@
    "blocks": [
     {
      "t": "imggrid",
-     "n": 2
+     "n": 2,
+     "srcs": [
+      "media/images/img-42.png",
+      "media/images/img-43.png"
+     ]
     },
     {
      "t": "p",
@@ -1964,7 +2080,9 @@
     },
     {
      "t": "video",
-     "label": "XHS_Anamic"
+     "label": "XHS_Anamic",
+     "meta": "02:18",
+     "src": "media/videos/19.mp4"
     },
     {
      "t": "p",
@@ -2033,7 +2151,9 @@
     },
     {
      "t": "video",
-     "label": "Javis"
+     "label": "Javis",
+     "meta": "00:29",
+     "src": "media/videos/20.mp4"
     }
    ]
   },
@@ -2076,7 +2196,8 @@
     {
      "t": "video",
      "label": "Image-Review-Helper-demo",
-     "meta": "00:00"
+     "meta": "00:38",
+     "src": "media/videos/21.mp4"
     },
     {
      "t": "p",
@@ -2117,7 +2238,9 @@
     },
     {
      "t": "video",
-     "label": "Image-Reader-demo"
+     "label": "Image-Reader-demo",
+     "meta": "00:19",
+     "src": "media/videos/22.mp4"
     },
     {
      "t": "p",
@@ -2201,7 +2324,8 @@
     {
      "t": "video",
      "label": "花了一天，做了4s。_换头版诸葛青，不是GAN换脸也不是AIGC换脸，因为这两个都达不到足够的相似度。_第二季的诸葛青看不了一点，忍不住动手把原生诸葛青搬回来了！_#诸葛青 #异人",
-     "meta": "00:00"
+     "meta": "00:04",
+     "src": "media/videos/23.mp4"
     }
    ]
   },
@@ -2238,7 +2362,9 @@
     },
     {
      "t": "video",
-     "label": "Niu-Ma-Cal-demo"
+     "label": "Niu-Ma-Cal-demo",
+     "meta": "00:19",
+     "src": "media/videos/24.mp4"
     },
     {
      "t": "p",
@@ -2282,12 +2408,14 @@
      "x": "Finally no more clicking one by one! (Though this version is rough — it doesn't line up row-by-row with the original table)"
     },
     {
-     "t": "video",
-     "label": "demo"
-    },
-    {
      "t": "p",
      "x": "Demo screen recording"
+    },
+    {
+     "t": "video",
+     "label": "demo",
+     "meta": "00:06",
+     "src": "media/videos/25.mp4"
     },
     {
      "t": "p",
@@ -2328,7 +2456,9 @@
     },
     {
      "t": "video",
-     "label": "Video-Grid-Player-demo"
+     "label": "Video-Grid-Player-demo",
+     "meta": "00:13",
+     "src": "media/videos/26.mp4"
     },
     {
      "t": "p",
@@ -2356,8 +2486,26 @@
    {
     "t": "ul",
     "items": [
-     "Download all files from GitHub and unzip them into a folder",
-     "Open Chrome, type chrome://extensions/ in the address bar to open the extensions page",
+     "Download all files from GitHub and unzip them into a folder"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "media/images/img-44.png"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Open Chrome, type chrome://extensions/ in the address bar to open the extensions page"
+    ]
+   },
+   {
+    "t": "image",
+    "src": "media/images/img-45.png"
+   },
+   {
+    "t": "ul",
+    "items": [
      "Turn on the “Developer mode” toggle at the top right",
      "Click the first button “Load Unpacked” at the top left and choose the folder you just unzipped",
      "You'll see the extension in the extensions list~",
