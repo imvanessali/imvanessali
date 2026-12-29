@@ -6,487 +6,368 @@
   <title>郦橙 Vanessa Li · imvanessali</title>
   <meta name="description" content="郦橙 / Vanessa Li — Nike 大中华区 AI 产品负责人，TikTok 最早的产品经理之一。">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0c0d0f">
+  <link rel="preload" as="image" href="assets/vanessa-crt.webp">
   <style>
     :root {
-      --bg: #0a0a0b;
-      --bg-soft: #111113;
-      --line: #1f1f23;
-      --text: #ededee;
-      --muted: #8b8b93;
-      --accent: #4ade80;
-      --accent-dim: rgba(74, 222, 128, 0.12);
-      --mono: 'JetBrains Mono', 'Courier New', monospace;
-      --sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      color-scheme: dark;
+      --black:#0c0d0f;
+      --ink:#f6f6f4;
+      --silver:#acafb6;
+      --dim:#8f929a;
+      --lime:#c0fa47;
+      --line:#303136;
+      --panel:#151619;
+      --mono:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;
+      --type:'Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif;
+      --page:min(1104px,86vw);
+      --nav-h:78px;
+    }
+    * {box-sizing:border-box}
+    html {scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 28px)}
+    body,h1,h2,p {margin:0}
+    body {font:16px/1.6 var(--type);background:var(--black);color:var(--ink);-webkit-font-smoothing:antialiased}
+    button,a {font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+    button {border:none;background:none;padding:0}
+    a {text-decoration:none}
+    a,button {touch-action:manipulation}
+    button:focus-visible,a:focus-visible,[tabindex]:focus-visible {outline:2px solid var(--lime);outline-offset:5px;border-radius:4px}
+    ::selection {background:var(--lime);color:var(--black)}
+    svg {display:block;flex-shrink:0}
+    .icon {width:1.2em;height:1.2em;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .wrap {width:var(--page);margin-inline:auto}
+    nav {position:sticky;top:0;z-index:10;background:rgba(12,13,15,.94);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff17}
+    nav .wrap,.brand,.links,.lang-toggle,.lang-toggle button,.links a,.menu-button {display:flex;align-items:center}
+    nav .wrap {height:var(--nav-h);justify-content:space-between;position:relative}
+    .brand {font-size:23px;font-weight:700;letter-spacing:-1.15px;line-height:1;white-space:nowrap}
+    .brand svg {color:var(--lime);width:30px;height:30px;margin-right:10px;transition:transform .4s}
+    .brand:hover svg {transform:rotate(45deg)}
+    .brand .dot {color:var(--lime)}
+    .links {gap:clamp(22px,3.1vw,46px)}
+    .links a {height:42px;color:#bfc0c6;font-size:14px;letter-spacing:.025em;font-weight:500;transition:color .2s}
+    .links a:hover,.links a:focus-visible {color:var(--lime)}
+    html:lang(en) .links a {letter-spacing:0}
+    .lang-toggle {border:1px solid #393b40;background:#17181b;padding:3px;border-radius:100px;gap:1px}
+    .lang-toggle button {font-size:13px;line-height:1;height:30px;color:#bbbbc2;padding-inline:14px;border-radius:50px;transition:background .2s,color .2s}
+    .lang-toggle button:hover {color:white}
+    .lang-toggle button[aria-pressed=true] {background:var(--lime);color:var(--black);font-weight:600}
+    .menu-button {display:none}
+    .hero {position:relative;display:grid;grid-template-columns:56% 44%;align-content:center;padding-block:clamp(54px,5.3vw,78px) clamp(57px,5.8vw,88px);min-height:clamp(485px,38vw,565px);isolation:isolate}
+    .hero-copy, .roles {grid-column:1;z-index:1}
+    .hero .hello {font-size:18px;display:flex;align-items:center;gap:10px;font-weight:500;color:#d1d2d6;letter-spacing:.045em}
+    .prompt {color:var(--lime);width:23px;height:21px}
+    h1 {margin-top:16px;line-height:1.05;font-size:clamp(86px,8.15vw,122px);font-weight:700;letter-spacing:-.055em}
+    h1 .primary {display:inline}
+    .cursor {display:inline-block;vertical-align:baseline;width:.47em;height:.095em;margin-left:.12em;background:var(--lime);animation:blink 2.5s steps(1,end) infinite}
+    @keyframes blink {0%,89%,100%{opacity:1}90%{opacity:.24}}
+    h1 .alt {display:flex;align-items:center;gap:16px;font:500 clamp(18px,1.65vw,24px)/1.25 var(--mono);letter-spacing:.12em;color:#d0d0d5;margin-top:16px}
+    h1 .alt i {font-style:normal;font-family:var(--type);font-size:.85em;letter-spacing:.08em;font-weight:400;color:var(--silver)}
+    h1 .alt i:before {content:'·';margin-right:14px}
+    html:lang(en) h1 {font-size:clamp(64px,7.25vw,104px);letter-spacing:-.05em}
+    html:lang(en) h1 .alt {font:500 22px/1.25 var(--type);letter-spacing:.1em}
+    html:lang(en) .hero .hello {letter-spacing:0;font-size:21px}
+    .roles {display:grid;gap:9px;margin-top:32px}
+    .role {color:var(--silver);font-size:16px;line-height:1.65;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 12px}
+    .role strong {font-weight:500;color:var(--ink)}
+    .role span {font-size:.91em;letter-spacing:.015em}
+    .role span:before {content:"";display:inline-block;vertical-align:middle;margin-right:12px;background:#57595f;height:1px;width:20px}
+    html:lang(en) .role {gap:0 8px}
+    html:lang(en) .role span {letter-spacing:0}
+    html:lang(en) .role span:before {width:14px;margin-right:8px}
+    /* A soft field of printed pixels, confined to the computer. */
+    .machine {position:absolute;right:-2%;top:2%;bottom:1%;width:48%;pointer-events:none;display:grid;place-items:center;z-index:0}
+    .machine:before,.machine:after {content:"";position:absolute;inset:0;z-index:-1}
+    .machine:before {background:radial-gradient(ellipse at 49% 55%,#b6f2421a,transparent 65%)}
+    .machine:after {background-image:radial-gradient(circle,#c1c6a686 .95px,transparent 1.3px);background-size:15px 15px;mask-image:radial-gradient(ellipse 53% 52%,#000 35%,#0009 66%,transparent 100%);inset:2% -5%}
+    .machine img {display:block;position:absolute;width:69%;max-height:80%;object-fit:contain;filter:drop-shadow(0 18px 10px #0006)}
+    .spark {position:absolute;fill:currentColor;color:var(--lime);animation:twinkle 5s ease-in-out infinite}
+    .s1 {width:6.7%;top:23%;left:6%}
+    .s2 {width:2.6%;top:20%;left:13%;color:white;animation-delay:-2s}
+    .s3 {width:5.6%;right:5.5%;top:59%;color:#e8eae7;animation-delay:-1s}
+    .s4 {width:2.9%;right:4.8%;top:66%;animation-delay:-3s}
+    .s5 {width:2.6%;left:11%;top:72%;color:#d4d7db}
+    @keyframes twinkle {0%,65%,100%{transform:scale(1)}76%{transform:scale(.62)}86%{transform:scale(1.08)}}
+    .section-head {display:flex;align-items:center;gap:16px;margin-bottom:26px}
+    .section-head:after {content:"";flex:1;height:1px;background:var(--line);margin-left:9px}
+    .section-num {color:var(--lime);font:500 14px/1 var(--mono);letter-spacing:.015em}
+    .section-num:before {content:'[';margin-right:3px}
+    .section-num:after {content:']';margin-left:3px}
+    .section-title {font-size:26px;font-weight:600;letter-spacing:.015em;line-height:1.35}
+    html:lang(en) .section-title {font-size:28px;letter-spacing:-.035em}
+    #sections > section+section {margin-top:90px}
+    .reveal.visible {animation:enter .44s ease-out both}
+    @keyframes enter {from{opacity:.75;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .contact-grid {display:grid;grid-template-columns:repeat(4,1fr);margin-block:32px 38px}
+    .contact-item {position:relative;text-align:left;display:grid;grid-template-columns:40px minmax(0,1fr) 20px;align-items:center;gap:0 14px;padding:2px clamp(15px,1.8vw,26px);border-right:1px solid var(--line);transition:color .18s}
+    .contact-item:first-child {padding-left:0}
+    .contact-item:last-child {border-right:0;padding-right:0}
+    .social {grid-row:1/3;display:grid;place-items:center}
+    .social svg {width:36px;height:36px}
+    .contact-item .platform {display:contents;font-size:16px;line-height:1.45;font-weight:500;letter-spacing:-.01em}
+    html:lang(en) .contact-item:nth-child(2) .platform {font-size:clamp(13px,1.14vw,15px);letter-spacing:-.02em}
+    .contact-item .handle {grid-column:2;font-size:14px;line-height:1.6;color:var(--silver);overflow-wrap:anywhere;margin-top:4px}
+    .action {grid-column:3;grid-row:1/3;align-self:center;color:#a4a6af;transition:transform .2s}
+    .action svg {width:18px;height:18px}
+    .hint {opacity:0;position:absolute;top:-25px;right:12px;pointer-events:none;white-space:nowrap;border-radius:4px;background:var(--lime);color:#101110;font-size:12px;padding:2px 8px;transition:opacity .16s}
+    .contact-item:hover,.contact-item:hover .action,.contact-item:focus-visible,.contact-item:focus-visible .action {color:var(--lime)}
+    a.contact-item:hover .action {transform:translate(2px,-2px)}
+    button.contact-item:is(:hover,:focus-visible) .hint {opacity:1}
+    #sections>.ai-cta {margin-top:0}
+    .ai-cta-inner {display:grid;grid-template-columns:54px 1fr auto;align-items:center;gap:0 26px;padding:27px 32px;border-radius:18px;background:linear-gradient(112deg,#20251a 0%,#171a16 44%,#161815 100%);border:1px solid #39402a}
+    .ai-cta-inner>.art {grid-row:1/3;width:50px;color:var(--lime);fill:currentColor}
+    .ai-cta-label {font:600 13px/1.4 var(--mono);letter-spacing:.13em;color:var(--lime);margin-bottom:6px}
+    .ai-cta-desc {grid-column:2;color:#ced1c9;line-height:1.8;font-size:15px;text-wrap:pretty;max-width:48em}
+    .copy-ai-btn {grid-column:3;grid-row:1/3;display:flex;justify-content:center;align-items:center;gap:9px;min-width:170px;padding:13px 21px;border-radius:40px;line-height:1.25;font-weight:600;font-size:15px;color:#14170d;background:var(--lime);transition:transform .2s,background .15s}
+    .copy-ai-btn:hover {background:#d3ff79;transform:translateY(-2px)}
+    .copy-ai-btn.copied {background:var(--ink)}
+    .copy-ai-btn .icon {width:17px;height:17px;stroke-width:2}
+
+    .item-list,.facts,.video-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 6%}
+    .item,.fact {display:flex;gap:16px;align-items:baseline;font-size:18px;line-height:1.6;text-wrap:pretty}
+    .marker,.fact:before {color:var(--lime);font:18px var(--mono);flex-shrink:0}
+    .item strong {display:block;font-weight:600;margin-bottom:8px;font-size:20px;letter-spacing:-.015em}
+    .item .sub,.product-card .desc {display:block;color:var(--silver);font-size:16px;line-height:1.85}
+    .product-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .product-card {display:flex;flex-direction:column;position:relative;align-items:flex-start;padding:26px 26px 28px;background:var(--panel);border:1px solid #2a2b30;border-radius:16px;transition:background .2s,border-color .2s,transform .2s}
+    .product-card>.icon {color:var(--lime);width:32px;height:32px;stroke-width:1.6;margin-bottom:27px}
+    .product-card .name {font-size:21px;line-height:1.35;letter-spacing:-.03em;font-weight:600}
+    .product-card .desc {font-size:15px;line-height:1.65;margin-top:7px;text-wrap:pretty}
+    .arrow {color:var(--dim);transition:transform .2s,color .2s}
+    .product-card .arrow {position:absolute;top:25px;right:25px}
+    .product-card:hover,.product-card:focus-visible {transform:translateY(-3px);background:#1d201b;border-color:#738450}
+    :is(.product-card,.trace):is(:hover,:focus-visible) .arrow {transform:translate(2px,-2px);color:var(--lime)}
+    .trace {display:grid;grid-template-columns:18% 1fr auto;align-items:center;gap:24px;padding:24px 0}
+    .trace+.trace {border-top:1px solid var(--line)}
+    .trace:first-child {padding-top:8px}
+    .trace:last-child {padding-bottom:6px}
+    .show {display:flex;align-items:center;gap:13px;font-size:17px;font-weight:600}
+    .show svg {color:var(--lime);width:24px;height:24px}
+    .trace .title {color:#c7c7ce;text-wrap:balance;line-height:1.75;transition:color .2s}
+    .trace:hover .title {color:white}
+    .video-grid {gap:34px 24px}
+    .video-card {cursor:pointer}
+    .video-frame {position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--panel)}
+    .video-frame:focus-within {outline:2px solid var(--lime);outline-offset:4px}
+    .video-cover,.video-frame iframe,.video-cover img {display:block;position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-cover img {object-fit:cover;transition:transform .35s}
+    .video-play,.video-dur {background:#0c0d0fda;position:absolute;bottom:14px}
+    .video-play {left:14px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;transition:background .2s,color .2s}
+    .video-play svg {width:21px;height:21px;fill:currentColor}
+    .video-dur {right:14px;padding:3px 7px;border-radius:5px;font:13px/1.5 var(--mono)}
+    .video-title {margin-top:14px;line-height:1.6;font-size:17px;font-weight:500;text-wrap:balance}
+    .video-card:hover img {transform:scale(1.035)}
+    .video-card:is(:hover,:focus-within) .video-play {background:var(--lime);color:var(--black)}
+    .fact:before {content:'✦'}
+    footer {display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:90px;border-top:1px solid var(--line);padding-block:34px 42px;color:var(--silver);font:14px/1.5 var(--mono)}
+    footer a {display:flex;align-items:center;gap:10px;padding-block:7px}
+    footer a:hover,footer .icon {color:var(--lime)}
+    @media(max-width:1150px) {
+      :root {--page:89vw}
+      .contact-item {gap:0 10px;grid-template-columns:35px minmax(0,1fr) 18px;padding-inline:16px}
+      .contact-item .platform {font-size:15px}
+      .contact-item .handle {font-size:13px}
+      .role {font-size:15px}
+      html:lang(en) .role {font-size:14px}
+      .product-card {padding:22px}
+      .product-card .name {font-size:20px}
+      .ai-cta-inner {gap:0 20px;padding:24px}
+    }
+    @media(max-width:980px) {
+      :root {--page:90vw;--nav-h:68px}
+      .hero {min-height:450px}
+      .role {gap:0 8px;font-size:14px}
+      .role span:before {width:12px;margin-right:8px}
+      html:lang(en) .role span {width:100%}
+      .machine img {width:79%}
+      .s1 {left:0}
+      .s2 {left:7%}
+      .s3,.s4 {right:1%}
+      .contact-grid {grid-template-columns:repeat(2,1fr);gap:30px 0}
+      .contact-item {grid-template-columns:40px minmax(0,1fr) 20px;gap:0 16px}
+      .contact-item:nth-child(odd) {padding-inline:0 30px}
+      .contact-item:nth-child(even) {border:0;padding-inline:30px 0}
+      .contact-item .platform {font-size:16px}
+      .contact-item .handle {font-size:14px}
+      .links {gap:22px}
+      .ai-cta-inner {grid-template-columns:38px 1fr auto}
+      .ai-cta-inner>.art {width:38px}
+      .product-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+      .show {gap:8px;font-size:16px}
+      .trace {grid-template-columns:20% 1fr auto;gap:14px}
+      #sections > section+section {margin-top:74px}
+    }
+    @media(max-width:800px) {
+      .links {display:none;position:absolute;top:100%;background:#16171a;border:1px solid #343538;border-radius:12px;box-shadow:0 20px 36px #0008;padding:12px;right:0;min-width:184px}
+      .links.open {display:block}
+      .links a {padding-inline:12px;font-size:16px;height:46px}
+      .links a+a {border-top:1px solid var(--line)}
+      .lang-toggle {margin-left:auto}
+      .menu-button {display:flex;justify-content:flex-end;width:40px;height:44px;margin-left:6px}
+      .menu-button svg {width:25px;height:25px}
+      .menu-button[aria-expanded=true] .bars,.menu-button[aria-expanded=false] .close {display:none}
+      .ai-cta-inner {grid-template-columns:34px 1fr;gap:12px}
+      .ai-cta-inner>.art {grid-row:1;width:34px}
+      .ai-cta-label {margin:0}
+      .ai-cta-desc,.copy-ai-btn {grid-column:1/-1;grid-row:auto}
+      .copy-ai-btn {justify-self:start;margin-top:6px}
+    }
+    @media(max-width:740px) {
+      :root {--page:89vw;--nav-h:62px}
+      html {scroll-padding-top:calc(var(--nav-h) + 20px)}
+      .brand {font-size:19px;letter-spacing:-.85px}
+      .brand svg {width:24px;height:24px;margin-right:7px}
+      .lang-toggle {padding:2px}
+      .lang-toggle button {font-size:12px;padding-inline:10px;height:28px}
+      .menu-button {width:32px;margin-left:10px}
+      .menu-button svg {width:22px}
+      .hero {grid-template-columns:1fr;min-height:auto;padding:0 0 42px}
+      .hero-copy {display:flex;flex-direction:column;justify-content:center;min-height:clamp(220px,55vw,306px);padding-top:10px}
+      .hero .hello,html:lang(en) .hero .hello {font-size:15px;gap:7px}
+      .prompt {width:18px;height:16px}
+      h1 {font-size:clamp(50px,14.6vw,85px);margin-top:12px}
+      h1 .alt,html:lang(en) h1 .alt {font-size:clamp(12px,3.1vw,18px);margin-top:14px;gap:7px;letter-spacing:.08em}
+      h1 .alt i {font-size:1em;letter-spacing:0}
+      h1 .alt i:before {margin-right:7px}
+      html:lang(en) h1 {font-size:clamp(32px,10vw,68px);line-height:.98;max-width:48%;text-wrap:balance}
+      .machine {width:54%;right:-4%;top:5px;bottom:auto;height:clamp(220px,55vw,306px)}
+      .machine img {width:84%}
+      .machine:after {inset:0 -1%;background-size:10px 10px}
+      .s1 {top:22%;left:0}
+      .s2 {top:19%;left:8%}
+      .s3 {top:65%;right:0}
+      .s4 {top:70%;right:0}
+      .roles {margin-top:4px;gap:7px}
+      .role {font-size:clamp(14px,3.4vw,16px)}
+      html:lang(en) .role {font-size:15px}
+      .section-head {gap:12px;margin-bottom:23px}
+      .section-head:after {margin-left:3px}
+      .section-num {font-size:12px}
+      .section-title,html:lang(en) .section-title {font-size:22px}
+      #sections > section+section {margin-top:58px}
+      .contact-grid {margin:24px 0 30px;gap:26px 0}
+      .contact-item {gap:0 9px;grid-template-columns:30px 1fr 16px}
+      .contact-item:nth-child(odd) {padding-right:18px}
+      .contact-item:nth-child(even) {padding-left:18px}
+      .contact-item .handle {font-size:13px;margin-top:2px}
+      .contact-item .platform {font-size:14px}
+      .social svg {width:28px;height:28px}
+      .action svg {width:16px;height:16px}
+      .ai-cta-inner {padding:20px;border-radius:14px}
+      .ai-cta-desc {font-size:14px}
+      .item-list,.facts {grid-template-columns:1fr;gap:18px}
+      .item,.fact {font-size:16px;gap:11px}
+      .item strong {font-size:18px;margin-bottom:4px}
+      .item .sub {font-size:15px}
+      .trace {grid-template-columns:1fr auto;gap:10px 18px;padding-block:20px}
+      .trace .title {grid-column:1/-1;font-size:15px}
+      .trace .arrow {grid-row:1;grid-column:2}
+      .show svg {width:20px;height:20px}
+      .product-card .name {font-size:18px}
+      .product-card .desc {font-size:14px}
+      .video-grid {gap:24px 16px}
+      .video-title {font-size:15px;margin-top:10px}
+      footer {margin-top:58px;font-size:13px;padding-block:24px}
+    }
+    @media(max-width:560px) {
+      .video-grid,.product-grid {grid-template-columns:1fr}
+      .product-grid {gap:12px}
+      .product-card {display:grid;grid-template-columns:30px 1fr auto;gap:3px 14px;align-items:center;padding:18px;border-radius:12px}
+      .product-card>.icon {grid-row:1/3;width:28px;height:28px;margin:0}
+      .product-card .arrow {position:static;grid-row:1;grid-column:3}
+      .product-card .desc {grid-column:2/-1;margin:0}
+      .contact-item {grid-template-columns:26px 1fr;gap:0 7px;border:0}
+      .contact-item:nth-child(odd) {padding-right:8px}
+      .contact-item:nth-child(even) {padding-left:9px}
+      .contact-item .platform {display:flex;align-items:center;gap:5px}
+      .contact-item .action {position:static;display:inline-flex}
+      .contact-item .platform,.contact-item .handle {min-width:0}
+      html:lang(en) .contact-item:nth-child(2) .platform {font-size:clamp(12px,3.12vw,14px);gap:3px;letter-spacing:-.03em}
+      html:lang(en) .contact-item:nth-child(2) .action {flex-shrink:0}
+      html:lang(en) .contact-item .handle {align-self:start}
+      html:lang(en) .contact-grid {align-items:start}
+      .action svg {width:14px;height:14px}
+      html:lang(en) .contact-item .platform {font-size:13px}
+      .role {font-size:clamp(12px,3.57vw,16px);gap:0 6px}
+      .role span:before {width:9px;margin-right:6px}
+      .copy-ai-btn {width:100%;font-size:14px}
+    }
+    @media(max-width:370px) {
+      .brand {font-size:17px}
+      .brand svg {width:21px;margin-right:5px}
+      .lang-toggle button {padding-inline:7px}
+      .menu-button {margin-left:4px;width:28px}
+      .contact-item .handle {font-size:12px}
+      .contact-item .platform {font-size:13px}
+      .contact-item {gap:0 6px;grid-template-columns:23px 1fr}
+      .social svg {width:23px;height:23px}
+      .hero-copy,.machine {min-height:205px;height:205px}
+    }
+    @media(max-width:350px) {
+      .role,html:lang(en) .role {font-size:14px}
+      .role span {width:100%}
+      html:lang(en) .contact-item:nth-child(2) .platform {flex-wrap:wrap;gap:0}
+      html:lang(en) .contact-item:nth-child(2) .action {position:absolute;right:0;top:4px}
+    }
+    @media(prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto}
+      *,*::before,*::after {animation:none!important;transition:none!important}
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--sans);
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.58;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* grid lines with a wave of opacity sweeping from top-left to bottom-right */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      pointer-events: none;
-      background-image:
-        linear-gradient(#26262c 1px, transparent 1px),
-        linear-gradient(90deg, #26262c 1px, transparent 1px);
-      background-size: 72px 72px;
-      -webkit-mask-image: linear-gradient(135deg,
-        rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.95) 14%, rgba(0, 0, 0, 0.18) 28%,
-        rgba(0, 0, 0, 0.95) 42%, rgba(0, 0, 0, 0.18) 56%, rgba(0, 0, 0, 0.95) 70%,
-        rgba(0, 0, 0, 0.18) 84%, rgba(0, 0, 0, 0.95) 98%);
-      mask-image: linear-gradient(135deg,
-        rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.95) 14%, rgba(0, 0, 0, 0.18) 28%,
-        rgba(0, 0, 0, 0.95) 42%, rgba(0, 0, 0, 0.18) 56%, rgba(0, 0, 0, 0.95) 70%,
-        rgba(0, 0, 0, 0.18) 84%, rgba(0, 0, 0, 0.95) 98%);
-      -webkit-mask-size: 300% 300%;
-      mask-size: 300% 300%;
-    }
-
-    /* soft light in the background */
-    body::after {
-      content: '';
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse 70% 50% at 20% 10%, rgba(74, 222, 128, 0.07), transparent 70%),
-        radial-gradient(ellipse 60% 45% at 85% 90%, rgba(74, 222, 128, 0.05), transparent 70%);
-    }
-
-    ::selection { background: var(--accent); color: #0a0a0b; }
-
-    /* ---------- nav ---------- */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1rem 2rem;
-      background: rgba(10, 10, 11, 0.75);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .brand {
-      font-family: var(--mono);
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .brand:hover { color: var(--accent); }
-    .brand .dot { color: var(--accent); }
-
-    .lang-toggle {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      color: var(--line);
-    }
-    .lang-toggle button {
-      font: inherit;
-      background: none;
-      border: none;
-      padding: 0.2rem 0.1rem;
-      color: var(--muted);
-      cursor: pointer;
-      transition: color 0.2s;
-    }
-    .lang-toggle button:hover { color: var(--text); }
-    .lang-toggle button[aria-pressed="true"] { color: var(--accent); }
-    .lang-toggle button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-    .lang-toggle .sep { color: #3a3a40; }
-
-    .copy-ai-btn {
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      font-weight: 500;
-      background: var(--accent);
-      color: #0a0a0b;
-      border: 1px solid var(--accent);
-      padding: 0.5rem 1.15rem;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: all 0.2s;
-      animation: pulse 2.6s ease-out infinite;
-    }
-    .copy-ai-btn:hover { background: #86efb0; border-color: #86efb0; }
-    .copy-ai-btn.copied { animation: none; opacity: 0.85; }
-    @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.45); }
-      70% { box-shadow: 0 0 0 12px rgba(74, 222, 128, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
-    }
-
-    /* ---------- layout ---------- */
-    main {
-      max-width: 840px;
-      margin: 0 auto;
-      padding: 0 1.5rem 6rem;
-    }
-
-    section { margin-top: 5.5rem; }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible { opacity: 1; transform: none; }
-
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      gap: 0.9rem;
-      margin-bottom: 1.8rem;
-    }
-    .section-num {
-      font-family: var(--mono);
-      font-size: 0.85rem;
-      color: var(--accent);
-    }
-    .section-title {
-      font-size: 1.45rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
-    /* ---------- hero ---------- */
-    .hero { margin-top: 6rem; }
-
-    .hero .hello {
-      font-family: var(--mono);
-      font-size: 0.85rem;
-      color: var(--accent);
-      margin-bottom: 1.2rem;
-    }
-    .hero .hello::before { content: '> '; }
-
-    .hero h1 {
-      font-size: clamp(2.6rem, 7vw, 4.2rem);
-      font-weight: 700;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-    }
-    .hero h1 .en {
-      display: block;
-      font-size: 0.42em;
-      font-weight: 400;
-      color: var(--muted);
-      letter-spacing: 0.12em;
-      margin-top: 0.6rem;
-    }
-
-    .hero .roles {
-      margin-top: 1.8rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    .hero .role {
-      font-family: var(--mono);
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .hero .role strong { color: var(--text); font-weight: 500; }
-    .hero .role::before { content: '· '; color: var(--accent); }
-
-    .hero .cursor {
-      display: inline-block;
-      width: 0.42em;
-      height: 1.05em;
-      background: var(--accent);
-      vertical-align: -0.15em;
-      margin-left: 0.15em;
-      animation: blink 1.1s step-end infinite;
-    }
-    @keyframes blink { 50% { opacity: 0; } }
-
-    /* ---------- contact ---------- */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0.8rem;
-    }
-    .contact-item {
-      display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-      padding: 1rem 1.1rem;
-      background: var(--bg-soft);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      text-decoration: none;
-      color: var(--text);
-      cursor: pointer;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .contact-item:hover { border-color: rgba(74, 222, 128, 0.5); transform: translateY(-2px); }
-    .contact-item .platform {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-    .contact-item .handle { font-size: 0.9rem; word-break: break-all; }
-    .contact-item .hint {
-      font-family: var(--mono);
-      font-size: 0.68rem;
-      color: var(--accent);
-      opacity: 0;
-      transition: opacity 0.2s;
-    }
-    .contact-item:hover .hint { opacity: 1; }
-
-    /* ---------- plain list sections ---------- */
-    .item-list { display: flex; flex-direction: column; }
-    .item {
-      display: flex;
-      gap: 1rem;
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .item:last-child { border-bottom: none; }
-    .item .marker {
-      font-family: var(--mono);
-      color: var(--accent);
-      font-size: 0.85rem;
-      padding-top: 0.15rem;
-      flex-shrink: 0;
-    }
-    .item .body { color: #c9c9cf; font-size: 0.95rem; }
-    .item .body strong {
-      display: block;
-      color: var(--text);
-      font-weight: 500;
-      font-size: 1rem;
-      margin-bottom: 0.25rem;
-    }
-    .item .body .sub { color: var(--muted); font-size: 0.88rem; }
-
-    /* ---------- products ---------- */
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.9rem;
-    }
-    .product-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-      padding: 1.2rem 1.3rem;
-      background: var(--bg-soft);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      text-decoration: none;
-      color: var(--text);
-      overflow: hidden;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .product-card:hover { border-color: rgba(74, 222, 128, 0.5); transform: translateY(-3px); }
-    .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
-    .product-card .name {
-      font-weight: 500;
-      font-size: 0.98rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
-    .product-card .arrow {
-      font-family: var(--mono);
-      color: var(--accent);
-      transition: transform 0.2s;
-    }
-    .product-card:hover .arrow { transform: translate(2px, -2px); }
-    .product-card .desc { font-size: 0.82rem; color: var(--muted); }
-
-    /* ---------- traces / podcasts ---------- */
-    .trace {
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--line);
-      text-decoration: none;
-      color: inherit;
-      transition: padding-left 0.2s;
-    }
-    .trace:last-child { border-bottom: none; }
-    .trace:hover { padding-left: 0.5rem; }
-    .trace .show {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--accent);
-    }
-    .trace .title { font-size: 0.93rem; color: #c9c9cf; }
-    .trace:hover .title { color: var(--text); }
-
-    /* ---------- fun facts ---------- */
-    .facts {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.8rem;
-    }
-    .fact {
-      padding: 1rem 1.1rem;
-      border: 1px dashed var(--line);
-      border-radius: 10px;
-      font-size: 0.88rem;
-      color: #c9c9cf;
-      transition: border-color 0.2s;
-    }
-    .fact:hover { border-color: rgba(74, 222, 128, 0.4); }
-    .fact::before { content: '✳ '; color: var(--accent); font-family: var(--mono); }
-
-    /* ---------- videos ---------- */
-    .video-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.4rem;
-    }
-    .video-card {
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
-    .video-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
-    .video-frame {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      background: #000;
-      transition: border-color 0.2s;
-    }
-    .video-card:hover .video-frame { border-color: rgba(74, 222, 128, 0.5); }
-    .video-frame iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
-    .video-cover {
-      position: absolute;
-      inset: 0;
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .video-play {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      background: rgba(0, 0, 0, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      color: #fff;
-      font-size: 1.1rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.25s, background 0.25s, color 0.25s;
-    }
-    .video-card:hover .video-play { transform: scale(1.12); background: var(--accent); color: #0a0a0b; }
-    .video-dur {
-      position: absolute;
-      right: 10px;
-      bottom: 10px;
-      background: rgba(0, 0, 0, 0.72);
-      color: #fff;
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      padding: 2px 7px;
-      border-radius: 4px;
-      letter-spacing: 0.02em;
-    }
-    .video-title {
-      font-size: 0.85rem;
-      color: #c9c9cf;
-      line-height: 1.45;
-      transition: color 0.2s;
-    }
-    .video-card:hover .video-title { color: var(--text); }
-
-    /* ---------- AI CTA panel ---------- */
-    .ai-cta { margin-top: 2.2rem; }
-    .ai-cta-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.9rem;
-      padding: 2rem 2.2rem;
-      background: var(--bg-soft);
-      border: 1px solid rgba(74, 222, 128, 0.35);
-      border-radius: 12px;
-    }
-    .ai-cta-label {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.15em;
-      color: var(--accent);
-    }
-    .ai-cta-desc { font-size: 0.9rem; color: var(--muted); max-width: 56ch; }
-    .ai-cta-inner .copy-ai-btn { margin-top: 0.4rem; font-size: 0.85rem; padding: 0.6rem 1.4rem; }
-
-    @media (max-width: 600px) {
-      nav { padding: 0.9rem 1.2rem; }
-      .hero { margin-top: 4rem; }
-      section { margin-top: 4rem; }
-      .product-grid, .facts { grid-template-columns: 1fr; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .hero .cursor { animation: none; }
-      .copy-ai-btn { animation: none; }
-    }
   </style>
 </head>
-<body>
-
+<body id="top">
   <nav>
-    <a class="brand" href="/">imvanessa<span class="dot">.</span>li</a>
-    <div class="lang-toggle" role="group" aria-label="语言 / Language">
-      <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
-      <span class="sep">/</span>
-      <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+    <div class="wrap">
+      <a class="brand" href="/">
+        <svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M13 0h6v9h3V6h3V3h4v4h-3v3h-3v3h9v6h-9v3h3v3h3v4h-4v-3h-3v-3h-3v9h-6v-9h-3v3H7v3H3v-4h3v-3h3v-3H0v-6h9v-3H6V7H3V3h4v3h3v3h3z"/></svg>
+        imvanessa<span class="dot">.</span>li
+      </a>
+      <div class="links" id="links">
+        <a href="#about" data-i18n="about">关于我</a>
+        <a href="#projects" data-i18n="projects">产品</a>
+        <a href="#podcasts" data-i18n="podcasts">播客</a>
+        <a href="#videos" data-i18n="videos">视频</a>
+        <a href="#contact" data-i18n="contact">联系</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="语言 / Language">
+        <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+      </div>
+      <button class="menu-button" type="button" aria-label="菜单 / Menu" aria-expanded="false" aria-controls="links">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="bars" d="M2 6h20M2 12h20M2 18h20"/><path class="close" d="M5 5l14 14M19 5 5 19"/>
+        </svg>
+      </button>
     </div>
   </nav>
 
-  <main>
+  <main class="wrap">
     <section class="hero">
-      <p class="hello" data-i18n="hello">你好，我是</p>
-      <h1><span data-i18n="name">郦橙</span><span class="en"><span data-i18n="alt">VANESSA LI · 锦妖</span><span class="cursor"></span></span></h1>
+      <div class="hero-copy">
+        <p class="hello">
+          <svg class="prompt" viewBox="0 0 24 20" stroke="currentColor" fill="none" stroke-width="2.8" aria-hidden="true"><path d="m2 3 7 7-7 7m10 0h11"/></svg>
+          <span data-i18n="hello">你好，我是</span>
+        </p>
+        <h1><span class="primary" data-i18n="name">郦橙</span><span aria-hidden="true" class="cursor"></span><span class="alt">VANESSA LI<i>锦妖</i></span></h1>
+      </div>
       <div class="roles" id="roles"></div>
+      <div class="machine" aria-hidden="true">
+        <img src="assets/vanessa-crt.webp" fetchpriority="high" alt="">
+        <svg class="spark s1" viewBox="0 0 24 24"><path d="M10 0h4v6h2v2h2v2h6v4h-6v2h-2v2h-2v6h-4v-6H8v-2H6v-2H0v-4h6V8h2V6h2Z"/></svg>
+        <svg class="spark s2" viewBox="0 0 24 24"><path d="M10 0h4v6h2v2h2v2h6v4h-6v2h-2v2h-2v6h-4v-6H8v-2H6v-2H0v-4h6V8h2V6h2Z"/></svg>
+        <svg class="spark s3" viewBox="0 0 24 24"><path d="M10 0h4v6h2v2h2v2h6v4h-6v2h-2v2h-2v6h-4v-6H8v-2H6v-2H0v-4h6V8h2V6h2Z"/></svg>
+        <svg class="spark s4" viewBox="0 0 24 24"><path d="M10 0h4v6h2v2h2v2h6v4h-6v2h-2v2h-2v6h-4v-6H8v-2H6v-2H0v-4h6V8h2V6h2Z"/></svg>
+        <svg class="spark s5" viewBox="0 0 24 24"><path d="M10 0h4v6h2v2h2v2h6v4h-6v2h-2v2h-2v6h-4v-6H8v-2H6v-2H0v-4h6V8h2V6h2Z"/></svg>
+      </div>
     </section>
     <div id="sections"></div>
   </main>
+  <footer class="wrap">
+    <span>imvanessa.li</span>
+    <a href="#top"><span data-i18n="top">回到顶部</span>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 11 7-7 7 7m-7-7v16"/></svg>
+    </a>
+  </footer>
 
   <script>
     // ---------- single source of truth: content.md ----------
@@ -501,6 +382,7 @@
         title: '郦橙 Vanessa Li · imvanessali',
         desc: '郦橙 / Vanessa Li — Nike 大中华区 AI 产品负责人，TikTok 最早的产品经理之一。',
         hello: '你好，我是',
+        about: '关于我', projects: '产品', podcasts: '播客', videos: '视频', contact: '联系', top: '回到顶部',
         name: '郦橙',
         alt: 'VANESSA LI · 锦妖',
         go: '前往 ↗',
@@ -515,6 +397,7 @@
         title: 'Vanessa Li 郦橙 · imvanessali',
         desc: 'Vanessa Li (郦橙) — AI Product Lead at Nike Greater China and one of TikTok’s earliest product managers.',
         hello: 'Hi, I’m',
+        about: 'About', projects: 'Products', podcasts: 'Podcasts', videos: 'Videos', contact: 'Contact', top: 'Back to top',
         name: 'Vanessa Li',
         alt: '郦橙 · 锦妖',
         go: 'Open ↗',
@@ -595,6 +478,35 @@
       }
     }
 
+    const icon = drawing => '<svg aria-hidden="true" class="icon" viewBox="0 0 24 24">' + drawing + '</svg>';
+    const arrow = icon('<path d="M5 19 19 5M6 5h13v13"/>');
+    const copy = icon('<rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/>');
+    const mic = icon('<rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 1 0 14 0M12 18v4m-4 0h8"/>');
+    const productIcons = {
+      'Foca AI': '<path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5M3 15v5a1 1 0 0 0 1 1h5m6 0h5a1 1 0 0 0 1-1v-5"/><circle cx="12" cy="12" r="4"/>',
+      'Folderis App': '<path d="M2 18V6a2 2 0 0 1 2-2h5l2 2h8a2 2 0 0 1 2 2v2M2 18l3-8h17l-3 9H4a2 2 0 0 1-2-2Z"/>',
+      'D33p Research': '<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/>',
+      'Today or Not Today': '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M9 15l2 2 4-4"/>',
+      'HTML Slides Editor': '<path d="M2 4h20M4 4v13h16V4m-8 13v4m-4 0h8m-8-8 3-4 3 2 2-3"/>',
+      'UpDownCard': '<rect x="7" y="3" width="13" height="16" rx="2" transform="rotate(10 13 11)"/><path d="M3 7l-1 10a2 2 0 0 0 1.7 2.3L14 22"/>',
+      'AI Speaking Coach': '<path d="M3 9v6m4.5-9v12M12 3v18m4.5-13v8m4.5-6v4"/>',
+      'InfoGalaxy': '<circle cx="12" cy="12" r="6.5"/><ellipse cx="12" cy="12" rx="11.5" ry="3" transform="rotate(-30 12 12)"/><path d="M4 2v3M2.5 3.5h3M19 19v2m-1-1h2"/>',
+    };
+    const noteIcon = '<path d="M5 3h14v14l-4 4H5zm4 5h6m-6 4h6m0 9v-4h4"/>';
+    function socialIcon(platform) {
+      let mark;
+      if (/微信|WeChat/.test(platform)) {
+        mark = '<path fill-rule="evenodd" d="M10.7 4C4.9 4 1 7.8 1 12.4c0 2.5 1.2 4.8 3.5 6.4l-.9 3.6 4.2-2a12 12 0 0 0 3.7.4C10.1 15 15 10 20.1 10.5 19.1 6.7 15.2 4 10.7 4ZM6 10a1.4 1.4 0 1 0 2.8 0A1.4 1.4 0 1 0 6 10Zm7 0a1.4 1.4 0 1 0 2.8 0A1.4 1.4 0 1 0 13 10Zm9 1.6c-5.1 0-9.2 3.4-9.2 7.8 0 4.4 4.2 7.8 9.2 7.8.9 0 1.9-.1 2.9-.4l3.7 1.9-.8-3.2C30 24 31 21.8 31 19.4c0-4.4-4-7.8-9-7.8Zm-4.4 5.6a1.15 1.15 0 1 0 2.3 0 1.15 1.15 0 1 0-2.3 0Zm6.1 0a1.15 1.15 0 1 0 2.3 0 1.15 1.15 0 1 0-2.3 0Z"/>';
+      } else if (/小红书|RED/.test(platform)) {
+        mark = '<rect x="1" y="1" width="30" height="30" rx="8"/><text x="16" y="19.5" text-anchor="middle" font-size="9.6" font-weight="900" letter-spacing="-.5" fill="var(--black)">小红书</text>';
+      } else if (/抖音|Douyin/.test(platform)) {
+        mark = '<path d="M17 2h5a7.6 7.6 0 0 0 7 7.1v5.2a12.8 12.8 0 0 1-7-2.2v9a9.1 9.1 0 1 1-9-9v5.3a3.9 3.9 0 1 0 4 3.9Z"/>';
+      } else {
+        mark = '<rect x="1" y="1" width="30" height="30" rx="8"/><path d="M12 12V8l10-3v15a6.5 6.5 0 1 1-13 0v-2l5-1.5V20a1.5 1.5 0 0 0 3 0V10.5Z" fill="var(--black)"/>';
+      }
+      return '<svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">' + mark + '</svg>';
+    }
+
     function renderContact(items) {
       const cards = items.map(item => {
         const m = item.match(/^(.+?)[：:]\s*(.+)$/);
@@ -602,18 +514,14 @@
         const [, platform, value] = m;
         const label = platformLabels[platform] || platform;
         const link = parseLink(value.trim());
-        if (link) {
-          return `<a class="contact-item" href="${esc(link.url)}" target="_blank" rel="noopener">
-            <span class="platform">${esc(label)}</span>
-            <span class="handle">${esc(link.label)}</span>
-            <span class="hint">${esc(UI[lang].go)}</span>
-          </a>`;
-        }
-        return `<div class="contact-item" data-copy="${esc(value.trim())}">
-          <span class="platform">${esc(label)}</span>
-          <span class="handle">${esc(value.trim())}</span>
-          <span class="hint">${esc(UI[lang].copy)}</span>
-        </div>`;
+        const inner = `
+          <span class="social">${socialIcon(platform)}</span>
+          <span class="platform"><span>${esc(label)}</span><span class="action">${link ? arrow : copy}</span></span>
+          <span class="handle">${esc(link ? link.label : value.trim())}</span>
+          <span class="hint" aria-live="polite">${esc(link ? UI[lang].go : UI[lang].copy)}</span>`;
+        return link
+          ? `<a class="contact-item" href="${esc(link.url)}" target="_blank" rel="noopener">${inner}</a>`
+          : `<button type="button" class="contact-item" data-copy="${esc(value.trim())}">${inner}</button>`;
       }).join('');
       return `<div class="contact-grid">${cards}</div>`;
     }
@@ -638,7 +546,8 @@
         if (!m) return '';
         const [, url, desc] = m;
         return `<a class="product-card" href="${esc(url)}" target="_blank" rel="noopener">
-          <span class="name">${esc(productName(url))} <span class="arrow">↗</span></span>
+          ${icon(productIcons[productName(url)] || noteIcon)}
+          <span class="name">${esc(productName(url))}</span><span class="arrow">${arrow}</span>
           <span class="desc">${esc(desc)}</span>
         </a>`;
       }).join('');
@@ -653,8 +562,9 @@
         const show = parts[0].replace(/\s*(播客|podcast)$/i, '');
         const title = parts.slice(1).join(' - ') || link.label;
         return `<a class="trace" href="${esc(link.url)}" target="_blank" rel="noopener">
-          <span class="show">🎙 ${esc(show)}</span>
+          <span class="show">${mic}${esc(show)}</span>
           <span class="title">${esc(title)}</span>
+          <span class="arrow">${arrow}</span>
         </a>`;
       }).join('');
       return `<div>${rows}</div>`;
@@ -684,10 +594,11 @@
         const dur = meta.duration ? fmtDuration(meta.duration) : '';
         return `<div class="video-card" data-bvid="${esc(bvid)}">
           <div class="video-frame">
-            <div class="video-cover" style="background-image:url('${esc(meta.pic)}')">
-              <span class="video-play">▶</span>
+            <button type="button" class="video-cover" aria-label="${esc(title)}">
+              <img src="${esc(meta.pic)}" alt="" loading="lazy">
+              <span class="video-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg></span>
               ${dur ? `<span class="video-dur">${esc(dur)}</span>` : ''}
-            </div>
+            </button>
           </div>
           <div class="video-title">${esc(title)}</div>
         </div>`;
@@ -709,7 +620,14 @@
       else if (/fun/i.test(sec.name)) body = renderFacts(sec.items);
       else body = renderItemList(sec.items, false);
 
-      return `<section class="reveal${revealed.has(String(index)) ? ' visible' : ''}" data-index="${index}">
+      const anchor = isContact(sec.name) ? 'contact'
+        : /关心|care about/i.test(sec.name) ? 'about'
+        : /擅长|good at/i.test(sec.name) ? 'skills'
+        : /产品|products/i.test(sec.name) ? 'projects'
+        : /痕迹|footprints/i.test(sec.name) ? 'podcasts'
+        : /视频|video/i.test(sec.name) ? 'videos'
+        : /fun/i.test(sec.name) ? 'facts' : 'section-' + index;
+      return `<section id="${anchor}" class="reveal${revealed.has(String(index)) ? ' visible' : ''}" data-index="${index}">
         <div class="section-head">
           <span class="section-num">${String(index + 1).padStart(2, '0')}</span>
           <h2 class="section-title">${esc(sec.name)}</h2>
@@ -723,7 +641,7 @@
         const parts = line.split(/\s*\|\s*/);
         const main = esc(parts[0]);
         const rest = parts.slice(1).join(' | ');
-        return `<p class="role"><strong>${main}</strong>${rest ? ' — ' + esc(rest) : ''}</p>`;
+        return `<p class="role"><strong>${main}</strong>${rest ? '<span>' + esc(rest) + '</span>' : ''}</p>`;
       }).join('');
     }
 
@@ -735,9 +653,13 @@
     // CTA panel with the copy-for-AI button, inserted right after the contact section
     const aiCtaHtml = () => `<section class="reveal ai-cta${revealed.has('cta') ? ' visible' : ''}" data-index="cta">
       <div class="ai-cta-inner">
+        <svg class="art" viewBox="0 0 32 28" aria-hidden="true">
+          <path fill-rule="evenodd" d="M14 0h4v4h-1v3h8v3h3v3h3v8h-3v2h-3v3H7v-3H4v-2H1v-8h3v-3h3V7h8V4h-1zM7 12v9h18v-9z"/>
+          <path d="M11 14h3v5h-3zm7 0h3v5h-3z"/>
+        </svg>
         <p class="ai-cta-label">FOR YOUR AI</p>
         <p class="ai-cta-desc">${esc(UI[lang].ctaDesc)}</p>
-        <button class="copy-ai-btn" id="copyBtn">${esc(UI[lang].copyBtn)}</button>
+        <button class="copy-ai-btn" id="copyBtn" type="button">${copy}<span aria-live="polite">${esc(UI[lang].copyBtn)}</span></button>
       </div>
     </section>`;
 
@@ -756,6 +678,10 @@
       document.title = t.title;
       document.querySelector('meta[name="description"]').setAttribute('content', t.desc);
       document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t[el.dataset.i18n]; });
+      const [alias, nickname] = t.alt.split(' · ');
+      const nick = document.createElement('i');
+      nick.textContent = nickname;
+      document.querySelector('.alt').replaceChildren(alias, nick);
       document.querySelectorAll('.lang-toggle [data-lang]').forEach(b => {
         b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
       });
@@ -781,15 +707,47 @@
 
     function setLang(next) {
       if (next !== 'zh' && next !== 'en') return;
+      // Keep the current section in view when a translation changes text wrapping.
+      const topEdge = document.querySelector('nav').getBoundingClientRect().bottom + 40;
+      const current = [...document.querySelectorAll('#sections > section')].reverse()
+        .find(section => section.getBoundingClientRect().top <= topEdge);
+      const offset = current?.getBoundingClientRect().top;
       lang = next;
       try { localStorage.setItem(LANG_KEY, lang); } catch {}
       applyStaticText();
       renderContent();
+      if (current) {
+        const translated = document.querySelector('#sections > [data-index="' + current.dataset.index + '"]');
+        if (translated) window.scrollBy({top:translated.getBoundingClientRect().top - offset,behavior:'instant'});
+      }
     }
 
     document.querySelector('.lang-toggle').addEventListener('click', e => {
       const btn = e.target.closest('[data-lang]');
       if (btn && btn.dataset.lang !== lang) setLang(btn.dataset.lang);
+    });
+
+    const menu = document.querySelector('.menu-button');
+    const links = document.getElementById('links');
+    function toggleMenu(open) {
+      menu.setAttribute('aria-expanded', String(open));
+      links.classList.toggle('open', open);
+    }
+    menu.addEventListener('click', () => {
+      toggleMenu(!links.classList.contains('open'));
+      if (links.classList.contains('open')) links.querySelector('a').focus({preventScroll:true});
+    });
+    document.addEventListener('click', e => {
+      if (!menu.contains(e.target)) toggleMenu(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && links.classList.contains('open')) {
+        toggleMenu(false);
+        menu.focus();
+      }
+    });
+    document.addEventListener('focusin', e => {
+      if (!links.contains(e.target) && !menu.contains(e.target)) toggleMenu(false);
     });
 
     // click-to-copy contact cards and the copy-for-AI button (delegated: content is re-rendered on language switch)
@@ -801,6 +759,7 @@
           const bvid = vid.dataset.bvid;
           const iframe = document.createElement('iframe');
           iframe.src = `https://player.bilibili.com/player.html?bvid=${bvid}&page=1&high_quality=1&danmaku=0&autoplay=1`;
+          iframe.title = vid.querySelector('.video-title').textContent;
           iframe.setAttribute('scrolling', 'no');
           iframe.setAttribute('frameborder', 'no');
           iframe.setAttribute('allowfullscreen', 'true');
@@ -823,9 +782,9 @@
       const copyBtn = e.target.closest('#copyBtn');
       if (copyBtn) {
         if (promptText) await copyToClipboard(lang === 'en' ? 'Please reply in English.\n\n' + promptText : promptText);
-        copyBtn.textContent = UI[lang].copiedBtn;
+        copyBtn.querySelector('span').textContent = UI[lang].copiedBtn;
         copyBtn.classList.add('copied');
-        setTimeout(() => { copyBtn.textContent = UI[lang].copyBtn; copyBtn.classList.remove('copied'); }, 2000);
+        setTimeout(() => { copyBtn.querySelector('span').textContent = UI[lang].copyBtn; copyBtn.classList.remove('copied'); }, 2000);
       }
     });
 
@@ -840,6 +799,8 @@
       content.en = en;
       promptText = prompt.replace('{{CONTEXT}}', zh);
       renderContent();
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView({behavior:'instant'});
     }).catch(() => {});
 
     async function copyToClipboard(text) {
